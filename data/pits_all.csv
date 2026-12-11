@@ -1,0 +1,2543 @@
+Year,Round,RaceName,driverId,stop,lap,time,duration
+2022,1,Bahrain Grand Prix,hamilton,1,11,18:21:54,25.201
+2022,1,Bahrain Grand Prix,alonso,1,11,18:22:10,25.365
+2022,1,Bahrain Grand Prix,mick_schumacher,1,12,18:24:08,25.214
+2022,1,Bahrain Grand Prix,albon,1,13,18:25:47,24.874
+2022,1,Bahrain Grand Prix,max_verstappen,1,14,18:26:43,24.897
+2022,1,Bahrain Grand Prix,sainz,1,14,18:26:50,24.666
+2022,1,Bahrain Grand Prix,kevin_magnussen,1,14,18:27:07,25.478
+2022,1,Bahrain Grand Prix,gasly,1,14,18:27:08,24.575
+2022,1,Bahrain Grand Prix,ocon,1,14,18:27:11,30.484
+2022,1,Bahrain Grand Prix,bottas,1,14,18:27:19,25.893
+2022,1,Bahrain Grand Prix,latifi,1,14,18:27:38,24.457
+2022,1,Bahrain Grand Prix,leclerc,1,15,18:28:19,25.012
+2022,1,Bahrain Grand Prix,perez,1,15,18:28:32,25.046
+2022,1,Bahrain Grand Prix,russell,1,15,18:28:38,25.888
+2022,1,Bahrain Grand Prix,tsunoda,1,15,18:28:57,26.095
+2022,1,Bahrain Grand Prix,zhou,1,15,18:29:03,25.428
+2022,1,Bahrain Grand Prix,ricciardo,1,17,18:32:46,24.915
+2022,1,Bahrain Grand Prix,stroll,1,18,18:34:18,25.739
+2022,1,Bahrain Grand Prix,hulkenberg,1,19,18:36:11,27.365
+2022,1,Bahrain Grand Prix,norris,1,24,18:44:41,24.568
+2022,1,Bahrain Grand Prix,alonso,2,25,18:45:53,24.909
+2022,1,Bahrain Grand Prix,hamilton,2,27,18:48:44,25.796
+2022,1,Bahrain Grand Prix,tsunoda,2,29,18:52:37,24.35
+2022,1,Bahrain Grand Prix,max_verstappen,2,30,18:53:16,24.937
+2022,1,Bahrain Grand Prix,ocon,2,30,18:54:12,25.393
+2022,1,Bahrain Grand Prix,leclerc,2,31,18:54:52,24.527
+2022,1,Bahrain Grand Prix,gasly,2,32,18:57:23,25.875
+2022,1,Bahrain Grand Prix,latifi,2,32,18:58:19,24.778
+2022,1,Bahrain Grand Prix,sainz,2,33,18:58:21,24.438
+2022,1,Bahrain Grand Prix,perez,2,33,18:58:23,24.173
+2022,1,Bahrain Grand Prix,russell,2,33,18:58:45,25.334
+2022,1,Bahrain Grand Prix,ricciardo,2,33,18:59:53,24.885
+2022,1,Bahrain Grand Prix,kevin_magnussen,2,34,19:00:39,25.876
+2022,1,Bahrain Grand Prix,mick_schumacher,2,35,19:02:58,25.586
+2022,1,Bahrain Grand Prix,albon,2,35,19:03:09,25.57
+2022,1,Bahrain Grand Prix,bottas,2,36,19:04:16,25.156
+2022,1,Bahrain Grand Prix,zhou,2,37,19:06:00,25.291
+2022,1,Bahrain Grand Prix,hulkenberg,2,37,19:06:47,26.712
+2022,1,Bahrain Grand Prix,stroll,2,38,19:08:04,26.957
+2022,1,Bahrain Grand Prix,norris,2,41,19:13:23,27.367
+2022,1,Bahrain Grand Prix,alonso,3,42,19:14:26,24.508
+2022,1,Bahrain Grand Prix,max_verstappen,3,43,19:14:40,24.402
+2022,1,Bahrain Grand Prix,perez,3,43,19:14:56,24.947
+2022,1,Bahrain Grand Prix,ocon,3,43,19:15:58,24.233
+2022,1,Bahrain Grand Prix,sainz,3,44,19:16:30,24.287
+2022,1,Bahrain Grand Prix,hamilton,3,44,19:16:52,25.579
+2022,1,Bahrain Grand Prix,tsunoda,3,44,19:17:39,24.188
+2022,1,Bahrain Grand Prix,ricciardo,3,44,19:18:41,25.139
+2022,1,Bahrain Grand Prix,russell,3,45,19:18:53,25.574
+2022,1,Bahrain Grand Prix,hulkenberg,3,44,19:18:58,25.748
+2022,1,Bahrain Grand Prix,bottas,3,45,19:19:39,25.188
+2022,1,Bahrain Grand Prix,zhou,3,45,19:19:45,28.647
+2022,1,Bahrain Grand Prix,leclerc,3,46,19:19:53,24.613
+2022,1,Bahrain Grand Prix,stroll,3,45,19:20:32,25.039
+2022,1,Bahrain Grand Prix,norris,3,45,19:20:59,24.975
+2022,1,Bahrain Grand Prix,latifi,3,45,19:21:07,24.658
+2022,1,Bahrain Grand Prix,kevin_magnussen,3,46,19:21:29,26.051
+2022,1,Bahrain Grand Prix,albon,3,46,19:22:54,25.055
+2022,2,Saudi Arabian Grand Prix,ricciardo,1,8,20:16:37,20.65
+2022,2,Saudi Arabian Grand Prix,stroll,1,13,20:24:49,22.339
+2022,2,Saudi Arabian Grand Prix,albon,1,13,20:24:54,20.683
+2022,2,Saudi Arabian Grand Prix,perez,1,15,20:27:12,20.481
+2022,2,Saudi Arabian Grand Prix,gasly,1,15,20:27:52,22.82
+2022,2,Saudi Arabian Grand Prix,leclerc,1,16,20:28:55,21.038
+2022,2,Saudi Arabian Grand Prix,max_verstappen,1,16,20:28:58,20.731
+2022,2,Saudi Arabian Grand Prix,sainz,1,16,20:29:04,21.521
+2022,2,Saudi Arabian Grand Prix,russell,1,16,20:29:21,21.415
+2022,2,Saudi Arabian Grand Prix,alonso,1,16,20:29:40,21.543
+2022,2,Saudi Arabian Grand Prix,bottas,1,16,20:29:43,22.561
+2022,2,Saudi Arabian Grand Prix,ocon,1,16,20:29:50,21.141
+2022,2,Saudi Arabian Grand Prix,norris,1,16,20:29:54,20.383
+2022,2,Saudi Arabian Grand Prix,zhou,1,16,20:29:56,33.734
+2022,2,Saudi Arabian Grand Prix,zhou,2,27,20:51:18,15.103
+2022,2,Saudi Arabian Grand Prix,bottas,2,35,21:03:48,22.71
+2022,2,Saudi Arabian Grand Prix,kevin_magnussen,1,37,21:06:57,22.374
+2022,2,Saudi Arabian Grand Prix,hulkenberg,1,37,21:07:16,21.425
+2022,2,Saudi Arabian Grand Prix,hamilton,1,40,21:12:59,21.788
+2022,3,Australian Grand Prix,stroll,1,3,15:08:15,18.242
+2022,3,Australian Grand Prix,stroll,2,4,15:10:29,18.56
+2022,3,Australian Grand Prix,latifi,1,13,15:25:03,18.552
+2022,3,Australian Grand Prix,mick_schumacher,1,14,15:26:23,19.039
+2022,3,Australian Grand Prix,ocon,1,17,15:30:30,19.128
+2022,3,Australian Grand Prix,max_verstappen,1,18,15:31:37,18.281
+2022,3,Australian Grand Prix,tsunoda,1,18,15:32:02,18.443
+2022,3,Australian Grand Prix,perez,1,20,15:34:33,17.434
+2022,3,Australian Grand Prix,norris,1,20,15:34:40,17.556
+2022,3,Australian Grand Prix,ricciardo,1,21,15:36:06,18.15
+2022,3,Australian Grand Prix,gasly,1,21,15:36:15,18.926
+2022,3,Australian Grand Prix,zhou,1,21,15:36:22,18.38
+2022,3,Australian Grand Prix,leclerc,1,22,15:37:04,17.973
+2022,3,Australian Grand Prix,hamilton,1,22,15:37:22,17.877
+2022,3,Australian Grand Prix,bottas,1,22,15:37:40,18.413
+2022,3,Australian Grand Prix,russell,1,23,15:38:51,18.479
+2022,3,Australian Grand Prix,stroll,3,23,15:39:30,20.402
+2022,3,Australian Grand Prix,latifi,2,23,15:40:00,17.936
+2022,3,Australian Grand Prix,alonso,1,39,16:05:24,18.796
+2022,3,Australian Grand Prix,kevin_magnussen,1,39,16:05:30,19.111
+2022,3,Australian Grand Prix,alonso,2,53,16:25:28,18.394
+2022,3,Australian Grand Prix,albon,1,57,16:30:33,19.845
+2022,4,Emilia Romagna Grand Prix,ricciardo,1,2,15:07:48,32.362
+2022,4,Emilia Romagna Grand Prix,ricciardo,2,16,15:31:14,30.422
+2022,4,Emilia Romagna Grand Prix,vettel,1,17,15:32:26,30.484
+2022,4,Emilia Romagna Grand Prix,gasly,1,17,15:32:38,30.405
+2022,4,Emilia Romagna Grand Prix,albon,1,17,15:32:41,30.793
+2022,4,Emilia Romagna Grand Prix,perez,1,18,15:33:26,30.366
+2022,4,Emilia Romagna Grand Prix,russell,1,18,15:33:46,31.079
+2022,4,Emilia Romagna Grand Prix,bottas,1,18,15:33:47,40.957
+2022,4,Emilia Romagna Grand Prix,kevin_magnussen,1,18,15:33:56,33.765
+2022,4,Emilia Romagna Grand Prix,tsunoda,1,18,15:34:06,30.372
+2022,4,Emilia Romagna Grand Prix,stroll,1,18,15:34:06,32.667
+2022,4,Emilia Romagna Grand Prix,hamilton,1,18,15:34:07,32.74
+2022,4,Emilia Romagna Grand Prix,ocon,1,18,15:34:08,31.409
+2022,4,Emilia Romagna Grand Prix,latifi,1,18,15:34:17,31.125
+2022,4,Emilia Romagna Grand Prix,zhou,1,18,15:34:18,32.203
+2022,4,Emilia Romagna Grand Prix,mick_schumacher,1,18,15:34:18,31.32
+2022,4,Emilia Romagna Grand Prix,max_verstappen,1,19,15:34:49,30.001
+2022,4,Emilia Romagna Grand Prix,leclerc,1,19,15:34:56,31.794
+2022,4,Emilia Romagna Grand Prix,norris,1,19,15:35:07,30.07
+2022,4,Emilia Romagna Grand Prix,ricciardo,3,30,15:51:37,30.155
+2022,4,Emilia Romagna Grand Prix,leclerc,2,49,16:16:19,30.042
+2022,4,Emilia Romagna Grand Prix,perez,2,50,16:17:38,29.627
+2022,4,Emilia Romagna Grand Prix,max_verstappen,2,51,16:18:44,29.942
+2022,4,Emilia Romagna Grand Prix,mick_schumacher,2,52,16:22:04,30.984
+2022,4,Emilia Romagna Grand Prix,leclerc,3,53,16:22:17,36.56
+2022,5,Miami Grand Prix,tsunoda,1,11,15:51:11,18.87
+2022,5,Miami Grand Prix,kevin_magnussen,1,12,15:52:43,19.76
+2022,5,Miami Grand Prix,mick_schumacher,1,14,15:55:54,20.413
+2022,5,Miami Grand Prix,alonso,1,15,15:57:23,21.638
+2022,5,Miami Grand Prix,gasly,1,16,15:58:56,19.543
+2022,5,Miami Grand Prix,albon,1,16,15:59:11,20.059
+2022,5,Miami Grand Prix,norris,1,18,16:02:13,19.986
+2022,5,Miami Grand Prix,hamilton,1,22,16:08:23,18.82
+2022,5,Miami Grand Prix,leclerc,1,24,16:11:03,19.697
+2022,5,Miami Grand Prix,max_verstappen,1,26,16:14:04,18.798
+2022,5,Miami Grand Prix,bottas,1,26,16:14:35,19.614
+2022,5,Miami Grand Prix,sainz,1,27,16:15:51,22.063
+2022,5,Miami Grand Prix,perez,1,27,16:16:00,18.519
+2022,5,Miami Grand Prix,ricciardo,1,30,16:21:25,19.484
+2022,5,Miami Grand Prix,latifi,1,34,16:28:20,19.185
+2022,5,Miami Grand Prix,russell,1,40,16:36:53,19.035
+2022,5,Miami Grand Prix,stroll,1,40,16:37:28,19.074
+2022,5,Miami Grand Prix,gasly,2,40,16:37:43,19.007
+2022,5,Miami Grand Prix,perez,2,41,16:38:38,18.433
+2022,5,Miami Grand Prix,ocon,1,41,16:39:21,19.019
+2022,5,Miami Grand Prix,vettel,1,41,16:39:42,19.861
+2022,5,Miami Grand Prix,ricciardo,2,41,16:39:49,19.28
+2022,5,Miami Grand Prix,tsunoda,2,41,16:40:43,19.618
+2022,5,Miami Grand Prix,kevin_magnussen,2,42,16:41:34,20.673
+2022,5,Miami Grand Prix,mick_schumacher,2,54,17:03:43,32.381
+2022,6,Spanish Grand Prix,hamilton,1,1,15:05:05,31.054
+2022,6,Spanish Grand Prix,kevin_magnussen,1,1,15:05:25,29.632
+2022,6,Spanish Grand Prix,sainz,1,10,15:18:23,22.341
+2022,6,Spanish Grand Prix,alonso,1,10,15:18:24,22.375
+2022,6,Spanish Grand Prix,gasly,1,10,15:18:27,22.008
+2022,6,Spanish Grand Prix,zhou,1,10,15:18:29,23.109
+2022,6,Spanish Grand Prix,tsunoda,1,11,15:19:52,23.083
+2022,6,Spanish Grand Prix,ricciardo,1,11,15:19:54,22.124
+2022,6,Spanish Grand Prix,albon,1,11,15:20:05,23.419
+2022,6,Spanish Grand Prix,norris,1,12,15:21:18,21.916
+2022,6,Spanish Grand Prix,mick_schumacher,1,12,15:21:23,23.582
+2022,6,Spanish Grand Prix,latifi,1,12,15:21:38,23.189
+2022,6,Spanish Grand Prix,russell,1,13,15:22:29,22.154
+2022,6,Spanish Grand Prix,max_verstappen,1,13,15:22:30,22.173
+2022,6,Spanish Grand Prix,ocon,1,13,15:22:43,22.137
+2022,6,Spanish Grand Prix,bottas,1,14,15:24:08,22.987
+2022,6,Spanish Grand Prix,stroll,1,14,15:24:34,22.833
+2022,6,Spanish Grand Prix,perez,1,17,15:28:29,22.032
+2022,6,Spanish Grand Prix,leclerc,1,21,15:34:08,21.794
+2022,6,Spanish Grand Prix,vettel,1,21,15:35:06,22.536
+2022,6,Spanish Grand Prix,hamilton,2,22,15:36:50,22.105
+2022,6,Spanish Grand Prix,albon,2,25,15:41:42,22.657
+2022,6,Spanish Grand Prix,latifi,2,26,15:43:09,22.311
+2022,6,Spanish Grand Prix,stroll,2,27,15:44:33,23.394
+2022,6,Spanish Grand Prix,max_verstappen,2,28,15:44:56,21.966
+2022,6,Spanish Grand Prix,gasly,2,29,15:47:23,27.947
+2022,6,Spanish Grand Prix,kevin_magnussen,2,29,15:47:59,23.878
+2022,6,Spanish Grand Prix,mick_schumacher,2,30,15:48:45,23.127
+2022,6,Spanish Grand Prix,sainz,2,31,15:49:46,21.867
+2022,6,Spanish Grand Prix,alonso,2,31,15:50:10,21.914
+2022,6,Spanish Grand Prix,ricciardo,2,31,15:50:18,22.399
+2022,6,Spanish Grand Prix,tsunoda,2,32,15:51:35,22.802
+2022,6,Spanish Grand Prix,norris,2,33,15:52:58,23.341
+2022,6,Spanish Grand Prix,bottas,2,34,15:54:04,22.541
+2022,6,Spanish Grand Prix,ocon,2,35,15:55:53,22.953
+2022,6,Spanish Grand Prix,russell,2,36,15:56:49,22.039
+2022,6,Spanish Grand Prix,perez,2,37,15:58:12,21.619
+2022,6,Spanish Grand Prix,vettel,2,42,16:06:42,22.456
+2022,6,Spanish Grand Prix,max_verstappen,3,44,16:08:25,21.941
+2022,6,Spanish Grand Prix,sainz,3,45,16:10:31,22.302
+2022,6,Spanish Grand Prix,albon,3,45,16:12:16,23.328
+2022,6,Spanish Grand Prix,gasly,3,46,16:13:00,21.838
+2022,6,Spanish Grand Prix,stroll,3,46,16:13:18,23.812
+2022,6,Spanish Grand Prix,hamilton,3,48,16:15:01,22.241
+2022,6,Spanish Grand Prix,ricciardo,3,48,16:15:50,22.154
+2022,6,Spanish Grand Prix,russell,3,51,16:19:02,22.815
+2022,6,Spanish Grand Prix,latifi,3,50,16:19:30,22.761
+2022,6,Spanish Grand Prix,norris,3,51,16:19:48,22.165
+2022,6,Spanish Grand Prix,ocon,3,52,16:21:10,22.033
+2022,6,Spanish Grand Prix,tsunoda,3,52,16:21:27,22.316
+2022,6,Spanish Grand Prix,perez,3,53,16:21:47,21.694
+2022,6,Spanish Grand Prix,alonso,3,53,16:22:49,25.407
+2022,6,Spanish Grand Prix,albon,4,54,16:26:07,23.404
+2022,7,Monaco Grand Prix,stroll,1,1,16:07:59,26.731
+2022,7,Monaco Grand Prix,latifi,1,1,16:08:10,36.773
+2022,7,Monaco Grand Prix,gasly,1,2,16:10:02,35.486
+2022,7,Monaco Grand Prix,stroll,2,2,16:10:09,32.75
+2022,7,Monaco Grand Prix,latifi,2,2,16:10:20,36.351
+2022,7,Monaco Grand Prix,mick_schumacher,1,4,16:13:36,27.637
+2022,7,Monaco Grand Prix,vettel,1,6,16:16:58,24.965
+2022,7,Monaco Grand Prix,tsunoda,1,6,16:17:00,25.068
+2022,7,Monaco Grand Prix,hamilton,1,15,16:31:22,24.796
+2022,7,Monaco Grand Prix,perez,1,16,16:32:29,24.409
+2022,7,Monaco Grand Prix,norris,1,17,16:34:17,24.872
+2022,7,Monaco Grand Prix,mick_schumacher,2,17,16:35:15,36.854
+2022,7,Monaco Grand Prix,leclerc,1,18,16:35:26,25.71
+2022,7,Monaco Grand Prix,max_verstappen,1,18,16:35:33,27.009
+2022,7,Monaco Grand Prix,albon,1,18,16:36:49,27.231
+2022,7,Monaco Grand Prix,ricciardo,1,19,16:38:22,26.056
+2022,7,Monaco Grand Prix,zhou,1,19,16:38:23,25.594
+2022,7,Monaco Grand Prix,latifi,3,19,16:38:26,26.91
+2022,7,Monaco Grand Prix,bottas,1,20,16:39:34,25.865
+2022,7,Monaco Grand Prix,sainz,1,21,16:40:05,24.666
+2022,7,Monaco Grand Prix,leclerc,2,21,16:40:08,28.034
+2022,7,Monaco Grand Prix,russell,1,21,16:40:29,25.352
+2022,7,Monaco Grand Prix,alonso,1,21,16:40:33,24.526
+2022,7,Monaco Grand Prix,ocon,1,21,16:40:50,24.875
+2022,7,Monaco Grand Prix,tsunoda,2,21,16:41:30,26.021
+2022,7,Monaco Grand Prix,perez,2,22,16:41:35,24.536
+2022,7,Monaco Grand Prix,max_verstappen,2,22,16:41:38,26.93
+2022,7,Monaco Grand Prix,norris,2,22,16:41:58,24.76
+2022,7,Monaco Grand Prix,hamilton,2,22,16:42:19,24.507
+2022,7,Monaco Grand Prix,gasly,2,22,16:42:42,28.77
+2022,7,Monaco Grand Prix,albon,2,22,16:43:36,31.518
+2022,7,Monaco Grand Prix,vettel,2,23,16:44:09,25.133
+2022,7,Monaco Grand Prix,stroll,3,24,16:45:45,25.65
+2022,7,Monaco Grand Prix,perez,3,30,16:55:41,1172.062
+2022,7,Monaco Grand Prix,sainz,2,30,16:55:42,1174.793
+2022,7,Monaco Grand Prix,max_verstappen,3,30,16:55:43,1175.575
+2022,7,Monaco Grand Prix,stroll,4,29,16:55:46,1174.965
+2022,7,Monaco Grand Prix,leclerc,3,30,16:55:47,1176.822
+2022,7,Monaco Grand Prix,tsunoda,3,29,16:55:51,1174.444
+2022,7,Monaco Grand Prix,zhou,2,29,16:55:52,1174.235
+2022,7,Monaco Grand Prix,russell,2,30,16:55:54,1177.545
+2022,7,Monaco Grand Prix,norris,3,30,16:55:56,1183.029
+2022,7,Monaco Grand Prix,latifi,4,29,16:55:58,1181.839
+2022,7,Monaco Grand Prix,alonso,2,30,16:56:01,1182.058
+2022,7,Monaco Grand Prix,hamilton,3,30,16:56:02,1186.281
+2022,7,Monaco Grand Prix,albon,3,29,16:56:04,1185.676
+2022,7,Monaco Grand Prix,ocon,2,30,16:56:06,1186.485
+2022,7,Monaco Grand Prix,bottas,2,30,16:56:07,1186.699
+2022,7,Monaco Grand Prix,vettel,3,30,16:56:28,1169.495
+2022,7,Monaco Grand Prix,gasly,3,30,16:56:31,1169.46
+2022,7,Monaco Grand Prix,ricciardo,2,30,16:56:33,1168.673
+2022,7,Monaco Grand Prix,norris,4,51,17:44:43,24.607
+2022,7,Monaco Grand Prix,tsunoda,4,56,17:52:23,25.266
+2022,8,Azerbaijan Grand Prix,latifi,1,3,15:09:50,29.395
+2022,8,Azerbaijan Grand Prix,leclerc,1,9,15:20:26,23.212
+2022,8,Azerbaijan Grand Prix,russell,1,9,15:20:43,20.538
+2022,8,Azerbaijan Grand Prix,gasly,1,9,15:20:49,22.698
+2022,8,Azerbaijan Grand Prix,hamilton,1,9,15:20:54,21.47
+2022,8,Azerbaijan Grand Prix,vettel,1,9,15:20:55,20.249
+2022,8,Azerbaijan Grand Prix,tsunoda,1,9,15:20:57,23.083
+2022,8,Azerbaijan Grand Prix,zhou,1,9,15:21:08,23.001
+2022,8,Azerbaijan Grand Prix,kevin_magnussen,1,9,15:21:11,21.555
+2022,8,Azerbaijan Grand Prix,albon,1,9,15:21:16,25.577
+2022,8,Azerbaijan Grand Prix,mick_schumacher,1,9,15:21:23,26.973
+2022,8,Azerbaijan Grand Prix,perez,1,16,15:33:43,23.379
+2022,8,Azerbaijan Grand Prix,latifi,2,17,15:37:03,22.069
+2022,8,Azerbaijan Grand Prix,max_verstappen,1,18,15:37:17,21.468
+2022,8,Azerbaijan Grand Prix,alonso,1,18,15:37:59,20.571
+2022,8,Azerbaijan Grand Prix,norris,1,20,15:41:42,21.443
+2022,8,Azerbaijan Grand Prix,mick_schumacher,2,23,15:47:51,22.231
+2022,8,Azerbaijan Grand Prix,albon,2,29,15:58:39,21.54
+2022,8,Azerbaijan Grand Prix,stroll,1,30,16:00:30,22.059
+2022,8,Azerbaijan Grand Prix,max_verstappen,2,33,16:04:40,20.722
+2022,8,Azerbaijan Grand Prix,perez,2,33,16:04:56,22.349
+2022,8,Azerbaijan Grand Prix,russell,2,33,16:05:19,20.527
+2022,8,Azerbaijan Grand Prix,hamilton,2,33,16:05:49,20.831
+2022,8,Azerbaijan Grand Prix,ricciardo,1,33,16:06:02,21.794
+2022,8,Azerbaijan Grand Prix,ocon,1,33,16:06:22,22.638
+2022,8,Azerbaijan Grand Prix,bottas,1,33,16:06:34,20.979
+2022,8,Azerbaijan Grand Prix,tsunoda,2,38,16:15:56,41.5
+2022,9,Canadian Grand Prix,vettel,1,5,14:10:02,23.406
+2022,9,Canadian Grand Prix,gasly,1,5,14:10:04,23.557
+2022,9,Canadian Grand Prix,kevin_magnussen,1,7,14:12:33,38.262
+2022,9,Canadian Grand Prix,max_verstappen,1,9,14:15:15,24.217
+2022,9,Canadian Grand Prix,hamilton,1,9,14:15:24,23.845
+2022,9,Canadian Grand Prix,tsunoda,1,9,14:15:50,23.248
+2022,9,Canadian Grand Prix,latifi,1,9,14:15:59,24.02
+2022,9,Canadian Grand Prix,albon,1,18,14:28:07,23.804
+2022,9,Canadian Grand Prix,russell,1,19,14:29:03,23.951
+2022,9,Canadian Grand Prix,ocon,1,19,14:29:16,25.684
+2022,9,Canadian Grand Prix,zhou,1,19,14:29:24,24.281
+2022,9,Canadian Grand Prix,ricciardo,1,19,14:29:26,27.937
+2022,9,Canadian Grand Prix,norris,1,19,14:29:34,43.032
+2022,9,Canadian Grand Prix,vettel,2,19,14:29:44,23.681
+2022,9,Canadian Grand Prix,sainz,1,20,14:30:33,24.215
+2022,9,Canadian Grand Prix,alonso,1,28,14:41:26,23.779
+2022,9,Canadian Grand Prix,gasly,2,36,14:52:35,23.613
+2022,9,Canadian Grand Prix,latifi,2,37,14:54:22,30.034
+2022,9,Canadian Grand Prix,leclerc,1,41,14:58:44,26.199
+2022,9,Canadian Grand Prix,max_verstappen,2,43,15:00:29,23.704
+2022,9,Canadian Grand Prix,norris,2,42,15:00:41,24.134
+2022,9,Canadian Grand Prix,hamilton,2,44,15:02:06,23.841
+2022,9,Canadian Grand Prix,russell,2,45,15:03:30,24.069
+2022,9,Canadian Grand Prix,stroll,1,47,15:06:55,25.252
+2022,9,Canadian Grand Prix,tsunoda,2,47,15:07:00,23.45
+2022,9,Canadian Grand Prix,sainz,2,49,15:08:24,24.881
+2022,9,Canadian Grand Prix,albon,2,48,15:08:45,23.53
+2022,9,Canadian Grand Prix,ocon,2,49,15:09:34,23.945
+2022,9,Canadian Grand Prix,alonso,2,49,15:09:42,25.139
+2022,9,Canadian Grand Prix,bottas,1,49,15:09:50,26.089
+2022,9,Canadian Grand Prix,zhou,2,49,15:10:04,23.98
+2022,9,Canadian Grand Prix,ricciardo,2,49,15:10:08,24.833
+2022,10,British Grand Prix,max_verstappen,1,1,15:05:31,3037.323
+2022,10,British Grand Prix,sainz,1,1,15:05:33,3031.752
+2022,10,British Grand Prix,hamilton,1,1,15:05:36,3046.888
+2022,10,British Grand Prix,leclerc,1,1,15:05:37,3036.36
+2022,10,British Grand Prix,alonso,1,1,15:05:41,3055.7
+2022,10,British Grand Prix,perez,1,1,15:05:43,3034.772
+2022,10,British Grand Prix,norris,1,1,15:05:46,3043.215
+2022,10,British Grand Prix,latifi,1,1,15:05:48,3051.904
+2022,10,British Grand Prix,bottas,1,1,15:05:50,3055.732
+2022,10,British Grand Prix,ricciardo,1,1,15:05:52,3063.314
+2022,10,British Grand Prix,gasly,1,1,15:05:55,3048.95
+2022,10,British Grand Prix,kevin_magnussen,1,1,15:05:57,3063.613
+2022,10,British Grand Prix,vettel,1,1,15:06:00,3067.301
+2022,10,British Grand Prix,stroll,1,1,15:06:02,3069.017
+2022,10,British Grand Prix,mick_schumacher,1,1,15:06:04,3065.174
+2022,10,British Grand Prix,tsunoda,1,1,15:06:40,3011.861
+2022,10,British Grand Prix,ocon,1,1,15:07:49,2950.76
+2022,10,British Grand Prix,perez,2,5,16:04:31,37.302
+2022,10,British Grand Prix,vettel,2,6,16:06:13,29.846
+2022,10,British Grand Prix,max_verstappen,2,12,16:15:21,29.395
+2022,10,British Grand Prix,stroll,2,15,16:20:37,28.632
+2022,10,British Grand Prix,gasly,2,16,16:22:13,29.632
+2022,10,British Grand Prix,tsunoda,2,18,16:25:31,34.759
+2022,10,British Grand Prix,latifi,2,19,16:26:52,28.829
+2022,10,British Grand Prix,mick_schumacher,2,19,16:26:53,29.147
+2022,10,British Grand Prix,sainz,2,20,16:27:47,28.574
+2022,10,British Grand Prix,ricciardo,2,20,16:28:29,30.262
+2022,10,British Grand Prix,ocon,2,22,16:31:35,30.342
+2022,10,British Grand Prix,kevin_magnussen,2,22,16:31:40,29.473
+2022,10,British Grand Prix,max_verstappen,3,23,16:33:05,29.296
+2022,10,British Grand Prix,leclerc,2,25,16:35:33,28.805
+2022,10,British Grand Prix,ricciardo,3,32,16:47:52,30.599
+2022,10,British Grand Prix,hamilton,2,33,16:47:54,29.837
+2022,10,British Grand Prix,alonso,2,33,16:48:31,28.733
+2022,10,British Grand Prix,norris,2,34,16:50:02,28.947
+2022,10,British Grand Prix,sainz,3,39,16:57:33,28.435
+2022,10,British Grand Prix,hamilton,3,39,16:57:35,28.996
+2022,10,British Grand Prix,ricciardo,4,38,16:57:44,29.345
+2022,10,British Grand Prix,perez,3,39,16:58:08,28.155
+2022,10,British Grand Prix,tsunoda,3,38,16:58:09,29.448
+2022,10,British Grand Prix,alonso,3,39,16:58:32,28.841
+2022,10,British Grand Prix,vettel,3,39,16:59:03,28.54
+2022,10,British Grand Prix,max_verstappen,4,39,16:59:10,28.709
+2022,10,British Grand Prix,mick_schumacher,3,39,16:59:12,30.832
+2022,10,British Grand Prix,latifi,3,39,16:59:24,28.438
+2022,10,British Grand Prix,norris,3,40,17:00:36,28.659
+2022,10,British Grand Prix,stroll,3,40,17:01:33,29.78
+2022,11,Austrian Grand Prix,perez,1,1,15:05:03,23.681
+2022,11,Austrian Grand Prix,bottas,1,6,15:10:38,24.677
+2022,11,Austrian Grand Prix,russell,1,11,15:16:24,38.201
+2022,11,Austrian Grand Prix,albon,1,11,15:16:33,22.301
+2022,11,Austrian Grand Prix,ricciardo,1,12,15:17:44,21.356
+2022,11,Austrian Grand Prix,gasly,1,12,15:17:45,22.724
+2022,11,Austrian Grand Prix,latifi,1,12,15:17:50,21.722
+2022,11,Austrian Grand Prix,max_verstappen,1,13,15:18:34,22.022
+2022,11,Austrian Grand Prix,norris,1,14,15:20:05,22.684
+2022,11,Austrian Grand Prix,kevin_magnussen,1,15,15:21:15,22.205
+2022,11,Austrian Grand Prix,ocon,1,16,15:22:24,21.755
+2022,11,Austrian Grand Prix,mick_schumacher,1,16,15:22:28,22.12
+2022,11,Austrian Grand Prix,vettel,1,20,15:27:30,22.112
+2022,11,Austrian Grand Prix,zhou,1,24,15:32:20,22.704
+2022,11,Austrian Grand Prix,leclerc,1,26,15:33:54,21.532
+2022,11,Austrian Grand Prix,tsunoda,1,26,15:34:42,21.749
+2022,11,Austrian Grand Prix,sainz,1,27,15:35:10,21.212
+2022,11,Austrian Grand Prix,alonso,1,27,15:35:56,21.552
+2022,11,Austrian Grand Prix,hamilton,1,28,15:36:38,23.026
+2022,11,Austrian Grand Prix,stroll,1,29,15:38:12,21.431
+2022,11,Austrian Grand Prix,latifi,2,35,15:45:51,21.206
+2022,11,Austrian Grand Prix,max_verstappen,2,36,15:45:57,21.444
+2022,11,Austrian Grand Prix,bottas,2,39,15:50:27,22.278
+2022,11,Austrian Grand Prix,russell,2,40,15:51:25,21.731
+2022,11,Austrian Grand Prix,gasly,2,40,15:51:40,27.61
+2022,11,Austrian Grand Prix,kevin_magnussen,2,41,15:52:37,22.088
+2022,11,Austrian Grand Prix,albon,2,41,15:52:47,22.122
+2022,11,Austrian Grand Prix,mick_schumacher,2,43,15:54:56,22.88
+2022,11,Austrian Grand Prix,norris,2,43,15:55:00,27.324
+2022,11,Austrian Grand Prix,ocon,2,44,15:56:05,22.109
+2022,11,Austrian Grand Prix,ricciardo,2,44,15:56:18,21.889
+2022,11,Austrian Grand Prix,vettel,2,44,15:56:41,21.583
+2022,11,Austrian Grand Prix,zhou,2,46,15:58:57,28.86
+2022,11,Austrian Grand Prix,tsunoda,2,46,15:58:59,21.519
+2022,11,Austrian Grand Prix,leclerc,2,49,16:01:09,21.319
+2022,11,Austrian Grand Prix,stroll,2,48,16:01:18,21.952
+2022,11,Austrian Grand Prix,sainz,2,50,16:02:23,21.492
+2022,11,Austrian Grand Prix,hamilton,2,51,16:04:01,22.697
+2022,11,Austrian Grand Prix,alonso,2,57,16:11:50,21.827
+2022,11,Austrian Grand Prix,leclerc,3,58,16:12:03,21.65
+2022,11,Austrian Grand Prix,max_verstappen,3,58,16:12:09,21.319
+2022,11,Austrian Grand Prix,alonso,3,58,16:13:43,24.252
+2022,12,French Grand Prix,kevin_magnussen,1,8,15:17:07,36.779
+2022,12,French Grand Prix,mick_schumacher,1,9,15:18:50,36.704
+2022,12,French Grand Prix,zhou,1,9,15:18:55,36.444
+2022,12,French Grand Prix,tsunoda,1,11,15:22:23,37.648
+2022,12,French Grand Prix,max_verstappen,1,16,15:29:58,35.266
+2022,12,French Grand Prix,hamilton,1,18,15:33:29,37.189
+2022,12,French Grand Prix,perez,1,18,15:33:34,38.061
+2022,12,French Grand Prix,russell,1,18,15:33:35,38.277
+2022,12,French Grand Prix,alonso,1,18,15:33:47,36.524
+2022,12,French Grand Prix,norris,1,18,15:33:55,37.539
+2022,12,French Grand Prix,ocon,1,18,15:34:00,44.747
+2022,12,French Grand Prix,sainz,1,18,15:34:02,41.458
+2022,12,French Grand Prix,ricciardo,1,18,15:34:05,36.264
+2022,12,French Grand Prix,stroll,1,18,15:34:07,39.844
+2022,12,French Grand Prix,albon,1,18,15:34:13,37.38
+2022,12,French Grand Prix,gasly,1,18,15:34:17,35.969
+2022,12,French Grand Prix,bottas,1,18,15:34:25,37.855
+2022,12,French Grand Prix,kevin_magnussen,2,18,15:34:37,36.403
+2022,12,French Grand Prix,mick_schumacher,2,18,15:34:48,37.003
+2022,12,French Grand Prix,vettel,1,19,15:36:34,36.671
+2022,12,French Grand Prix,latifi,1,19,15:36:38,37.497
+2022,12,French Grand Prix,zhou,2,22,15:42:44,50.79
+2022,12,French Grand Prix,bottas,2,36,16:05:53,36.52
+2022,12,French Grand Prix,latifi,2,38,16:09:37,36.942
+2022,12,French Grand Prix,sainz,2,42,16:15:12,42.292
+2022,13,Hungarian Grand Prix,albon,1,2,15:06:40,31.224
+2022,13,Hungarian Grand Prix,kevin_magnussen,1,6,15:12:24,29.641
+2022,13,Hungarian Grand Prix,tsunoda,1,13,15:22:33,21.577
+2022,13,Hungarian Grand Prix,norris,1,14,15:23:43,23.567
+2022,13,Hungarian Grand Prix,stroll,1,14,15:23:56,21.779
+2022,13,Hungarian Grand Prix,ricciardo,1,15,15:25:20,21.558
+2022,13,Hungarian Grand Prix,vettel,1,15,15:25:23,21.402
+2022,13,Hungarian Grand Prix,russell,1,16,15:26:14,22.763
+2022,13,Hungarian Grand Prix,max_verstappen,1,16,15:26:25,21.351
+2022,13,Hungarian Grand Prix,gasly,1,16,15:26:55,21.675
+2022,13,Hungarian Grand Prix,sainz,1,17,15:27:39,22.82
+2022,13,Hungarian Grand Prix,perez,1,18,15:29:20,21.118
+2022,13,Hungarian Grand Prix,latifi,1,18,15:29:51,21.865
+2022,13,Hungarian Grand Prix,hamilton,1,19,15:30:39,21.699
+2022,13,Hungarian Grand Prix,leclerc,1,21,15:33:16,21.775
+2022,13,Hungarian Grand Prix,alonso,1,21,15:33:45,22.083
+2022,13,Hungarian Grand Prix,mick_schumacher,1,21,15:33:58,22.953
+2022,13,Hungarian Grand Prix,albon,2,21,15:34:22,21.816
+2022,13,Hungarian Grand Prix,ocon,1,23,15:36:35,23.581
+2022,13,Hungarian Grand Prix,bottas,1,26,15:41:08,22.272
+2022,13,Hungarian Grand Prix,zhou,1,27,15:42:36,22.321
+2022,13,Hungarian Grand Prix,tsunoda,2,33,15:51:30,22.016
+2022,13,Hungarian Grand Prix,kevin_magnussen,2,35,15:54:34,23.21
+2022,13,Hungarian Grand Prix,max_verstappen,2,38,15:57:25,21.228
+2022,13,Hungarian Grand Prix,leclerc,2,39,15:58:41,21.972
+2022,13,Hungarian Grand Prix,russell,2,39,15:58:47,21.743
+2022,13,Hungarian Grand Prix,latifi,2,39,16:00:11,22.452
+2022,13,Hungarian Grand Prix,albon,3,40,16:01:49,24.298
+2022,13,Hungarian Grand Prix,mick_schumacher,2,41,16:03:01,22.566
+2022,13,Hungarian Grand Prix,perez,2,42,16:03:23,21.167
+2022,13,Hungarian Grand Prix,norris,2,42,16:03:39,21.855
+2022,13,Hungarian Grand Prix,ricciardo,2,46,16:09:35,21.521
+2022,13,Hungarian Grand Prix,stroll,2,46,16:09:36,21.615
+2022,13,Hungarian Grand Prix,vettel,2,46,16:09:42,25.03
+2022,13,Hungarian Grand Prix,gasly,2,46,16:09:48,21.489
+2022,13,Hungarian Grand Prix,sainz,2,47,16:10:02,23.456
+2022,13,Hungarian Grand Prix,hamilton,2,51,16:15:42,22.095
+2022,13,Hungarian Grand Prix,zhou,2,51,16:17:20,28.218
+2022,13,Hungarian Grand Prix,tsunoda,3,51,16:17:46,22.128
+2022,13,Hungarian Grand Prix,leclerc,3,54,16:20:03,21.544
+2022,13,Hungarian Grand Prix,latifi,3,56,16:24:42,28.777
+2022,13,Hungarian Grand Prix,kevin_magnussen,3,67,16:40:35,23.147
+2022,14,Belgian Grand Prix,leclerc,1,3,15:11:12,24.198
+2022,14,Belgian Grand Prix,latifi,1,3,15:11:25,35.825
+2022,14,Belgian Grand Prix,albon,1,10,15:25:41,23.334
+2022,14,Belgian Grand Prix,gasly,1,10,15:25:49,22.857
+2022,14,Belgian Grand Prix,sainz,1,11,15:27:20,22.543
+2022,14,Belgian Grand Prix,alonso,1,11,15:27:31,22.641
+2022,14,Belgian Grand Prix,kevin_magnussen,1,11,15:27:45,26.815
+2022,14,Belgian Grand Prix,ricciardo,1,12,15:29:33,23.085
+2022,14,Belgian Grand Prix,ocon,1,12,15:29:35,23.511
+2022,14,Belgian Grand Prix,russell,1,13,15:31:15,22.825
+2022,14,Belgian Grand Prix,norris,1,13,15:31:34,23.036
+2022,14,Belgian Grand Prix,perez,1,14,15:33:07,22.349
+2022,14,Belgian Grand Prix,vettel,1,14,15:33:20,23.222
+2022,14,Belgian Grand Prix,zhou,1,14,15:33:31,23.744
+2022,14,Belgian Grand Prix,mick_schumacher,1,14,15:33:42,24.158
+2022,14,Belgian Grand Prix,max_verstappen,1,15,15:34:57,22.882
+2022,14,Belgian Grand Prix,stroll,1,15,15:35:24,23.555
+2022,14,Belgian Grand Prix,latifi,2,15,15:35:37,24.168
+2022,14,Belgian Grand Prix,tsunoda,1,18,15:41:15,30.055
+2022,14,Belgian Grand Prix,gasly,2,22,15:49:05,22.542
+2022,14,Belgian Grand Prix,sainz,2,25,15:54:09,22.75
+2022,14,Belgian Grand Prix,leclerc,2,25,15:54:29,23.189
+2022,14,Belgian Grand Prix,alonso,2,25,15:54:38,23.954
+2022,14,Belgian Grand Prix,albon,2,26,15:56:46,24.415
+2022,14,Belgian Grand Prix,stroll,2,26,15:56:48,23.349
+2022,14,Belgian Grand Prix,perez,2,27,15:57:52,22.65
+2022,14,Belgian Grand Prix,kevin_magnussen,2,27,15:58:52,23.396
+2022,14,Belgian Grand Prix,zhou,2,28,16:00:41,23.364
+2022,14,Belgian Grand Prix,russell,2,29,16:01:48,22.977
+2022,14,Belgian Grand Prix,norris,2,29,16:02:33,23.56
+2022,14,Belgian Grand Prix,max_verstappen,2,30,16:03:17,22.322
+2022,14,Belgian Grand Prix,tsunoda,2,30,16:04:30,24.253
+2022,14,Belgian Grand Prix,mick_schumacher,2,30,16:04:45,24.982
+2022,14,Belgian Grand Prix,ocon,2,32,16:08:04,23.491
+2022,14,Belgian Grand Prix,ricciardo,2,32,16:08:17,23.146
+2022,14,Belgian Grand Prix,vettel,2,33,16:09:55,22.833
+2022,14,Belgian Grand Prix,latifi,3,34,16:12:36,23.414
+2022,14,Belgian Grand Prix,leclerc,3,42,16:26:44,23.334
+2022,15,Dutch Grand Prix,vettel,1,9,15:14:56,22.391
+2022,15,Dutch Grand Prix,gasly,1,11,15:17:31,18.789
+2022,15,Dutch Grand Prix,ricciardo,1,11,15:17:33,19.546
+2022,15,Dutch Grand Prix,alonso,1,12,15:18:45,19.578
+2022,15,Dutch Grand Prix,zhou,1,12,15:18:49,19.548
+2022,15,Dutch Grand Prix,mick_schumacher,1,13,15:20:02,26.813
+2022,15,Dutch Grand Prix,tsunoda,1,13,15:20:05,18.774
+2022,15,Dutch Grand Prix,latifi,1,13,15:20:19,20.284
+2022,15,Dutch Grand Prix,sainz,1,14,15:21:02,29.705
+2022,15,Dutch Grand Prix,perez,1,14,15:21:05,18.835
+2022,15,Dutch Grand Prix,kevin_magnussen,1,14,15:21:35,20.785
+2022,15,Dutch Grand Prix,stroll,1,16,15:23:49,20.205
+2022,15,Dutch Grand Prix,bottas,1,16,15:24:05,19.741
+2022,15,Dutch Grand Prix,leclerc,1,17,15:24:47,19.08
+2022,15,Dutch Grand Prix,norris,1,17,15:25:04,19.303
+2022,15,Dutch Grand Prix,max_verstappen,1,18,15:25:58,19.634
+2022,15,Dutch Grand Prix,ocon,1,18,15:26:30,19.455
+2022,15,Dutch Grand Prix,albon,1,21,15:30:35,19.325
+2022,15,Dutch Grand Prix,latifi,2,26,15:37:39,20.733
+2022,15,Dutch Grand Prix,ricciardo,2,27,15:38:47,19.567
+2022,15,Dutch Grand Prix,hamilton,1,29,15:40:15,19.046
+2022,15,Dutch Grand Prix,russell,1,31,15:42:53,19.359
+2022,15,Dutch Grand Prix,gasly,2,32,15:45:03,18.7
+2022,15,Dutch Grand Prix,mick_schumacher,2,33,15:46:28,21.814
+2022,15,Dutch Grand Prix,bottas,2,34,15:47:42,21.049
+2022,15,Dutch Grand Prix,kevin_magnussen,2,34,15:47:53,23.71
+2022,15,Dutch Grand Prix,vettel,2,35,15:49:07,19.156
+2022,15,Dutch Grand Prix,zhou,2,37,15:51:33,25.433
+2022,15,Dutch Grand Prix,stroll,2,38,15:52:27,20.214
+2022,15,Dutch Grand Prix,perez,2,40,15:54:40,18.738
+2022,15,Dutch Grand Prix,tsunoda,2,42,15:57:54,19.293
+2022,15,Dutch Grand Prix,albon,2,42,15:58:02,19.911
+2022,15,Dutch Grand Prix,sainz,2,43,15:58:43,19.493
+2022,15,Dutch Grand Prix,leclerc,2,45,16:00:48,19.084
+2022,15,Dutch Grand Prix,tsunoda,3,43,16:01:22,52.684
+2022,15,Dutch Grand Prix,norris,2,47,16:04:07,21.117
+2022,15,Dutch Grand Prix,alonso,2,47,16:04:12,21.501
+2022,15,Dutch Grand Prix,max_verstappen,2,48,16:04:44,19.61
+2022,15,Dutch Grand Prix,hamilton,2,48,16:05:02,19.164
+2022,15,Dutch Grand Prix,russell,2,48,16:05:08,20.742
+2022,15,Dutch Grand Prix,mick_schumacher,3,47,16:05:28,20.283
+2022,15,Dutch Grand Prix,kevin_magnussen,3,47,16:05:32,23.663
+2022,15,Dutch Grand Prix,ricciardo,3,47,16:05:38,19.718
+2022,15,Dutch Grand Prix,vettel,3,48,16:07:10,18.709
+2022,15,Dutch Grand Prix,latifi,3,54,16:15:44,20.051
+2022,15,Dutch Grand Prix,max_verstappen,3,56,16:15:47,19.655
+2022,15,Dutch Grand Prix,albon,3,55,16:16:14,20.508
+2022,15,Dutch Grand Prix,leclerc,3,56,16:16:24,19.576
+2022,15,Dutch Grand Prix,perez,3,56,16:16:29,19.25
+2022,15,Dutch Grand Prix,zhou,3,55,16:16:34,20.188
+2022,15,Dutch Grand Prix,ricciardo,4,55,16:16:52,20.295
+2022,15,Dutch Grand Prix,ocon,2,56,16:17:06,21.602
+2022,15,Dutch Grand Prix,stroll,3,56,16:17:12,19.141
+2022,15,Dutch Grand Prix,gasly,3,56,16:17:37,18.572
+2022,15,Dutch Grand Prix,hamilton,3,57,16:18:18,14.155
+2022,15,Dutch Grand Prix,latifi,4,55,16:18:20,14.459
+2022,15,Dutch Grand Prix,russell,3,57,16:18:21,21.363
+2022,15,Dutch Grand Prix,max_verstappen,4,57,16:18:22,14.113
+2022,15,Dutch Grand Prix,albon,4,56,16:18:24,14.114
+2022,15,Dutch Grand Prix,mick_schumacher,4,56,16:18:26,14.144
+2022,15,Dutch Grand Prix,vettel,4,56,16:18:30,14.349
+2022,15,Dutch Grand Prix,leclerc,4,57,16:18:32,14.008
+2022,15,Dutch Grand Prix,kevin_magnussen,4,56,16:18:34,14.175
+2022,15,Dutch Grand Prix,perez,4,57,16:18:36,14.113
+2022,15,Dutch Grand Prix,zhou,4,56,16:18:40,14.128
+2022,15,Dutch Grand Prix,sainz,3,57,16:18:46,21.164
+2022,15,Dutch Grand Prix,norris,3,57,16:18:50,21.264
+2022,15,Dutch Grand Prix,alonso,3,57,16:18:53,15.762
+2022,15,Dutch Grand Prix,ricciardo,5,56,16:19:00,14.493
+2022,15,Dutch Grand Prix,ocon,3,57,16:19:10,14.041
+2022,15,Dutch Grand Prix,stroll,4,57,16:19:11,14.118
+2022,15,Dutch Grand Prix,gasly,4,57,16:19:20,13.973
+2022,16,Italian Grand Prix,perez,1,7,15:13:53,23.698
+2022,16,Italian Grand Prix,leclerc,1,12,15:21:01,23.531
+2022,16,Italian Grand Prix,latifi,1,15,15:26:02,26.782
+2022,16,Italian Grand Prix,gasly,1,18,15:30:13,25.376
+2022,16,Italian Grand Prix,zhou,1,18,15:30:16,25.366
+2022,16,Italian Grand Prix,stroll,1,18,15:30:22,24.254
+2022,16,Italian Grand Prix,ricciardo,1,19,15:31:40,25.164
+2022,16,Italian Grand Prix,de_vries,1,19,15:31:43,24.628
+2022,16,Italian Grand Prix,ocon,1,19,15:31:50,24.336
+2022,16,Italian Grand Prix,tsunoda,1,19,15:31:51,24.009
+2022,16,Italian Grand Prix,russell,1,23,15:37:02,25.075
+2022,16,Italian Grand Prix,kevin_magnussen,1,24,15:39:20,30.164
+2022,16,Italian Grand Prix,max_verstappen,1,25,15:39:43,23.791
+2022,16,Italian Grand Prix,sainz,1,30,15:47:28,23.728
+2022,16,Italian Grand Prix,leclerc,2,33,15:51:22,23.904
+2022,16,Italian Grand Prix,hamilton,1,33,15:52:05,24.282
+2022,16,Italian Grand Prix,mick_schumacher,1,33,15:52:21,24.817
+2022,16,Italian Grand Prix,norris,1,35,15:54:54,26.714
+2022,16,Italian Grand Prix,bottas,1,35,15:55:18,24.758
+2022,16,Italian Grand Prix,perez,2,42,16:05:01,23.299
+2022,16,Italian Grand Prix,russell,2,47,16:11:50,24.114
+2022,16,Italian Grand Prix,kevin_magnussen,2,46,16:12:00,24.846
+2022,16,Italian Grand Prix,sainz,2,47,16:12:01,24.525
+2022,16,Italian Grand Prix,norris,2,47,16:12:41,24.784
+2022,16,Italian Grand Prix,max_verstappen,2,48,16:13:04,24.091
+2022,16,Italian Grand Prix,tsunoda,2,47,16:13:25,23.904
+2022,16,Italian Grand Prix,leclerc,3,48,16:13:27,23.719
+2022,16,Italian Grand Prix,latifi,2,47,16:13:35,24.263
+2022,17,Singapore Grand Prix,kevin_magnussen,1,7,21:23:45,39.247
+2022,17,Singapore Grand Prix,russell,1,21,21:54:16,30.378
+2022,17,Singapore Grand Prix,gasly,1,33,22:19:45,29.867
+2022,17,Singapore Grand Prix,tsunoda,1,33,22:20:11,31.293
+2022,17,Singapore Grand Prix,bottas,1,33,22:20:13,32.167
+2022,17,Singapore Grand Prix,kevin_magnussen,2,33,22:20:17,32.603
+2022,17,Singapore Grand Prix,leclerc,1,34,22:20:56,32.058
+2022,17,Singapore Grand Prix,hamilton,1,34,22:21:36,41.019
+2022,17,Singapore Grand Prix,vettel,1,34,22:21:44,29.704
+2022,17,Singapore Grand Prix,mick_schumacher,1,34,22:22:03,31.201
+2022,17,Singapore Grand Prix,perez,1,35,22:22:51,29.55
+2022,17,Singapore Grand Prix,sainz,1,35,22:23:17,30.603
+2022,17,Singapore Grand Prix,max_verstappen,1,35,22:23:33,29.407
+2022,17,Singapore Grand Prix,stroll,1,35,22:23:50,29.863
+2022,17,Singapore Grand Prix,russell,2,35,22:25:08,29.713
+2022,17,Singapore Grand Prix,norris,1,36,22:25:51,30.528
+2022,17,Singapore Grand Prix,ricciardo,1,36,22:26:23,30.946
+2022,17,Singapore Grand Prix,max_verstappen,2,40,22:36:35,29.775
+2022,17,Singapore Grand Prix,mick_schumacher,2,41,22:39:34,34.722
+2022,17,Singapore Grand Prix,russell,3,41,22:39:46,33.211
+2022,17,Singapore Grand Prix,russell,4,51,22:59:32,29.893
+2022,18,Japanese Grand Prix,gasly,1,1,14:06:24,41.319
+2022,18,Japanese Grand Prix,max_verstappen,1,2,14:08:39,387.399
+2022,18,Japanese Grand Prix,leclerc,1,2,14:08:41,389.973
+2022,18,Japanese Grand Prix,perez,1,2,14:08:44,392.517
+2022,18,Japanese Grand Prix,ocon,1,2,14:08:46,393.601
+2022,18,Japanese Grand Prix,hamilton,1,2,14:08:49,396.504
+2022,18,Japanese Grand Prix,alonso,1,2,14:08:52,396.837
+2022,18,Japanese Grand Prix,russell,1,2,14:08:54,401.057
+2022,18,Japanese Grand Prix,ricciardo,1,2,14:08:57,401.749
+2022,18,Japanese Grand Prix,tsunoda,1,2,14:09:00,402.478
+2022,18,Japanese Grand Prix,mick_schumacher,1,2,14:09:04,400.857
+2022,18,Japanese Grand Prix,stroll,1,2,14:09:07,400.463
+2022,18,Japanese Grand Prix,kevin_magnussen,1,2,14:09:08,402.029
+2022,18,Japanese Grand Prix,norris,1,2,14:09:10,406.256
+2022,18,Japanese Grand Prix,bottas,1,2,14:09:11,407.553
+2022,18,Japanese Grand Prix,latifi,1,2,14:09:14,407.673
+2022,18,Japanese Grand Prix,vettel,1,2,14:09:17,409.647
+2022,18,Japanese Grand Prix,zhou,1,2,14:09:20,410.005
+2022,18,Japanese Grand Prix,gasly,2,2,14:09:22,409.011
+2022,18,Japanese Grand Prix,latifi,2,5,16:23:57,24.785
+2022,18,Japanese Grand Prix,vettel,2,5,16:23:58,24.218
+2022,18,Japanese Grand Prix,norris,2,6,16:25:53,24.595
+2022,18,Japanese Grand Prix,bottas,2,6,16:25:56,24.869
+2022,18,Japanese Grand Prix,max_verstappen,2,7,16:27:26,24.308
+2022,18,Japanese Grand Prix,leclerc,2,7,16:27:27,25.899
+2022,18,Japanese Grand Prix,perez,2,7,16:27:32,25.322
+2022,18,Japanese Grand Prix,ocon,2,7,16:27:34,25.172
+2022,18,Japanese Grand Prix,hamilton,2,7,16:27:36,25.059
+2022,18,Japanese Grand Prix,russell,2,7,16:27:40,28.728
+2022,18,Japanese Grand Prix,tsunoda,2,7,16:27:44,24.439
+2022,18,Japanese Grand Prix,kevin_magnussen,2,7,16:27:47,25.594
+2022,18,Japanese Grand Prix,stroll,2,7,16:27:48,24.005
+2022,18,Japanese Grand Prix,gasly,3,7,16:27:52,24.966
+2022,18,Japanese Grand Prix,alonso,2,8,16:29:28,24.106
+2022,18,Japanese Grand Prix,ricciardo,2,8,16:29:36,25.377
+2022,18,Japanese Grand Prix,zhou,2,9,16:31:37,24.563
+2022,18,Japanese Grand Prix,mick_schumacher,2,11,16:35:25,24.608
+2022,18,Japanese Grand Prix,zhou,3,18,16:48:24,24.266
+2022,18,Japanese Grand Prix,stroll,3,19,16:50:04,23.87
+2022,18,Japanese Grand Prix,gasly,4,19,16:50:13,23.966
+2022,18,Japanese Grand Prix,tsunoda,3,20,16:51:53,23.756
+2022,18,Japanese Grand Prix,alonso,3,22,16:55:11,24.123
+2022,19,United States Grand Prix,latifi,1,5,14:12:42,25.321
+2022,19,United States Grand Prix,albon,1,9,14:19:29,24.624
+2022,19,United States Grand Prix,zhou,1,9,14:19:31,27.326
+2022,19,United States Grand Prix,bottas,1,10,14:21:08,25.013
+2022,19,United States Grand Prix,tsunoda,1,10,14:21:14,23.688
+2022,19,United States Grand Prix,ricciardo,1,10,14:21:17,26.206
+2022,19,United States Grand Prix,gasly,1,11,14:22:51,23.67
+2022,19,United States Grand Prix,hamilton,1,12,14:24:13,24.362
+2022,19,United States Grand Prix,max_verstappen,1,13,14:25:50,23.866
+2022,19,United States Grand Prix,russell,1,13,14:26:03,30.038
+2022,19,United States Grand Prix,perez,1,14,14:27:47,23.403
+2022,19,United States Grand Prix,norris,1,14,14:28:05,24.026
+2022,19,United States Grand Prix,stroll,1,15,14:29:39,25.417
+2022,19,United States Grand Prix,leclerc,1,18,14:34:58,24.314
+2022,19,United States Grand Prix,vettel,1,18,14:35:06,24.307
+2022,19,United States Grand Prix,alonso,1,18,14:35:26,23.87
+2022,19,United States Grand Prix,ocon,1,18,14:35:37,24.816
+2022,19,United States Grand Prix,mick_schumacher,1,18,14:35:37,25.209
+2022,19,United States Grand Prix,kevin_magnussen,1,18,14:35:42,29.039
+2022,19,United States Grand Prix,albon,2,18,14:35:50,24.311
+2022,19,United States Grand Prix,latifi,2,18,14:36:12,24.195
+2022,19,United States Grand Prix,alonso,2,22,14:45:23,39.707
+2022,19,United States Grand Prix,zhou,2,23,14:48:10,25.015
+2022,19,United States Grand Prix,gasly,2,32,15:05:32,28.918
+2022,19,United States Grand Prix,tsunoda,2,33,15:07:16,23.241
+2022,19,United States Grand Prix,mick_schumacher,2,33,15:07:18,24.651
+2022,19,United States Grand Prix,hamilton,2,34,15:08:39,24.135
+2022,19,United States Grand Prix,norris,2,34,15:08:59,23.702
+2022,19,United States Grand Prix,max_verstappen,2,35,15:10:18,32.254
+2022,19,United States Grand Prix,leclerc,2,35,15:10:26,23.755
+2022,19,United States Grand Prix,ricciardo,2,35,15:10:56,24.436
+2022,19,United States Grand Prix,russell,2,36,15:12:10,24.509
+2022,19,United States Grand Prix,perez,2,38,15:15:33,24.801
+2022,19,United States Grand Prix,vettel,2,41,15:20:46,38.157
+2022,19,United States Grand Prix,ocon,2,45,15:28:05,24.711
+2022,19,United States Grand Prix,russell,3,54,15:42:52,23.947
+2022,20,Mexico City Grand Prix,stroll,1,17,14:27:31,23.509
+2022,20,Mexico City Grand Prix,perez,1,23,14:35:10,24.892
+2022,20,Mexico City Grand Prix,latifi,1,23,14:36:14,23.826
+2022,20,Mexico City Grand Prix,mick_schumacher,1,24,14:37:37,23.679
+2022,20,Mexico City Grand Prix,max_verstappen,1,25,14:37:51,22.487
+2022,20,Mexico City Grand Prix,leclerc,1,28,14:42:33,22.193
+2022,20,Mexico City Grand Prix,hamilton,1,29,14:43:26,23.194
+2022,20,Mexico City Grand Prix,sainz,1,29,14:43:52,23.469
+2022,20,Mexico City Grand Prix,tsunoda,1,29,14:44:16,22.468
+2022,20,Mexico City Grand Prix,norris,1,31,14:47:02,22.585
+2022,20,Mexico City Grand Prix,ocon,1,33,14:49:47,22.343
+2022,20,Mexico City Grand Prix,russell,1,34,14:50:27,22.795
+2022,20,Mexico City Grand Prix,vettel,1,38,14:57:10,22.534
+2022,20,Mexico City Grand Prix,albon,1,38,14:57:16,23.182
+2022,20,Mexico City Grand Prix,kevin_magnussen,1,38,14:57:34,23.722
+2022,20,Mexico City Grand Prix,bottas,1,39,14:58:09,23.863
+2022,20,Mexico City Grand Prix,alonso,1,40,14:59:30,23.159
+2022,20,Mexico City Grand Prix,gasly,1,40,15:00:02,29.168
+2022,20,Mexico City Grand Prix,stroll,2,40,15:00:20,23.119
+2022,20,Mexico City Grand Prix,ricciardo,1,44,15:05:25,22.28
+2022,20,Mexico City Grand Prix,zhou,1,45,15:07:02,24.218
+2022,20,Mexico City Grand Prix,latifi,2,52,15:17:55,24.039
+2022,20,Mexico City Grand Prix,russell,2,69,15:39:22,23.118
+2022,21,São Paulo Grand Prix,albon,1,4,15:10:31,24.361
+2022,21,São Paulo Grand Prix,max_verstappen,1,7,15:15:34,30.942
+2022,21,São Paulo Grand Prix,leclerc,1,7,15:15:42,30.08
+2022,21,São Paulo Grand Prix,alonso,1,14,15:24:40,23.478
+2022,21,São Paulo Grand Prix,zhou,1,16,15:27:16,24.332
+2022,21,São Paulo Grand Prix,sainz,1,17,15:28:17,25.206
+2022,21,São Paulo Grand Prix,gasly,1,19,15:31:04,23.46
+2022,21,São Paulo Grand Prix,tsunoda,1,20,15:32:36,23.287
+2022,21,São Paulo Grand Prix,latifi,1,20,15:32:40,28.807
+2022,21,São Paulo Grand Prix,leclerc,2,21,15:34:01,23.172
+2022,21,São Paulo Grand Prix,perez,1,23,15:35:54,22.869
+2022,21,São Paulo Grand Prix,max_verstappen,2,23,15:36:31,31.682
+2022,21,São Paulo Grand Prix,russell,1,24,15:37:06,23.521
+2022,21,São Paulo Grand Prix,norris,1,24,15:37:31,29.338
+2022,21,São Paulo Grand Prix,bottas,1,24,15:37:32,23.908
+2022,21,São Paulo Grand Prix,ocon,1,24,15:37:35,23.868
+2022,21,São Paulo Grand Prix,mick_schumacher,1,24,15:37:40,24.487
+2022,21,São Paulo Grand Prix,albon,2,25,15:39:08,23.352
+2022,21,São Paulo Grand Prix,vettel,1,26,15:40:04,24.248
+2022,21,São Paulo Grand Prix,hamilton,1,29,15:43:41,24.081
+2022,21,São Paulo Grand Prix,stroll,1,29,15:44:14,23.469
+2022,21,São Paulo Grand Prix,latifi,2,32,15:48:45,24.292
+2022,21,São Paulo Grand Prix,alonso,2,35,15:51:56,28.855
+2022,21,São Paulo Grand Prix,gasly,2,35,15:52:05,23.328
+2022,21,São Paulo Grand Prix,sainz,2,36,15:52:50,23.483
+2022,21,São Paulo Grand Prix,zhou,2,37,15:54:45,25.111
+2022,21,São Paulo Grand Prix,tsunoda,2,40,15:58:47,23.645
+2022,21,São Paulo Grand Prix,leclerc,3,44,16:03:38,23.124
+2022,21,São Paulo Grand Prix,bottas,2,45,16:04:45,24.616
+2022,21,São Paulo Grand Prix,vettel,2,45,16:04:49,24.028
+2022,21,São Paulo Grand Prix,norris,2,45,16:04:59,24.669
+2022,21,São Paulo Grand Prix,mick_schumacher,2,46,16:06:22,25.156
+2022,21,São Paulo Grand Prix,perez,2,47,16:06:49,23.152
+2022,21,São Paulo Grand Prix,ocon,2,47,16:07:25,24.445
+2022,21,São Paulo Grand Prix,albon,3,47,16:07:54,23.322
+2022,21,São Paulo Grand Prix,hamilton,2,48,16:08:02,23.415
+2022,21,São Paulo Grand Prix,max_verstappen,3,48,16:08:48,24.102
+2022,21,São Paulo Grand Prix,stroll,2,48,16:08:59,23.764
+2022,21,São Paulo Grand Prix,russell,2,49,16:09:08,23.48
+2022,21,São Paulo Grand Prix,alonso,3,52,16:13:58,23.79
+2022,21,São Paulo Grand Prix,gasly,3,52,16:14:19,23.009
+2022,21,São Paulo Grand Prix,sainz,3,53,16:14:50,23.816
+2022,21,São Paulo Grand Prix,latifi,3,52,16:15:23,23.64
+2022,21,São Paulo Grand Prix,tsunoda,3,54,16:18:28,23.635
+2022,22,Abu Dhabi Grand Prix,albon,1,12,17:21:53,21.793
+2022,22,Abu Dhabi Grand Prix,stroll,1,13,17:23:19,21.814
+2022,22,Abu Dhabi Grand Prix,ocon,1,14,17:24:48,21.895
+2022,22,Abu Dhabi Grand Prix,tsunoda,1,14,17:24:50,21.591
+2022,22,Abu Dhabi Grand Prix,mick_schumacher,1,14,17:24:59,22.276
+2022,22,Abu Dhabi Grand Prix,gasly,1,14,17:25:03,21.855
+2022,22,Abu Dhabi Grand Prix,perez,1,15,17:26:00,21.36
+2022,22,Abu Dhabi Grand Prix,russell,1,15,17:26:08,24.243
+2022,22,Abu Dhabi Grand Prix,norris,1,15,17:26:16,22.234
+2022,22,Abu Dhabi Grand Prix,zhou,1,15,17:26:28,22.435
+2022,22,Abu Dhabi Grand Prix,latifi,1,15,17:26:44,22.423
+2022,22,Abu Dhabi Grand Prix,sainz,1,17,17:29:08,21.93
+2022,22,Abu Dhabi Grand Prix,hamilton,1,18,17:30:48,21.27
+2022,22,Abu Dhabi Grand Prix,alonso,1,19,17:32:33,21.74
+2022,22,Abu Dhabi Grand Prix,ricciardo,1,19,17:32:38,21.893
+2022,22,Abu Dhabi Grand Prix,max_verstappen,1,20,17:33:31,22.735
+2022,22,Abu Dhabi Grand Prix,leclerc,1,21,17:35:10,22.21
+2022,22,Abu Dhabi Grand Prix,vettel,1,25,17:41:51,23.186
+2022,22,Abu Dhabi Grand Prix,kevin_magnussen,1,28,17:46:53,22.387
+2022,22,Abu Dhabi Grand Prix,bottas,1,30,17:49:54,22.573
+2022,22,Abu Dhabi Grand Prix,perez,2,33,17:53:33,21.367
+2022,22,Abu Dhabi Grand Prix,mick_schumacher,2,34,17:55:56,23.53
+2022,22,Abu Dhabi Grand Prix,albon,2,35,17:57:22,21.798
+2022,22,Abu Dhabi Grand Prix,tsunoda,2,38,18:01:49,22.262
+2022,22,Abu Dhabi Grand Prix,sainz,2,39,18:02:41,21.575
+2022,22,Abu Dhabi Grand Prix,russell,2,39,18:02:44,27.931
+2022,22,Abu Dhabi Grand Prix,latifi,2,38,18:02:50,25.174
+2022,22,Abu Dhabi Grand Prix,stroll,2,40,18:04:44,21.802
+2022,22,Abu Dhabi Grand Prix,ocon,2,41,18:06:09,21.734
+2022,22,Abu Dhabi Grand Prix,norris,2,42,18:07:36,21.559
+2022,22,Abu Dhabi Grand Prix,zhou,2,44,18:11:10,23.159
+2023,1,Bahrain Grand Prix,gasly,1,9,18:18:56,25.885
+2023,1,Bahrain Grand Prix,norris,1,10,18:20:31,32.766
+2023,1,Bahrain Grand Prix,tsunoda,1,10,18:20:34,25.267
+2023,1,Bahrain Grand Prix,bottas,1,11,18:22:06,25.399
+2023,1,Bahrain Grand Prix,albon,1,11,18:22:12,25.054
+2023,1,Bahrain Grand Prix,de_vries,1,11,18:22:21,25.018
+2023,1,Bahrain Grand Prix,hulkenberg,1,11,18:22:21,26.075
+2023,1,Bahrain Grand Prix,hamilton,1,12,18:23:40,24.682
+2023,1,Bahrain Grand Prix,ocon,1,12,18:23:50,24.966
+2023,1,Bahrain Grand Prix,sargeant,1,12,18:23:55,25.6
+2023,1,Bahrain Grand Prix,zhou,1,12,18:24:01,25.787
+2023,1,Bahrain Grand Prix,leclerc,1,13,18:25:06,24.345
+2023,1,Bahrain Grand Prix,sainz,1,13,18:25:17,24.5
+2023,1,Bahrain Grand Prix,russell,1,13,18:25:24,27.062
+2023,1,Bahrain Grand Prix,max_verstappen,1,14,18:26:35,24.289
+2023,1,Bahrain Grand Prix,alonso,1,14,18:27:02,25.8
+2023,1,Bahrain Grand Prix,stroll,1,15,18:28:45,25.449
+2023,1,Bahrain Grand Prix,kevin_magnussen,1,15,18:29:10,25.439
+2023,1,Bahrain Grand Prix,ocon,2,15,18:29:11,41.462
+2023,1,Bahrain Grand Prix,perez,1,17,18:31:42,24.264
+2023,1,Bahrain Grand Prix,norris,2,17,18:32:38,33.661
+2023,1,Bahrain Grand Prix,gasly,2,25,18:45:48,24.879
+2023,1,Bahrain Grand Prix,albon,2,26,18:47:25,24.92
+2023,1,Bahrain Grand Prix,tsunoda,2,26,18:47:26,24.372
+2023,1,Bahrain Grand Prix,hulkenberg,2,26,18:47:41,37.769
+2023,1,Bahrain Grand Prix,de_vries,2,27,18:49:16,25.234
+2023,1,Bahrain Grand Prix,norris,3,27,18:49:35,33.467
+2023,1,Bahrain Grand Prix,bottas,2,29,18:52:16,25.643
+2023,1,Bahrain Grand Prix,kevin_magnussen,2,29,18:52:40,25.344
+2023,1,Bahrain Grand Prix,hamilton,2,30,18:53:36,24.69
+2023,1,Bahrain Grand Prix,stroll,2,30,18:53:45,24.639
+2023,1,Bahrain Grand Prix,sargeant,2,30,18:54:09,25.67
+2023,1,Bahrain Grand Prix,sainz,2,31,18:55:11,24.227
+2023,1,Bahrain Grand Prix,russell,2,31,18:55:21,24.406
+2023,1,Bahrain Grand Prix,zhou,2,32,18:57:31,25.282
+2023,1,Bahrain Grand Prix,ocon,3,32,18:58:03,44.518
+2023,1,Bahrain Grand Prix,leclerc,2,33,18:58:16,24.644
+2023,1,Bahrain Grand Prix,perez,2,34,18:59:45,25.091
+2023,1,Bahrain Grand Prix,alonso,2,34,19:00:09,24.869
+2023,1,Bahrain Grand Prix,max_verstappen,2,36,19:02:47,24.91
+2023,1,Bahrain Grand Prix,norris,4,37,19:06:27,33.236
+2023,1,Bahrain Grand Prix,albon,3,40,19:10:51,24.458
+2023,1,Bahrain Grand Prix,gasly,3,40,19:10:52,24.736
+2023,1,Bahrain Grand Prix,tsunoda,3,40,19:10:53,25.818
+2023,1,Bahrain Grand Prix,sargeant,3,40,19:11:05,25.047
+2023,1,Bahrain Grand Prix,kevin_magnussen,3,40,19:11:20,25.125
+2023,1,Bahrain Grand Prix,hulkenberg,3,40,19:11:26,27.08
+2023,1,Bahrain Grand Prix,norris,5,47,19:23:45,30.71
+2023,1,Bahrain Grand Prix,zhou,3,54,19:34:31,30.167
+2023,1,Bahrain Grand Prix,norris,6,54,19:35:35,31.494
+2023,2,Saudi Arabian Grand Prix,piastri,1,1,20:05:36,31.534
+2023,2,Saudi Arabian Grand Prix,norris,1,2,20:07:18,29.444
+2023,2,Saudi Arabian Grand Prix,kevin_magnussen,1,8,20:16:55,20.87
+2023,2,Saudi Arabian Grand Prix,bottas,1,9,20:18:38,21.505
+2023,2,Saudi Arabian Grand Prix,zhou,1,11,20:21:41,21.703
+2023,2,Saudi Arabian Grand Prix,hulkenberg,1,11,20:21:43,21.567
+2023,2,Saudi Arabian Grand Prix,stroll,1,13,20:24:39,21.15
+2023,2,Saudi Arabian Grand Prix,gasly,1,14,20:26:26,20.719
+2023,2,Saudi Arabian Grand Prix,sainz,1,15,20:27:49,20.76
+2023,2,Saudi Arabian Grand Prix,leclerc,1,16,20:29:29,20.026
+2023,2,Saudi Arabian Grand Prix,ocon,1,16,20:29:34,20.762
+2023,2,Saudi Arabian Grand Prix,tsunoda,1,17,20:31:24,21.414
+2023,2,Saudi Arabian Grand Prix,albon,1,17,20:31:32,21.397
+2023,2,Saudi Arabian Grand Prix,de_vries,1,17,20:31:39,21.116
+2023,2,Saudi Arabian Grand Prix,bottas,2,17,20:32:08,22.191
+2023,2,Saudi Arabian Grand Prix,perez,1,18,20:32:46,20.715
+2023,2,Saudi Arabian Grand Prix,alonso,1,18,20:32:54,26.879
+2023,2,Saudi Arabian Grand Prix,russell,1,18,20:33:05,20.828
+2023,2,Saudi Arabian Grand Prix,max_verstappen,1,18,20:33:15,20.824
+2023,2,Saudi Arabian Grand Prix,hamilton,1,18,20:33:24,21.102
+2023,2,Saudi Arabian Grand Prix,sargeant,1,18,20:33:55,21.064
+2023,2,Saudi Arabian Grand Prix,zhou,2,18,20:34:06,21.282
+2023,2,Saudi Arabian Grand Prix,norris,2,19,20:36:25,21.352
+2023,2,Saudi Arabian Grand Prix,bottas,3,35,21:02:57,21.808
+2023,3,Australian Grand Prix,ocon,1,1,15:05:04,18.056
+2023,3,Australian Grand Prix,zhou,1,1,15:05:11,18.951
+2023,3,Australian Grand Prix,sargeant,1,1,15:05:13,18.382
+2023,3,Australian Grand Prix,perez,1,1,15:05:15,17.657
+2023,3,Australian Grand Prix,bottas,1,1,15:05:16,21.659
+2023,3,Australian Grand Prix,sargeant,2,2,15:07:25,19.158
+2023,3,Australian Grand Prix,perez,2,2,15:07:26,17.814
+2023,3,Australian Grand Prix,russell,1,7,15:15:01,19.146
+2023,3,Australian Grand Prix,sainz,1,7,15:15:05,18.319
+2023,3,Australian Grand Prix,kevin_magnussen,1,7,15:15:21,20.789
+2023,3,Australian Grand Prix,hamilton,1,8,15:17:43,925.181
+2023,3,Australian Grand Prix,max_verstappen,1,8,15:17:45,925.112
+2023,3,Australian Grand Prix,alonso,1,8,15:17:48,926.94
+2023,3,Australian Grand Prix,stroll,1,8,15:17:51,927.222
+2023,3,Australian Grand Prix,gasly,1,8,15:17:53,926.996
+2023,3,Australian Grand Prix,hulkenberg,1,8,15:17:55,926.326
+2023,3,Australian Grand Prix,russell,2,8,15:17:59,930.824
+2023,3,Australian Grand Prix,tsunoda,1,8,15:18:02,931.82
+2023,3,Australian Grand Prix,norris,1,8,15:18:04,934.763
+2023,3,Australian Grand Prix,piastri,1,8,15:18:06,934.541
+2023,3,Australian Grand Prix,sainz,2,8,15:18:08,937.024
+2023,3,Australian Grand Prix,de_vries,1,8,15:18:11,937.874
+2023,3,Australian Grand Prix,ocon,2,8,15:18:14,937.929
+2023,3,Australian Grand Prix,perez,3,8,15:18:16,937.512
+2023,3,Australian Grand Prix,zhou,2,8,15:18:19,937.849
+2023,3,Australian Grand Prix,bottas,2,8,15:18:21,937.594
+2023,3,Australian Grand Prix,sargeant,3,8,15:18:23,938.017
+2023,3,Australian Grand Prix,kevin_magnussen,2,8,15:18:27,940.228
+2023,3,Australian Grand Prix,sargeant,4,36,16:15:29,19.018
+2023,3,Australian Grand Prix,de_vries,2,45,16:28:14,18.08
+2023,3,Australian Grand Prix,bottas,3,53,16:39:03,19.825
+2023,3,Australian Grand Prix,piastri,2,54,16:40:06,19.442
+2023,3,Australian Grand Prix,zhou,3,54,16:40:31,21.881
+2023,3,Australian Grand Prix,tsunoda,2,54,16:40:36,18.258
+2023,3,Australian Grand Prix,max_verstappen,2,55,16:41:38,867.756
+2023,3,Australian Grand Prix,hamilton,2,55,16:41:40,871.67
+2023,3,Australian Grand Prix,alonso,2,55,16:41:42,874.306
+2023,3,Australian Grand Prix,bottas,4,54,16:41:44,739.342
+2023,3,Australian Grand Prix,sainz,3,55,16:41:45,874.924
+2023,3,Australian Grand Prix,gasly,2,55,16:41:47,875.21
+2023,3,Australian Grand Prix,stroll,2,55,16:41:50,875.053
+2023,3,Australian Grand Prix,perez,4,55,16:41:53,876.462
+2023,3,Australian Grand Prix,sargeant,5,54,16:41:54,732.022
+2023,3,Australian Grand Prix,norris,2,55,16:41:56,881.064
+2023,3,Australian Grand Prix,hulkenberg,2,55,16:41:58,880.712
+2023,3,Australian Grand Prix,de_vries,3,54,16:42:01,726.783
+2023,3,Australian Grand Prix,ocon,3,55,16:42:03,879.804
+2023,3,Australian Grand Prix,piastri,3,55,16:42:20,864.653
+2023,3,Australian Grand Prix,zhou,4,55,16:42:47,841.565
+2023,3,Australian Grand Prix,tsunoda,3,55,16:42:52,841.82
+2023,3,Australian Grand Prix,bottas,5,55,16:55:40,76.634
+2023,3,Australian Grand Prix,sargeant,6,55,16:55:45,74.2
+2023,3,Australian Grand Prix,de_vries,4,55,16:55:47,73.234
+2023,3,Australian Grand Prix,max_verstappen,3,57,17:02:10,1856.502
+2023,3,Australian Grand Prix,hamilton,3,57,17:02:11,1859.435
+2023,3,Australian Grand Prix,sainz,4,57,17:02:13,1861.554
+2023,3,Australian Grand Prix,hulkenberg,3,57,17:02:14,1869.055
+2023,3,Australian Grand Prix,tsunoda,4,57,17:02:16,1871.209
+2023,3,Australian Grand Prix,norris,3,57,17:02:17,1864.087
+2023,3,Australian Grand Prix,piastri,4,57,17:02:19,1866.226
+2023,3,Australian Grand Prix,zhou,5,57,17:02:22,1864.998
+2023,3,Australian Grand Prix,bottas,6,57,17:02:23,1867.182
+2023,3,Australian Grand Prix,perez,5,57,17:02:25,1853.568
+2023,3,Australian Grand Prix,alonso,3,57,17:02:27,1845.073
+2023,3,Australian Grand Prix,stroll,3,57,17:02:29,1845.925
+2023,4,Azerbaijan Grand Prix,gasly,1,5,15:13:22,20.235
+2023,4,Azerbaijan Grand Prix,bottas,1,6,15:15:14,20.967
+2023,4,Azerbaijan Grand Prix,albon,1,7,15:16:57,21.103
+2023,4,Azerbaijan Grand Prix,tsunoda,1,8,15:18:43,20.497
+2023,4,Azerbaijan Grand Prix,piastri,1,8,15:18:44,20.902
+2023,4,Azerbaijan Grand Prix,sargeant,1,8,15:18:50,21.015
+2023,4,Azerbaijan Grand Prix,hamilton,1,9,15:20:23,20.324
+2023,4,Azerbaijan Grand Prix,norris,1,9,15:20:27,20.346
+2023,4,Azerbaijan Grand Prix,max_verstappen,1,10,15:22:00,20.707
+2023,4,Azerbaijan Grand Prix,kevin_magnussen,1,10,15:22:35,30.951
+2023,4,Azerbaijan Grand Prix,perez,1,11,15:24:20,20.389
+2023,4,Azerbaijan Grand Prix,leclerc,1,11,15:24:25,21.126
+2023,4,Azerbaijan Grand Prix,sainz,1,11,15:24:33,21.97
+2023,4,Azerbaijan Grand Prix,alonso,1,11,15:24:35,23.148
+2023,4,Azerbaijan Grand Prix,stroll,1,11,15:24:42,23.161
+2023,4,Azerbaijan Grand Prix,russell,1,11,15:24:42,20.459
+2023,4,Azerbaijan Grand Prix,zhou,1,11,15:25:01,22.247
+2023,4,Azerbaijan Grand Prix,bottas,2,12,15:27:47,22.354
+2023,4,Azerbaijan Grand Prix,gasly,2,23,15:48:15,21.169
+2023,4,Azerbaijan Grand Prix,bottas,3,34,16:08:14,21.012
+2023,4,Azerbaijan Grand Prix,russell,2,49,16:34:10,21.389
+2023,4,Azerbaijan Grand Prix,hulkenberg,1,49,16:34:47,24.748
+2023,4,Azerbaijan Grand Prix,ocon,1,50,16:36:20,20.367
+2023,5,Miami Grand Prix,sargeant,1,2,15:37:09,48.938
+2023,5,Miami Grand Prix,norris,1,4,15:40:18,24.09
+2023,5,Miami Grand Prix,piastri,1,5,15:41:49,22.205
+2023,5,Miami Grand Prix,kevin_magnussen,1,14,15:55:45,22.616
+2023,5,Miami Grand Prix,gasly,1,15,15:57:16,22.417
+2023,5,Miami Grand Prix,bottas,1,15,15:57:23,23.158
+2023,5,Miami Grand Prix,de_vries,1,15,15:57:33,23.487
+2023,5,Miami Grand Prix,russell,1,17,16:00:18,22.335
+2023,5,Miami Grand Prix,leclerc,1,17,16:00:25,22.068
+2023,5,Miami Grand Prix,sainz,1,18,16:01:46,22.278
+2023,5,Miami Grand Prix,perez,1,20,16:04:48,21.884
+2023,5,Miami Grand Prix,albon,1,22,16:08:22,22.482
+2023,5,Miami Grand Prix,alonso,1,24,16:11:02,22.631
+2023,5,Miami Grand Prix,zhou,1,31,16:22:27,22.796
+2023,5,Miami Grand Prix,hulkenberg,1,33,16:25:26,23.12
+2023,5,Miami Grand Prix,tsunoda,1,36,16:30:01,22.39
+2023,5,Miami Grand Prix,hamilton,1,37,16:31:29,22.15
+2023,5,Miami Grand Prix,ocon,1,39,16:34:33,21.942
+2023,5,Miami Grand Prix,stroll,1,42,16:39:18,22.651
+2023,5,Miami Grand Prix,max_verstappen,1,45,16:42:58,22.688
+2023,6,Monaco Grand Prix,hulkenberg,1,1,15:04:32,32.494
+2023,6,Monaco Grand Prix,zhou,1,1,15:04:37,26.141
+2023,6,Monaco Grand Prix,perez,1,1,15:04:37,24.887
+2023,6,Monaco Grand Prix,albon,1,18,15:27:12,24.29
+2023,6,Monaco Grand Prix,sargeant,1,20,15:30:02,24.376
+2023,6,Monaco Grand Prix,sargeant,2,23,15:34:16,27.774
+2023,6,Monaco Grand Prix,hamilton,1,31,15:43:34,24.594
+2023,6,Monaco Grand Prix,ocon,1,32,15:44:45,25.833
+2023,6,Monaco Grand Prix,sainz,1,33,15:46:05,24.252
+2023,6,Monaco Grand Prix,perez,2,34,15:48:26,32.749
+2023,6,Monaco Grand Prix,leclerc,1,44,16:00:25,24.192
+2023,6,Monaco Grand Prix,gasly,1,47,16:04:16,23.902
+2023,6,Monaco Grand Prix,norris,1,50,16:08:48,24.663
+2023,6,Monaco Grand Prix,bottas,1,51,16:10:46,30.395
+2023,6,Monaco Grand Prix,stroll,1,51,16:10:52,24.656
+2023,6,Monaco Grand Prix,zhou,2,52,16:12:35,25.26
+2023,6,Monaco Grand Prix,albon,2,52,16:12:37,26.99
+2023,6,Monaco Grand Prix,tsunoda,1,53,16:13:18,33.706
+2023,6,Monaco Grand Prix,sargeant,3,52,16:13:19,25.946
+2023,6,Monaco Grand Prix,alonso,1,54,16:13:32,24.414
+2023,6,Monaco Grand Prix,de_vries,1,53,16:13:47,24.539
+2023,6,Monaco Grand Prix,russell,1,54,16:13:57,30.98
+2023,6,Monaco Grand Prix,ocon,2,54,16:14:06,24.707
+2023,6,Monaco Grand Prix,hamilton,2,54,16:14:09,26.685
+2023,6,Monaco Grand Prix,gasly,2,54,16:14:18,29.949
+2023,6,Monaco Grand Prix,perez,3,53,16:14:19,24.217
+2023,6,Monaco Grand Prix,max_verstappen,1,55,16:15:17,24.798
+2023,6,Monaco Grand Prix,piastri,1,54,16:15:18,25.851
+2023,6,Monaco Grand Prix,norris,2,54,16:15:20,33.428
+2023,6,Monaco Grand Prix,alonso,2,55,16:15:37,25.916
+2023,6,Monaco Grand Prix,hulkenberg,2,54,16:16:01,34.725
+2023,6,Monaco Grand Prix,leclerc,2,55,16:16:03,25.713
+2023,6,Monaco Grand Prix,sainz,2,55,16:16:04,29.3
+2023,6,Monaco Grand Prix,kevin_magnussen,1,56,16:20:26,51.052
+2023,6,Monaco Grand Prix,perez,4,57,16:21:27,29.337
+2023,6,Monaco Grand Prix,hulkenberg,3,59,16:25:02,25.672
+2023,6,Monaco Grand Prix,perez,5,70,16:43:16,25.466
+2023,7,Spanish Grand Prix,norris,1,1,15:04:44,37.736
+2023,7,Spanish Grand Prix,bottas,1,5,15:10:18,23.691
+2023,7,Spanish Grand Prix,hulkenberg,1,8,15:14:21,22.298
+2023,7,Spanish Grand Prix,zhou,1,9,15:15:38,23.43
+2023,7,Spanish Grand Prix,de_vries,1,9,15:15:44,22.522
+2023,7,Spanish Grand Prix,tsunoda,1,10,15:17:01,22.176
+2023,7,Spanish Grand Prix,kevin_magnussen,1,10,15:17:06,22.124
+2023,7,Spanish Grand Prix,ocon,1,13,15:21:01,22.112
+2023,7,Spanish Grand Prix,stroll,1,14,15:22:19,22.355
+2023,7,Spanish Grand Prix,sainz,1,15,15:23:33,22.321
+2023,7,Spanish Grand Prix,leclerc,1,16,15:25:17,21.778
+2023,7,Spanish Grand Prix,albon,1,16,15:25:24,23.319
+2023,7,Spanish Grand Prix,piastri,1,17,15:26:32,22.37
+2023,7,Spanish Grand Prix,sargeant,1,17,15:26:49,22.583
+2023,7,Spanish Grand Prix,alonso,1,19,15:29:09,22.558
+2023,7,Spanish Grand Prix,gasly,1,19,15:29:18,23.388
+2023,7,Spanish Grand Prix,norris,2,22,15:33:50,22.85
+2023,7,Spanish Grand Prix,hamilton,1,24,15:35:37,22.575
+2023,7,Spanish Grand Prix,kevin_magnussen,2,24,15:36:26,24.8
+2023,7,Spanish Grand Prix,russell,1,25,15:37:07,22.275
+2023,7,Spanish Grand Prix,max_verstappen,1,26,15:38:06,22.241
+2023,7,Spanish Grand Prix,hulkenberg,2,26,15:39:04,23.257
+2023,7,Spanish Grand Prix,perez,1,27,15:39:57,21.775
+2023,7,Spanish Grand Prix,stroll,2,34,15:49:34,23.371
+2023,7,Spanish Grand Prix,tsunoda,2,34,15:49:38,22.009
+2023,7,Spanish Grand Prix,ocon,2,35,15:50:57,24.11
+2023,7,Spanish Grand Prix,zhou,2,36,15:52:25,22.889
+2023,7,Spanish Grand Prix,sargeant,2,36,15:52:53,23.827
+2023,7,Spanish Grand Prix,albon,2,37,15:54:12,23.449
+2023,7,Spanish Grand Prix,de_vries,2,38,15:55:17,21.976
+2023,7,Spanish Grand Prix,piastri,2,39,15:56:28,22.862
+2023,7,Spanish Grand Prix,gasly,2,39,15:56:30,23.61
+2023,7,Spanish Grand Prix,bottas,2,39,15:56:58,24.097
+2023,7,Spanish Grand Prix,sainz,2,41,15:58:46,22.375
+2023,7,Spanish Grand Prix,leclerc,2,41,15:59:13,23.003
+2023,7,Spanish Grand Prix,kevin_magnussen,3,42,16:00:59,22.291
+2023,7,Spanish Grand Prix,hulkenberg,3,43,16:02:05,24.484
+2023,7,Spanish Grand Prix,alonso,2,44,16:03:01,22.896
+2023,7,Spanish Grand Prix,russell,2,45,16:03:58,22.054
+2023,7,Spanish Grand Prix,hamilton,2,50,16:10:22,22.731
+2023,7,Spanish Grand Prix,perez,2,50,16:10:42,21.537
+2023,7,Spanish Grand Prix,norris,3,50,16:11:39,22.062
+2023,7,Spanish Grand Prix,max_verstappen,2,52,16:12:44,22.357
+2023,8,Canadian Grand Prix,tsunoda,1,1,14:04:32,23.646
+2023,8,Canadian Grand Prix,gasly,1,10,14:16:36,27.515
+2023,8,Canadian Grand Prix,hulkenberg,1,11,14:17:50,24.88
+2023,8,Canadian Grand Prix,stroll,1,11,14:17:53,23.711
+2023,8,Canadian Grand Prix,de_vries,1,11,14:17:56,24.96
+2023,8,Canadian Grand Prix,max_verstappen,1,12,14:18:49,23.644
+2023,8,Canadian Grand Prix,hamilton,1,12,14:18:59,24.339
+2023,8,Canadian Grand Prix,alonso,1,12,14:19:00,24.031
+2023,8,Canadian Grand Prix,ocon,1,12,14:19:12,24.402
+2023,8,Canadian Grand Prix,piastri,1,12,14:19:16,24.828
+2023,8,Canadian Grand Prix,norris,1,12,14:19:24,25.862
+2023,8,Canadian Grand Prix,albon,1,12,14:19:25,25.064
+2023,8,Canadian Grand Prix,zhou,1,12,14:19:31,24.161
+2023,8,Canadian Grand Prix,russell,1,12,14:19:55,88.943
+2023,8,Canadian Grand Prix,stroll,2,27,14:42:23,23.839
+2023,8,Canadian Grand Prix,hulkenberg,2,31,14:47:37,24.2
+2023,8,Canadian Grand Prix,zhou,2,32,14:48:55,27.509
+2023,8,Canadian Grand Prix,gasly,2,33,14:50:14,24.117
+2023,8,Canadian Grand Prix,tsunoda,2,34,14:51:31,27.523
+2023,8,Canadian Grand Prix,norris,2,35,14:52:42,23.57
+2023,8,Canadian Grand Prix,kevin_magnussen,1,35,14:53:34,24.909
+2023,8,Canadian Grand Prix,ocon,2,36,14:53:56,23.698
+2023,8,Canadian Grand Prix,bottas,1,36,14:53:58,24.038
+2023,8,Canadian Grand Prix,perez,1,37,14:55:06,23.281
+2023,8,Canadian Grand Prix,piastri,2,37,14:55:21,23.436
+2023,8,Canadian Grand Prix,sainz,1,38,14:56:16,24.133
+2023,8,Canadian Grand Prix,leclerc,1,39,14:57:32,24.343
+2023,8,Canadian Grand Prix,hamilton,2,40,14:58:46,23.749
+2023,8,Canadian Grand Prix,alonso,2,41,14:59:58,23.928
+2023,8,Canadian Grand Prix,max_verstappen,2,42,15:01:10,23.91
+2023,8,Canadian Grand Prix,de_vries,2,50,15:13:30,23.786
+2023,8,Canadian Grand Prix,kevin_magnussen,2,53,15:17:18,24.515
+2023,8,Canadian Grand Prix,perez,2,68,15:34:57,23.218
+2023,9,Austrian Grand Prix,kevin_magnussen,1,1,15:04:16,26.587
+2023,9,Austrian Grand Prix,tsunoda,1,1,15:04:31,29.691
+2023,9,Austrian Grand Prix,max_verstappen,1,2,15:05:57,16.369
+2023,9,Austrian Grand Prix,leclerc,1,2,15:05:59,16.393
+2023,9,Austrian Grand Prix,sainz,1,2,15:06:01,16.38
+2023,9,Austrian Grand Prix,hamilton,1,2,15:06:03,16.415
+2023,9,Austrian Grand Prix,norris,1,2,15:06:05,18.076
+2023,9,Austrian Grand Prix,alonso,1,2,15:06:08,16.6
+2023,9,Austrian Grand Prix,hulkenberg,1,2,15:06:09,16.778
+2023,9,Austrian Grand Prix,stroll,1,2,15:06:11,16.646
+2023,9,Austrian Grand Prix,gasly,1,2,15:06:12,16.38
+2023,9,Austrian Grand Prix,albon,1,2,15:06:13,16.737
+2023,9,Austrian Grand Prix,russell,1,2,15:06:17,17.946
+2023,9,Austrian Grand Prix,ocon,1,2,15:06:19,18.143
+2023,9,Austrian Grand Prix,perez,1,2,15:06:20,17.428
+2023,9,Austrian Grand Prix,zhou,1,2,15:06:22,17.467
+2023,9,Austrian Grand Prix,piastri,1,2,15:06:23,17.324
+2023,9,Austrian Grand Prix,sargeant,1,2,15:06:25,17.337
+2023,9,Austrian Grand Prix,bottas,1,2,15:06:27,17.13
+2023,9,Austrian Grand Prix,de_vries,1,2,15:06:28,17.033
+2023,9,Austrian Grand Prix,kevin_magnussen,2,2,15:06:31,25.654
+2023,9,Austrian Grand Prix,tsunoda,2,2,15:06:33,16.246
+2023,9,Austrian Grand Prix,zhou,2,8,15:14:10,24.374
+2023,9,Austrian Grand Prix,hulkenberg,2,11,15:17:41,21.891
+2023,9,Austrian Grand Prix,de_vries,2,12,15:19:01,21.333
+2023,9,Austrian Grand Prix,hamilton,2,14,15:21:10,21.993
+2023,9,Austrian Grand Prix,norris,2,14,15:21:12,21.29
+2023,9,Austrian Grand Prix,gasly,2,14,15:21:20,21.814
+2023,9,Austrian Grand Prix,albon,2,14,15:21:22,21.562
+2023,9,Austrian Grand Prix,russell,2,14,15:21:23,22.262
+2023,9,Austrian Grand Prix,ocon,2,14,15:21:26,22.028
+2023,9,Austrian Grand Prix,piastri,2,14,15:21:27,22.467
+2023,9,Austrian Grand Prix,sargeant,2,14,15:21:32,23.194
+2023,9,Austrian Grand Prix,leclerc,2,15,15:22:36,23.425
+2023,9,Austrian Grand Prix,sainz,2,15,15:22:41,26.283
+2023,9,Austrian Grand Prix,alonso,2,15,15:22:48,22.371
+2023,9,Austrian Grand Prix,stroll,2,15,15:22:54,24.332
+2023,9,Austrian Grand Prix,bottas,2,21,15:30:27,31.785
+2023,9,Austrian Grand Prix,piastri,3,22,15:31:40,29.912
+2023,9,Austrian Grand Prix,tsunoda,3,23,15:32:50,27.286
+2023,9,Austrian Grand Prix,max_verstappen,2,24,15:33:13,21.365
+2023,9,Austrian Grand Prix,perez,2,25,15:34:47,21.655
+2023,9,Austrian Grand Prix,kevin_magnussen,3,34,15:46:08,22.25
+2023,9,Austrian Grand Prix,stroll,3,36,15:48:10,22.05
+2023,9,Austrian Grand Prix,de_vries,3,37,15:49:41,21.074
+2023,9,Austrian Grand Prix,zhou,3,38,15:50:48,21.91
+2023,9,Austrian Grand Prix,ocon,3,40,15:52:55,30.427
+2023,9,Austrian Grand Prix,bottas,3,40,15:53:22,21.975
+2023,9,Austrian Grand Prix,norris,3,41,15:53:39,22.088
+2023,9,Austrian Grand Prix,russell,3,41,15:53:57,21.702
+2023,9,Austrian Grand Prix,albon,3,41,15:54:04,27.683
+2023,9,Austrian Grand Prix,piastri,4,41,15:54:36,22.313
+2023,9,Austrian Grand Prix,hamilton,3,42,15:54:50,27.724
+2023,9,Austrian Grand Prix,sargeant,3,43,15:56:40,21.543
+2023,9,Austrian Grand Prix,tsunoda,4,43,15:56:56,21.392
+2023,9,Austrian Grand Prix,alonso,3,44,15:57:15,21.993
+2023,9,Austrian Grand Prix,gasly,3,44,15:57:30,27.804
+2023,9,Austrian Grand Prix,sainz,3,45,15:58:10,28.583
+2023,9,Austrian Grand Prix,leclerc,3,47,16:00:26,21.47
+2023,9,Austrian Grand Prix,max_verstappen,3,49,16:02:31,21.641
+2023,9,Austrian Grand Prix,perez,3,50,16:04:07,21.267
+2023,9,Austrian Grand Prix,stroll,4,54,16:09:28,21.837
+2023,9,Austrian Grand Prix,max_verstappen,4,69,16:25:43,21.328
+2023,10,British Grand Prix,hulkenberg,1,7,15:14:17,41.972
+2023,10,British Grand Prix,tsunoda,1,14,15:25:15,28.353
+2023,10,British Grand Prix,leclerc,1,18,15:31:08,28.244
+2023,10,British Grand Prix,zhou,1,24,15:40:56,29.177
+2023,10,British Grand Prix,sainz,1,26,15:43:36,28.869
+2023,10,British Grand Prix,de_vries,1,27,15:45:34,28.242
+2023,10,British Grand Prix,russell,1,28,15:46:37,29.455
+2023,10,British Grand Prix,perez,1,28,15:46:50,28.06
+2023,10,British Grand Prix,piastri,1,29,15:48:05,28.655
+2023,10,British Grand Prix,sargeant,1,29,15:48:37,28.847
+2023,10,British Grand Prix,gasly,1,31,15:51:30,28.458
+2023,10,British Grand Prix,stroll,1,31,15:51:39,28.561
+2023,10,British Grand Prix,albon,1,32,15:53:10,29.634
+2023,10,British Grand Prix,leclerc,2,32,15:53:11,28.805
+2023,10,British Grand Prix,bottas,1,32,15:53:38,29.662
+2023,10,British Grand Prix,tsunoda,2,32,15:53:48,28.603
+2023,10,British Grand Prix,de_vries,2,32,15:53:55,28.413
+2023,10,British Grand Prix,hulkenberg,2,32,15:54:11,30.003
+2023,10,British Grand Prix,max_verstappen,1,33,15:54:29,29.056
+2023,10,British Grand Prix,norris,1,33,15:54:43,28.438
+2023,10,British Grand Prix,hamilton,1,33,15:54:58,29.169
+2023,10,British Grand Prix,alonso,1,33,15:55:09,28.679
+2023,10,British Grand Prix,zhou,2,33,15:56:08,28.709
+2023,10,British Grand Prix,zhou,3,36,16:02:39,34.374
+2023,11,Hungarian Grand Prix,albon,1,8,15:14:47,22.076
+2023,11,Hungarian Grand Prix,stroll,1,9,15:16:10,21.91
+2023,11,Hungarian Grand Prix,tsunoda,1,9,15:16:10,26.17
+2023,11,Hungarian Grand Prix,bottas,1,9,15:16:11,22.114
+2023,11,Hungarian Grand Prix,zhou,1,10,15:17:40,29.211
+2023,11,Hungarian Grand Prix,sargeant,1,13,15:21:59,24.001
+2023,11,Hungarian Grand Prix,kevin_magnussen,1,14,15:23:24,22.753
+2023,11,Hungarian Grand Prix,sainz,1,15,15:24:37,21.402
+2023,11,Hungarian Grand Prix,hamilton,1,16,15:25:56,21.974
+2023,11,Hungarian Grand Prix,hulkenberg,1,16,15:26:11,22.922
+2023,11,Hungarian Grand Prix,norris,1,17,15:27:16,21.541
+2023,11,Hungarian Grand Prix,leclerc,1,17,15:27:23,28.404
+2023,11,Hungarian Grand Prix,piastri,1,18,15:28:39,21.171
+2023,11,Hungarian Grand Prix,ricciardo,1,18,15:29:10,21.958
+2023,11,Hungarian Grand Prix,alonso,1,20,15:31:46,22.916
+2023,11,Hungarian Grand Prix,max_verstappen,1,23,15:35:32,21.407
+2023,11,Hungarian Grand Prix,perez,1,24,15:37:20,21.862
+2023,11,Hungarian Grand Prix,russell,1,28,15:43:20,21.886
+2023,11,Hungarian Grand Prix,ricciardo,2,29,15:45:13,22.203
+2023,11,Hungarian Grand Prix,albon,2,31,15:47:54,21.762
+2023,11,Hungarian Grand Prix,stroll,2,34,15:52:02,22.403
+2023,11,Hungarian Grand Prix,sargeant,2,34,15:52:24,22.197
+2023,11,Hungarian Grand Prix,hulkenberg,2,38,15:57:58,21.955
+2023,11,Hungarian Grand Prix,zhou,2,38,15:58:02,22.853
+2023,11,Hungarian Grand Prix,bottas,2,40,16:00:39,23.242
+2023,11,Hungarian Grand Prix,kevin_magnussen,2,41,16:02:32,22.152
+2023,11,Hungarian Grand Prix,piastri,2,42,16:02:48,22.03
+2023,11,Hungarian Grand Prix,perez,2,42,16:02:51,20.88
+2023,11,Hungarian Grand Prix,leclerc,2,43,16:04:31,21.452
+2023,11,Hungarian Grand Prix,alonso,2,43,16:04:39,24.152
+2023,11,Hungarian Grand Prix,norris,2,44,16:05:28,21.43
+2023,11,Hungarian Grand Prix,sainz,2,44,16:05:56,22.051
+2023,11,Hungarian Grand Prix,tsunoda,2,44,16:06:33,21.181
+2023,11,Hungarian Grand Prix,russell,2,46,16:08:49,21.675
+2023,11,Hungarian Grand Prix,hamilton,2,49,16:12:41,21.728
+2023,11,Hungarian Grand Prix,max_verstappen,2,51,16:14:53,21.68
+2023,12,Belgian Grand Prix,norris,1,5,15:13:27,25.012
+2023,12,Belgian Grand Prix,kevin_magnussen,1,5,15:13:30,23.638
+2023,12,Belgian Grand Prix,ricciardo,1,5,15:13:31,22.843
+2023,12,Belgian Grand Prix,ocon,1,6,15:15:23,23.085
+2023,12,Belgian Grand Prix,bottas,1,6,15:15:24,23.362
+2023,12,Belgian Grand Prix,albon,1,7,15:17:14,25.015
+2023,12,Belgian Grand Prix,sainz,1,7,15:17:20,23.303
+2023,12,Belgian Grand Prix,zhou,1,7,15:17:21,24.449
+2023,12,Belgian Grand Prix,sargeant,1,8,15:19:14,23.57
+2023,12,Belgian Grand Prix,tsunoda,1,9,15:20:59,22.61
+2023,12,Belgian Grand Prix,alonso,1,10,15:22:48,23.085
+2023,12,Belgian Grand Prix,hamilton,1,12,15:26:27,23.09
+2023,12,Belgian Grand Prix,hulkenberg,1,12,15:26:56,24.571
+2023,12,Belgian Grand Prix,perez,1,13,15:28:09,23.684
+2023,12,Belgian Grand Prix,leclerc,1,13,15:28:16,23.224
+2023,12,Belgian Grand Prix,max_verstappen,1,14,15:30:04,22.887
+2023,12,Belgian Grand Prix,norris,2,17,15:36:37,23.744
+2023,12,Belgian Grand Prix,stroll,1,20,15:42:12,25.397
+2023,12,Belgian Grand Prix,russell,1,22,15:46:00,23.837
+2023,12,Belgian Grand Prix,ricciardo,2,22,15:46:18,23.29
+2023,12,Belgian Grand Prix,gasly,1,23,15:48:00,25.664
+2023,12,Belgian Grand Prix,albon,2,23,15:48:02,23.596
+2023,12,Belgian Grand Prix,tsunoda,2,24,15:49:52,22.737
+2023,12,Belgian Grand Prix,bottas,2,24,15:50:02,23.786
+2023,12,Belgian Grand Prix,hulkenberg,2,24,15:50:04,25.238
+2023,12,Belgian Grand Prix,sargeant,2,24,15:50:09,23.938
+2023,12,Belgian Grand Prix,ocon,2,25,15:51:50,23.339
+2023,12,Belgian Grand Prix,kevin_magnussen,2,25,15:51:55,23.572
+2023,12,Belgian Grand Prix,zhou,2,25,15:52:01,24.045
+2023,12,Belgian Grand Prix,hamilton,2,27,15:55:00,23.023
+2023,12,Belgian Grand Prix,leclerc,2,28,15:56:48,23.148
+2023,12,Belgian Grand Prix,perez,2,29,15:58:34,22.71
+2023,12,Belgian Grand Prix,alonso,2,29,15:59:01,23.798
+2023,12,Belgian Grand Prix,max_verstappen,2,30,16:00:16,23.012
+2023,12,Belgian Grand Prix,albon,3,33,16:07:06,23.529
+2023,12,Belgian Grand Prix,sargeant,3,34,16:09:09,23.109
+2023,12,Belgian Grand Prix,hamilton,3,42,16:23:05,23.156
+2023,13,Dutch Grand Prix,perez,1,1,15:04:43,22.666
+2023,13,Dutch Grand Prix,leclerc,1,1,15:04:46,32.686
+2023,13,Dutch Grand Prix,gasly,1,1,15:04:47,28.469
+2023,13,Dutch Grand Prix,zhou,1,1,15:04:49,23.088
+2023,13,Dutch Grand Prix,tsunoda,1,1,15:04:50,32.321
+2023,13,Dutch Grand Prix,lawson,1,1,15:04:53,42.641
+2023,13,Dutch Grand Prix,kevin_magnussen,1,1,15:04:55,31.341
+2023,13,Dutch Grand Prix,max_verstappen,1,2,15:06:25,20.379
+2023,13,Dutch Grand Prix,alonso,1,2,15:06:26,20.647
+2023,13,Dutch Grand Prix,sainz,1,2,15:06:31,20.973
+2023,13,Dutch Grand Prix,ocon,1,2,15:06:39,22.534
+2023,13,Dutch Grand Prix,norris,1,3,15:08:18,20.17
+2023,13,Dutch Grand Prix,hamilton,1,3,15:08:35,20.266
+2023,13,Dutch Grand Prix,russell,1,4,15:10:00,21.201
+2023,13,Dutch Grand Prix,stroll,1,4,15:10:16,20.036
+2023,13,Dutch Grand Prix,kevin_magnussen,2,9,15:16:59,20.137
+2023,13,Dutch Grand Prix,hamilton,2,9,15:17:26,19.97
+2023,13,Dutch Grand Prix,stroll,2,9,15:17:44,20.208
+2023,13,Dutch Grand Prix,zhou,2,10,15:18:09,20.231
+2023,13,Dutch Grand Prix,alonso,2,10,15:18:10,20.109
+2023,13,Dutch Grand Prix,sainz,2,10,15:18:16,19.511
+2023,13,Dutch Grand Prix,tsunoda,2,10,15:18:24,18.904
+2023,13,Dutch Grand Prix,ocon,2,10,15:18:26,19.795
+2023,13,Dutch Grand Prix,norris,2,10,15:18:33,20.395
+2023,13,Dutch Grand Prix,lawson,2,10,15:18:37,30.836
+2023,13,Dutch Grand Prix,russell,2,10,15:18:55,20.148
+2023,13,Dutch Grand Prix,max_verstappen,2,11,15:19:24,19.289
+2023,13,Dutch Grand Prix,gasly,2,11,15:19:34,19.518
+2023,13,Dutch Grand Prix,leclerc,2,11,15:19:46,27.202
+2023,13,Dutch Grand Prix,perez,2,12,15:20:46,19.46
+2023,13,Dutch Grand Prix,piastri,1,15,15:25:18,18.979
+2023,13,Dutch Grand Prix,bottas,1,16,15:27:09,20.187
+2023,13,Dutch Grand Prix,hulkenberg,1,16,15:27:10,20.438
+2023,13,Dutch Grand Prix,russell,3,16,15:27:30,19.607
+2023,13,Dutch Grand Prix,stroll,3,16,15:27:53,19.653
+2023,13,Dutch Grand Prix,lawson,3,17,15:29:22,19.6
+2023,13,Dutch Grand Prix,stroll,4,34,15:53:38,19.923
+2023,13,Dutch Grand Prix,kevin_magnussen,3,35,15:54:48,20.51
+2023,13,Dutch Grand Prix,zhou,3,37,15:57:19,20.469
+2023,13,Dutch Grand Prix,sainz,3,41,16:02:07,19.398
+2023,13,Dutch Grand Prix,norris,3,42,16:03:37,18.878
+2023,13,Dutch Grand Prix,ocon,3,43,16:04:50,19.024
+2023,13,Dutch Grand Prix,albon,1,44,16:06:01,19.667
+2023,13,Dutch Grand Prix,perez,3,45,16:06:58,18.789
+2023,13,Dutch Grand Prix,hamilton,3,45,16:07:26,19.327
+2023,13,Dutch Grand Prix,gasly,3,46,16:08:21,25.404
+2023,13,Dutch Grand Prix,piastri,2,46,16:08:46,19.12
+2023,13,Dutch Grand Prix,lawson,4,46,16:09:09,19.192
+2023,13,Dutch Grand Prix,bottas,2,47,16:10:17,20.213
+2023,13,Dutch Grand Prix,alonso,3,48,16:10:51,25.147
+2023,13,Dutch Grand Prix,hulkenberg,2,48,16:11:31,19.713
+2023,13,Dutch Grand Prix,max_verstappen,3,49,16:11:52,18.706
+2023,13,Dutch Grand Prix,bottas,3,59,16:25:45,19.735
+2023,13,Dutch Grand Prix,lawson,5,59,16:25:48,19.307
+2023,13,Dutch Grand Prix,perez,4,60,16:26:00,27.596
+2023,13,Dutch Grand Prix,gasly,4,60,16:26:21,20.417
+2023,13,Dutch Grand Prix,sainz,4,60,16:26:22,19.838
+2023,13,Dutch Grand Prix,hamilton,4,60,16:26:30,20.779
+2023,13,Dutch Grand Prix,russell,4,60,16:26:34,24.019
+2023,13,Dutch Grand Prix,norris,4,60,16:26:35,19.871
+2023,13,Dutch Grand Prix,piastri,3,60,16:26:40,22.376
+2023,13,Dutch Grand Prix,tsunoda,3,60,16:26:50,20.602
+2023,13,Dutch Grand Prix,zhou,4,60,16:26:53,21.439
+2023,13,Dutch Grand Prix,stroll,5,60,16:26:58,21.532
+2023,13,Dutch Grand Prix,hulkenberg,3,60,16:26:58,23.582
+2023,13,Dutch Grand Prix,kevin_magnussen,4,60,16:27:09,23.584
+2023,13,Dutch Grand Prix,max_verstappen,4,61,16:27:10,19.429
+2023,13,Dutch Grand Prix,alonso,4,61,16:27:35,20.655
+2023,13,Dutch Grand Prix,albon,2,61,16:27:57,21.3
+2023,13,Dutch Grand Prix,ocon,4,61,16:28:03,22.096
+2023,13,Dutch Grand Prix,max_verstappen,5,63,16:30:26,20.402
+2023,13,Dutch Grand Prix,perez,5,63,16:31:04,2461.612
+2023,13,Dutch Grand Prix,norris,5,63,16:31:28,2443.212
+2023,13,Dutch Grand Prix,russell,5,63,16:31:31,2446.251
+2023,13,Dutch Grand Prix,albon,3,63,16:31:37,2443.475
+2023,13,Dutch Grand Prix,piastri,4,63,16:31:49,2434.653
+2023,13,Dutch Grand Prix,ocon,5,63,16:31:53,2432.201
+2023,13,Dutch Grand Prix,tsunoda,4,63,16:32:13,2414.895
+2023,13,Dutch Grand Prix,stroll,6,63,16:32:20,2410.734
+2023,13,Dutch Grand Prix,hulkenberg,4,63,16:32:22,2410.704
+2023,13,Dutch Grand Prix,bottas,4,63,16:32:29,2405.113
+2023,13,Dutch Grand Prix,lawson,6,63,16:32:43,2396.34
+2023,13,Dutch Grand Prix,kevin_magnussen,5,63,16:32:48,2394.733
+2023,13,Dutch Grand Prix,max_verstappen,6,64,16:32:50,2483.382
+2023,13,Dutch Grand Prix,alonso,5,64,16:33:22,2455.302
+2023,13,Dutch Grand Prix,gasly,5,64,16:33:40,2443.169
+2023,13,Dutch Grand Prix,sainz,5,64,16:33:44,2443.147
+2023,13,Dutch Grand Prix,hamilton,5,64,16:33:59,2431.108
+2023,13,Dutch Grand Prix,perez,6,64,17:13:46,35.592
+2023,13,Dutch Grand Prix,norris,6,64,17:13:49,44.272
+2023,13,Dutch Grand Prix,russell,6,64,17:13:59,39.845
+2023,13,Dutch Grand Prix,albon,4,64,17:14:02,39.234
+2023,13,Dutch Grand Prix,piastri,5,64,17:14:06,38.453
+2023,13,Dutch Grand Prix,ocon,6,64,17:14:09,37.037
+2023,13,Dutch Grand Prix,tsunoda,5,64,17:14:14,34.901
+2023,13,Dutch Grand Prix,stroll,7,64,17:14:17,33.553
+2023,13,Dutch Grand Prix,hulkenberg,5,64,17:14:19,32.884
+2023,13,Dutch Grand Prix,bottas,5,64,17:14:22,32.518
+2023,13,Dutch Grand Prix,lawson,7,64,17:14:27,31.306
+2023,13,Dutch Grand Prix,kevin_magnussen,6,64,17:14:31,30.628
+2023,13,Dutch Grand Prix,russell,7,67,17:20:51,22.379
+2023,14,Italian Grand Prix,gasly,1,10,15:38:07,27.376
+2023,14,Italian Grand Prix,zhou,1,11,15:39:33,24.396
+2023,14,Italian Grand Prix,kevin_magnussen,1,12,15:41:12,24.66
+2023,14,Italian Grand Prix,lawson,1,13,15:42:27,24.212
+2023,14,Italian Grand Prix,hulkenberg,1,14,15:43:56,26.095
+2023,14,Italian Grand Prix,sargeant,1,14,15:43:57,24.779
+2023,14,Italian Grand Prix,albon,1,15,15:45:13,24.538
+2023,14,Italian Grand Prix,sainz,1,19,15:50:52,25.183
+2023,14,Italian Grand Prix,russell,1,19,15:50:56,24.215
+2023,14,Italian Grand Prix,max_verstappen,1,20,15:52:13,24.228
+2023,14,Italian Grand Prix,leclerc,1,20,15:52:19,23.931
+2023,14,Italian Grand Prix,stroll,1,20,15:52:50,25.667
+2023,14,Italian Grand Prix,perez,1,21,15:53:46,23.819
+2023,14,Italian Grand Prix,alonso,1,21,15:54:03,24.798
+2023,14,Italian Grand Prix,norris,1,22,15:55:26,23.727
+2023,14,Italian Grand Prix,piastri,1,23,15:56:53,24.133
+2023,14,Italian Grand Prix,ocon,1,24,15:58:45,24.249
+2023,14,Italian Grand Prix,bottas,1,25,16:00:06,24.658
+2023,14,Italian Grand Prix,hamilton,1,27,16:02:46,24.255
+2023,14,Italian Grand Prix,gasly,2,31,16:09:08,24.686
+2023,14,Italian Grand Prix,lawson,2,33,16:11:56,24.281
+2023,14,Italian Grand Prix,zhou,2,33,16:11:58,25.959
+2023,14,Italian Grand Prix,kevin_magnussen,2,33,16:12:15,24.765
+2023,14,Italian Grand Prix,hulkenberg,2,39,16:20:52,24.328
+2023,14,Italian Grand Prix,piastri,2,41,16:23:21,31.799
+2023,15,Singapore Grand Prix,zhou,1,2,20:07:21,30.032
+2023,15,Singapore Grand Prix,sargeant,1,19,20:36:42,63.543
+2023,15,Singapore Grand Prix,sainz,1,20,20:37:19,29.499
+2023,15,Singapore Grand Prix,leclerc,1,20,20:37:28,32.888
+2023,15,Singapore Grand Prix,russell,1,20,20:37:29,29.976
+2023,15,Singapore Grand Prix,norris,1,20,20:37:31,29.485
+2023,15,Singapore Grand Prix,hamilton,1,20,20:37:33,32.631
+2023,15,Singapore Grand Prix,alonso,1,20,20:37:39,30.67
+2023,15,Singapore Grand Prix,ocon,1,20,20:37:43,29.755
+2023,15,Singapore Grand Prix,kevin_magnussen,1,20,20:37:50,31.475
+2023,15,Singapore Grand Prix,hulkenberg,1,20,20:37:53,35.497
+2023,15,Singapore Grand Prix,gasly,1,20,20:37:54,31.802
+2023,15,Singapore Grand Prix,lawson,1,20,20:37:55,32.348
+2023,15,Singapore Grand Prix,piastri,1,20,20:37:58,29.369
+2023,15,Singapore Grand Prix,albon,1,20,20:37:59,30.138
+2023,15,Singapore Grand Prix,zhou,2,20,20:38:30,30.637
+2023,15,Singapore Grand Prix,perez,1,39,21:11:53,28.977
+2023,15,Singapore Grand Prix,max_verstappen,1,40,21:13:21,29.698
+2023,15,Singapore Grand Prix,bottas,1,40,21:13:47,30.487
+2023,15,Singapore Grand Prix,albon,2,43,21:18:51,29.787
+2023,15,Singapore Grand Prix,kevin_magnussen,2,43,21:19:04,33.078
+2023,15,Singapore Grand Prix,sargeant,2,43,21:19:17,31.018
+2023,15,Singapore Grand Prix,russell,2,44,21:20:21,30.039
+2023,15,Singapore Grand Prix,hamilton,2,44,21:20:24,33.581
+2023,15,Singapore Grand Prix,alonso,2,44,21:20:59,52.708
+2023,16,Japanese Grand Prix,albon,1,1,14:06:29,50.143
+2023,16,Japanese Grand Prix,zhou,1,1,14:06:34,41.041
+2023,16,Japanese Grand Prix,ocon,1,1,14:06:45,27.056
+2023,16,Japanese Grand Prix,bottas,1,1,14:06:58,55.802
+2023,16,Japanese Grand Prix,perez,1,2,14:08:56,32.45
+2023,16,Japanese Grand Prix,sargeant,1,2,14:09:11,32.715
+2023,16,Japanese Grand Prix,sargeant,2,5,14:16:24,43.868
+2023,16,Japanese Grand Prix,bottas,2,6,14:18:28,53.512
+2023,16,Japanese Grand Prix,hulkenberg,1,8,14:21:18,23.52
+2023,16,Japanese Grand Prix,tsunoda,1,9,14:22:56,22.944
+2023,16,Japanese Grand Prix,lawson,1,10,14:24:35,23.136
+2023,16,Japanese Grand Prix,zhou,2,10,14:24:44,24.091
+2023,16,Japanese Grand Prix,alonso,1,11,14:26:10,24.086
+2023,16,Japanese Grand Prix,perez,2,12,14:28:22,41.499
+2023,16,Japanese Grand Prix,kevin_magnussen,1,12,14:28:23,23.816
+2023,16,Japanese Grand Prix,piastri,1,13,14:29:24,24.455
+2023,16,Japanese Grand Prix,albon,2,13,14:29:58,52.165
+2023,16,Japanese Grand Prix,stroll,1,14,14:31:37,23.441
+2023,16,Japanese Grand Prix,perez,3,13,14:31:50,2485.913
+2023,16,Japanese Grand Prix,max_verstappen,1,16,14:34:31,24.382
+2023,16,Japanese Grand Prix,hamilton,1,16,14:34:49,24.841
+2023,16,Japanese Grand Prix,norris,1,17,14:36:20,23.523
+2023,16,Japanese Grand Prix,leclerc,1,17,14:36:23,23.197
+2023,16,Japanese Grand Prix,sainz,1,18,14:38:04,23.075
+2023,16,Japanese Grand Prix,gasly,1,18,14:38:20,24.488
+2023,16,Japanese Grand Prix,hulkenberg,2,21,14:43:39,23.66
+2023,16,Japanese Grand Prix,sargeant,3,21,14:44:16,35.182
+2023,16,Japanese Grand Prix,russell,1,24,14:48:05,24.034
+2023,16,Japanese Grand Prix,alonso,2,25,14:50:07,24.294
+2023,16,Japanese Grand Prix,lawson,2,25,14:50:20,23.671
+2023,16,Japanese Grand Prix,ocon,2,28,14:55:08,23.789
+2023,16,Japanese Grand Prix,zhou,3,29,14:57:06,24.116
+2023,16,Japanese Grand Prix,tsunoda,2,30,14:58:41,23.327
+2023,16,Japanese Grand Prix,kevin_magnussen,2,31,15:00:39,23.858
+2023,16,Japanese Grand Prix,leclerc,2,34,15:04:38,22.926
+2023,16,Japanese Grand Prix,hamilton,2,34,15:04:43,23.631
+2023,16,Japanese Grand Prix,gasly,2,34,15:05:03,24.651
+2023,16,Japanese Grand Prix,piastri,2,35,15:06:11,23.198
+2023,16,Japanese Grand Prix,norris,2,36,15:07:43,23.182
+2023,16,Japanese Grand Prix,max_verstappen,2,37,15:09:05,23.696
+2023,16,Japanese Grand Prix,hulkenberg,3,37,15:10:23,23.338
+2023,16,Japanese Grand Prix,sainz,2,38,15:11:15,23.374
+2023,16,Japanese Grand Prix,perez,4,14,15:14:59,30.651
+2023,17,Qatar Grand Prix,russell,1,1,20:05:46,39.686
+2023,17,Qatar Grand Prix,bottas,1,3,20:10:22,29.977
+2023,17,Qatar Grand Prix,kevin_magnussen,1,3,20:10:26,28.743
+2023,17,Qatar Grand Prix,stroll,1,3,20:10:27,28.886
+2023,17,Qatar Grand Prix,lawson,1,3,20:10:28,29.33
+2023,17,Qatar Grand Prix,tsunoda,1,9,20:20:28,27.781
+2023,17,Qatar Grand Prix,ocon,1,10,20:21:53,28.961
+2023,17,Qatar Grand Prix,alonso,1,11,20:23:19,28.373
+2023,17,Qatar Grand Prix,gasly,1,11,20:23:25,28.429
+2023,17,Qatar Grand Prix,piastri,1,12,20:24:45,28.875
+2023,17,Qatar Grand Prix,leclerc,1,12,20:24:49,28.228
+2023,17,Qatar Grand Prix,norris,1,13,20:26:21,28.134
+2023,17,Qatar Grand Prix,hulkenberg,1,13,20:26:32,39.879
+2023,17,Qatar Grand Prix,sargeant,1,13,20:26:35,29.436
+2023,17,Qatar Grand Prix,russell,2,14,20:27:57,28.542
+2023,17,Qatar Grand Prix,max_verstappen,1,17,20:32:05,28.233
+2023,17,Qatar Grand Prix,perez,1,17,20:32:32,27.808
+2023,17,Qatar Grand Prix,albon,1,18,20:33:58,29.253
+2023,17,Qatar Grand Prix,zhou,1,18,20:34:06,28.984
+2023,17,Qatar Grand Prix,bottas,2,21,20:38:42,29.387
+2023,17,Qatar Grand Prix,stroll,2,21,20:38:45,28.156
+2023,17,Qatar Grand Prix,kevin_magnussen,2,21,20:38:52,28.948
+2023,17,Qatar Grand Prix,lawson,2,21,20:38:54,28.665
+2023,17,Qatar Grand Prix,tsunoda,2,22,20:40:25,27.596
+2023,17,Qatar Grand Prix,piastri,2,25,20:44:26,27.868
+2023,17,Qatar Grand Prix,leclerc,2,25,20:44:40,27.873
+2023,17,Qatar Grand Prix,ocon,2,25,20:44:42,28.969
+2023,17,Qatar Grand Prix,alonso,2,26,20:46:01,28.432
+2023,17,Qatar Grand Prix,gasly,2,26,20:46:12,30.192
+2023,17,Qatar Grand Prix,sargeant,2,26,20:46:27,29.373
+2023,17,Qatar Grand Prix,norris,2,27,20:47:29,27.611
+2023,17,Qatar Grand Prix,hulkenberg,2,27,20:47:58,28.274
+2023,17,Qatar Grand Prix,perez,2,31,20:53:34,33.246
+2023,17,Qatar Grand Prix,albon,2,31,20:53:43,28.747
+2023,17,Qatar Grand Prix,russell,3,32,20:54:52,28.314
+2023,17,Qatar Grand Prix,max_verstappen,2,34,20:57:24,28.103
+2023,17,Qatar Grand Prix,zhou,2,35,20:59:41,28.854
+2023,17,Qatar Grand Prix,bottas,3,39,21:05:42,28.946
+2023,17,Qatar Grand Prix,stroll,3,39,21:05:45,29.399
+2023,17,Qatar Grand Prix,kevin_magnussen,3,39,21:05:53,30.331
+2023,17,Qatar Grand Prix,lawson,3,39,21:06:05,28.171
+2023,17,Qatar Grand Prix,hulkenberg,3,39,21:06:08,28.591
+2023,17,Qatar Grand Prix,tsunoda,3,40,21:07:30,27.809
+2023,17,Qatar Grand Prix,piastri,3,43,21:10:55,27.489
+2023,17,Qatar Grand Prix,leclerc,3,43,21:11:17,27.513
+2023,17,Qatar Grand Prix,ocon,3,43,21:11:27,29.169
+2023,17,Qatar Grand Prix,perez,3,43,21:11:35,33.165
+2023,17,Qatar Grand Prix,norris,3,44,21:12:24,27.677
+2023,17,Qatar Grand Prix,alonso,3,44,21:12:50,28.393
+2023,17,Qatar Grand Prix,gasly,3,44,21:12:58,34.856
+2023,17,Qatar Grand Prix,albon,3,44,21:13:12,28.981
+2023,17,Qatar Grand Prix,russell,4,50,21:21:11,28.191
+2023,17,Qatar Grand Prix,max_verstappen,3,51,21:22:13,29.726
+2023,17,Qatar Grand Prix,zhou,3,52,21:24:48,28.815
+2023,18,United States Grand Prix,zhou,1,9,14:19:22,25.636
+2023,18,United States Grand Prix,albon,1,10,14:21:07,24.563
+2023,18,United States Grand Prix,bottas,1,10,14:21:09,24.783
+2023,18,United States Grand Prix,kevin_magnussen,1,10,14:21:11,25.067
+2023,18,United States Grand Prix,sargeant,1,11,14:22:55,24.99
+2023,18,United States Grand Prix,max_verstappen,1,16,14:31:06,23.756
+2023,18,United States Grand Prix,norris,1,17,14:32:42,24.155
+2023,18,United States Grand Prix,sainz,1,17,14:32:54,23.668
+2023,18,United States Grand Prix,perez,1,17,14:32:58,24.245
+2023,18,United States Grand Prix,tsunoda,1,17,14:33:06,24.354
+2023,18,United States Grand Prix,gasly,1,18,14:34:46,23.9
+2023,18,United States Grand Prix,alonso,1,19,14:36:41,25.055
+2023,18,United States Grand Prix,hulkenberg,1,19,14:36:48,26.573
+2023,18,United States Grand Prix,hamilton,1,20,14:37:53,24.916
+2023,18,United States Grand Prix,stroll,1,20,14:38:28,24.457
+2023,18,United States Grand Prix,russell,1,21,14:39:49,24.357
+2023,18,United States Grand Prix,ricciardo,1,22,14:41:51,24.364
+2023,18,United States Grand Prix,leclerc,1,23,14:43:10,23.963
+2023,18,United States Grand Prix,zhou,2,27,14:50:48,24.717
+2023,18,United States Grand Prix,bottas,2,28,14:52:29,25.02
+2023,18,United States Grand Prix,albon,2,29,14:54:08,24.354
+2023,18,United States Grand Prix,kevin_magnussen,2,29,14:54:24,24.745
+2023,18,United States Grand Prix,sargeant,2,32,14:59:24,25.547
+2023,18,United States Grand Prix,norris,2,34,15:01:53,23.361
+2023,18,United States Grand Prix,tsunoda,2,34,15:02:26,24.125
+2023,18,United States Grand Prix,hulkenberg,2,34,15:02:47,24.308
+2023,18,United States Grand Prix,max_verstappen,2,35,15:03:31,24.974
+2023,18,United States Grand Prix,sainz,2,35,15:03:42,23.673
+2023,18,United States Grand Prix,perez,2,37,15:07:07,23.747
+2023,18,United States Grand Prix,gasly,2,37,15:07:28,24.88
+2023,18,United States Grand Prix,hamilton,2,38,15:08:41,24.648
+2023,18,United States Grand Prix,russell,2,39,15:10:47,23.969
+2023,18,United States Grand Prix,stroll,2,40,15:12:45,23.955
+2023,18,United States Grand Prix,alonso,2,42,15:16:00,24.823
+2023,18,United States Grand Prix,ricciardo,2,47,15:25:15,26.513
+2023,18,United States Grand Prix,tsunoda,3,54,15:36:35,23.472
+2023,19,Mexico City Grand Prix,tsunoda,1,9,14:16:34,30.121
+2023,19,Mexico City Grand Prix,norris,1,11,14:19:23,23.408
+2023,19,Mexico City Grand Prix,max_verstappen,1,19,14:30:10,22.427
+2023,19,Mexico City Grand Prix,zhou,1,21,14:33:34,22.817
+2023,19,Mexico City Grand Prix,sargeant,1,22,14:35:03,23.945
+2023,19,Mexico City Grand Prix,hulkenberg,1,23,14:36:19,23.144
+2023,19,Mexico City Grand Prix,kevin_magnussen,1,23,14:36:27,23.642
+2023,19,Mexico City Grand Prix,hamilton,1,24,14:37:21,22.21
+2023,19,Mexico City Grand Prix,piastri,1,25,14:38:53,23.734
+2023,19,Mexico City Grand Prix,russell,1,26,14:40:18,22.311
+2023,19,Mexico City Grand Prix,ricciardo,1,27,14:41:39,22.406
+2023,19,Mexico City Grand Prix,gasly,1,28,14:43:24,22.627
+2023,19,Mexico City Grand Prix,alonso,1,29,14:45:06,22.844
+2023,19,Mexico City Grand Prix,sainz,1,30,14:45:46,22.067
+2023,19,Mexico City Grand Prix,stroll,1,30,14:46:28,22.582
+2023,19,Mexico City Grand Prix,leclerc,1,31,14:47:01,22.248
+2023,19,Mexico City Grand Prix,bottas,1,31,14:47:48,23.638
+2023,19,Mexico City Grand Prix,max_verstappen,2,33,14:50:02,22.372
+2023,19,Mexico City Grand Prix,norris,2,33,14:50:50,22.563
+2023,19,Mexico City Grand Prix,albon,1,33,14:50:54,23.68
+2023,19,Mexico City Grand Prix,max_verstappen,3,34,14:52:56,1209.136
+2023,19,Mexico City Grand Prix,leclerc,2,34,14:52:57,1210.512
+2023,19,Mexico City Grand Prix,hamilton,2,34,14:52:59,1212.908
+2023,19,Mexico City Grand Prix,sainz,2,34,14:53:00,1215.432
+2023,19,Mexico City Grand Prix,ricciardo,2,34,14:53:02,1217.136
+2023,19,Mexico City Grand Prix,piastri,2,34,14:53:04,1219.064
+2023,19,Mexico City Grand Prix,russell,2,34,14:53:10,1218.2
+2023,19,Mexico City Grand Prix,tsunoda,2,34,14:53:13,1218.057
+2023,19,Mexico City Grand Prix,hulkenberg,2,34,14:53:15,1219.826
+2023,19,Mexico City Grand Prix,norris,3,34,14:53:17,1226.386
+2023,19,Mexico City Grand Prix,gasly,2,34,14:53:20,1225.698
+2023,19,Mexico City Grand Prix,albon,2,34,14:53:22,1227.98
+2023,19,Mexico City Grand Prix,zhou,2,34,14:53:24,1229.539
+2023,19,Mexico City Grand Prix,ocon,1,34,14:53:30,1226.296
+2023,19,Mexico City Grand Prix,sargeant,2,34,14:53:33,1227.718
+2023,19,Mexico City Grand Prix,bottas,2,34,14:53:35,1229.349
+2023,19,Mexico City Grand Prix,stroll,2,34,14:53:38,1229.686
+2023,19,Mexico City Grand Prix,alonso,2,34,14:53:42,1229.837
+2023,20,São Paulo Grand Prix,max_verstappen,1,1,14:05:19,18.535
+2023,20,São Paulo Grand Prix,norris,1,1,14:05:21,19.386
+2023,20,São Paulo Grand Prix,hamilton,1,1,14:05:24,18.521
+2023,20,São Paulo Grand Prix,alonso,1,1,14:05:26,18.487
+2023,20,São Paulo Grand Prix,stroll,1,1,14:05:28,18.504
+2023,20,São Paulo Grand Prix,russell,1,1,14:05:30,20.449
+2023,20,São Paulo Grand Prix,perez,1,1,14:05:32,20.811
+2023,20,São Paulo Grand Prix,sainz,1,1,14:05:33,23.03
+2023,20,São Paulo Grand Prix,ocon,1,1,14:05:35,22.209
+2023,20,São Paulo Grand Prix,piastri,1,1,14:05:36,1584.007
+2023,20,São Paulo Grand Prix,tsunoda,1,1,14:05:39,20.969
+2023,20,São Paulo Grand Prix,gasly,1,1,14:05:40,20.523
+2023,20,São Paulo Grand Prix,bottas,1,1,14:05:41,20.732
+2023,20,São Paulo Grand Prix,zhou,1,1,14:05:45,21.256
+2023,20,São Paulo Grand Prix,sargeant,1,1,14:05:46,27.472
+2023,20,São Paulo Grand Prix,ricciardo,1,1,14:05:47,1576.725
+2023,20,São Paulo Grand Prix,hulkenberg,1,1,14:05:49,34.261
+2023,20,São Paulo Grand Prix,max_verstappen,2,2,14:07:42,1402.632
+2023,20,São Paulo Grand Prix,norris,2,2,14:07:44,1404.611
+2023,20,São Paulo Grand Prix,hamilton,2,2,14:07:46,1406.375
+2023,20,São Paulo Grand Prix,alonso,2,2,14:07:47,1408.154
+2023,20,São Paulo Grand Prix,stroll,2,2,14:07:50,1409.984
+2023,20,São Paulo Grand Prix,russell,2,2,14:07:53,1410.984
+2023,20,São Paulo Grand Prix,perez,2,2,14:07:55,1411.712
+2023,20,São Paulo Grand Prix,sainz,2,2,14:07:57,1413.704
+2023,20,São Paulo Grand Prix,ocon,2,2,14:07:59,1414.725
+2023,20,São Paulo Grand Prix,tsunoda,2,2,14:08:02,1415.42
+2023,20,São Paulo Grand Prix,gasly,2,2,14:08:04,1416.706
+2023,20,São Paulo Grand Prix,bottas,2,2,14:08:05,1418.156
+2023,20,São Paulo Grand Prix,zhou,2,2,14:08:09,1419.945
+2023,20,São Paulo Grand Prix,sargeant,2,2,14:08:10,1421.207
+2023,20,São Paulo Grand Prix,hulkenberg,2,2,14:08:14,1421.069
+2023,20,São Paulo Grand Prix,piastri,2,2,14:33:41,38.489
+2023,20,São Paulo Grand Prix,ricciardo,2,2,14:33:47,32.77
+2023,20,São Paulo Grand Prix,ocon,3,14,14:48:20,24.037
+2023,20,São Paulo Grand Prix,zhou,3,15,14:49:40,23.953
+2023,20,São Paulo Grand Prix,sargeant,3,17,14:52:18,24.367
+2023,20,São Paulo Grand Prix,hamilton,3,18,14:53:23,23.571
+2023,20,São Paulo Grand Prix,bottas,3,18,14:53:31,24.077
+2023,20,São Paulo Grand Prix,russell,3,19,14:54:41,23.73
+2023,20,São Paulo Grand Prix,perez,3,20,14:55:57,23.164
+2023,20,São Paulo Grand Prix,hulkenberg,3,21,14:57:33,24.401
+2023,20,São Paulo Grand Prix,stroll,3,22,14:58:34,23.558
+2023,20,São Paulo Grand Prix,alonso,3,25,15:02:12,24.204
+2023,20,São Paulo Grand Prix,piastri,3,24,15:02:38,23.536
+2023,20,São Paulo Grand Prix,sainz,3,26,15:03:43,23.557
+2023,20,São Paulo Grand Prix,gasly,3,26,15:03:46,25.295
+2023,20,São Paulo Grand Prix,tsunoda,3,26,15:03:48,27.114
+2023,20,São Paulo Grand Prix,max_verstappen,3,27,15:04:35,22.994
+2023,20,São Paulo Grand Prix,norris,3,27,15:04:39,23.806
+2023,20,São Paulo Grand Prix,ricciardo,3,26,15:05:07,23.955
+2023,20,São Paulo Grand Prix,ocon,4,31,15:10:28,24.406
+2023,20,São Paulo Grand Prix,sargeant,4,44,15:27:16,24.137
+2023,20,São Paulo Grand Prix,russell,4,45,15:28:17,23.962
+2023,20,São Paulo Grand Prix,perez,4,46,15:29:13,23.522
+2023,20,São Paulo Grand Prix,hamilton,4,46,15:29:28,24.074
+2023,20,São Paulo Grand Prix,gasly,4,46,15:29:32,23.583
+2023,20,São Paulo Grand Prix,hulkenberg,4,46,15:30:00,23.841
+2023,20,São Paulo Grand Prix,alonso,4,47,15:30:25,23.83
+2023,20,São Paulo Grand Prix,sainz,4,51,15:35:44,23.704
+2023,20,São Paulo Grand Prix,ocon,5,51,15:36:12,23.599
+2023,20,São Paulo Grand Prix,stroll,4,52,15:36:55,25.294
+2023,20,São Paulo Grand Prix,piastri,4,52,15:38:37,23.338
+2023,20,São Paulo Grand Prix,tsunoda,4,55,15:41:00,23.453
+2023,20,São Paulo Grand Prix,max_verstappen,4,56,15:41:21,23.397
+2023,20,São Paulo Grand Prix,ricciardo,4,55,15:42:16,23.508
+2023,20,São Paulo Grand Prix,norris,4,59,15:45:16,23.664
+2023,21,Las Vegas Grand Prix,perez,1,1,22:06:05,33.599
+2023,21,Las Vegas Grand Prix,alonso,1,1,22:06:26,29.304
+2023,21,Las Vegas Grand Prix,bottas,1,1,22:06:30,43.914
+2023,21,Las Vegas Grand Prix,stroll,1,3,22:10:06,22.222
+2023,21,Las Vegas Grand Prix,sainz,1,3,22:10:19,21.261
+2023,21,Las Vegas Grand Prix,tsunoda,1,10,22:25:26,20.619
+2023,21,Las Vegas Grand Prix,hulkenberg,1,12,22:28:45,22.154
+2023,21,Las Vegas Grand Prix,kevin_magnussen,1,14,22:32:02,21.611
+2023,21,Las Vegas Grand Prix,russell,1,15,22:33:29,21.257
+2023,21,Las Vegas Grand Prix,sargeant,1,15,22:33:40,21.367
+2023,21,Las Vegas Grand Prix,max_verstappen,1,16,22:35:04,26.686
+2023,21,Las Vegas Grand Prix,albon,1,16,22:35:17,21.242
+2023,21,Las Vegas Grand Prix,piastri,1,16,22:35:19,23.269
+2023,21,Las Vegas Grand Prix,gasly,1,17,22:36:53,22.262
+2023,21,Las Vegas Grand Prix,hamilton,1,17,22:37:11,25.047
+2023,21,Las Vegas Grand Prix,ricciardo,1,17,22:37:13,22.242
+2023,21,Las Vegas Grand Prix,ocon,1,20,22:41:58,21.763
+2023,21,Las Vegas Grand Prix,leclerc,1,21,22:43:18,22.559
+2023,21,Las Vegas Grand Prix,tsunoda,2,21,22:44:16,20.894
+2023,21,Las Vegas Grand Prix,bottas,2,24,22:49:10,21.575
+2023,21,Las Vegas Grand Prix,perez,2,26,22:51:52,21.568
+2023,21,Las Vegas Grand Prix,stroll,2,26,22:52:07,22.57
+2023,21,Las Vegas Grand Prix,max_verstappen,2,26,22:52:08,21.323
+2023,21,Las Vegas Grand Prix,russell,2,26,22:52:11,21.952
+2023,21,Las Vegas Grand Prix,sainz,2,26,22:52:13,22.63
+2023,21,Las Vegas Grand Prix,alonso,2,26,22:52:17,23.214
+2023,21,Las Vegas Grand Prix,zhou,1,26,22:52:26,22.155
+2023,21,Las Vegas Grand Prix,kevin_magnussen,2,26,22:52:38,21.868
+2023,21,Las Vegas Grand Prix,hulkenberg,2,26,22:52:42,25.453
+2023,21,Las Vegas Grand Prix,hamilton,2,26,22:52:49,22.508
+2023,21,Las Vegas Grand Prix,piastri,2,43,23:22:11,20.535
+2023,22,Abu Dhabi Grand Prix,kevin_magnussen,1,5,17:11:16,22.764
+2023,22,Abu Dhabi Grand Prix,ricciardo,1,7,17:14:15,21.692
+2023,22,Abu Dhabi Grand Prix,alonso,1,12,17:21:44,22.462
+2023,22,Abu Dhabi Grand Prix,piastri,1,13,17:23:13,21.697
+2023,22,Abu Dhabi Grand Prix,hulkenberg,1,13,17:23:25,21.861
+2023,22,Abu Dhabi Grand Prix,zhou,1,13,17:23:27,22.867
+2023,22,Abu Dhabi Grand Prix,norris,1,14,17:24:40,24.061
+2023,22,Abu Dhabi Grand Prix,russell,1,14,17:24:42,21.65
+2023,22,Abu Dhabi Grand Prix,hamilton,1,15,17:26:21,22.195
+2023,22,Abu Dhabi Grand Prix,ocon,1,15,17:26:22,22.16
+2023,22,Abu Dhabi Grand Prix,sargeant,1,15,17:26:35,22.124
+2023,22,Abu Dhabi Grand Prix,max_verstappen,1,16,17:27:36,21.662
+2023,22,Abu Dhabi Grand Prix,albon,1,16,17:28:04,22.17
+2023,22,Abu Dhabi Grand Prix,leclerc,1,17,17:29:09,21.919
+2023,22,Abu Dhabi Grand Prix,perez,1,17,17:29:21,21.446
+2023,22,Abu Dhabi Grand Prix,gasly,1,17,17:29:26,23.091
+2023,22,Abu Dhabi Grand Prix,tsunoda,1,22,17:36:54,21.486
+2023,22,Abu Dhabi Grand Prix,stroll,1,22,17:36:59,21.866
+2023,22,Abu Dhabi Grand Prix,kevin_magnussen,2,22,17:37:30,22.163
+2023,22,Abu Dhabi Grand Prix,sainz,1,23,17:38:36,21.229
+2023,22,Abu Dhabi Grand Prix,bottas,1,29,17:48:01,22.665
+2023,22,Abu Dhabi Grand Prix,ricciardo,2,31,17:50:51,21.74
+2023,22,Abu Dhabi Grand Prix,gasly,2,32,17:52:26,23.478
+2023,22,Abu Dhabi Grand Prix,norris,2,33,17:53:31,21.432
+2023,22,Abu Dhabi Grand Prix,hulkenberg,2,33,17:54:04,22.081
+2023,22,Abu Dhabi Grand Prix,russell,2,34,17:54:57,22.084
+2023,22,Abu Dhabi Grand Prix,leclerc,2,35,17:56:25,21.246
+2023,22,Abu Dhabi Grand Prix,hamilton,2,35,17:56:42,22.045
+2023,22,Abu Dhabi Grand Prix,piastri,2,36,17:58:08,21.156
+2023,22,Abu Dhabi Grand Prix,alonso,2,36,17:58:11,21.841
+2023,22,Abu Dhabi Grand Prix,zhou,2,37,18:00:12,22.345
+2023,22,Abu Dhabi Grand Prix,sargeant,2,41,18:06:20,21.88
+2023,22,Abu Dhabi Grand Prix,perez,2,42,18:06:56,21.274
+2023,22,Abu Dhabi Grand Prix,stroll,2,42,18:07:20,21.667
+2023,22,Abu Dhabi Grand Prix,max_verstappen,2,43,18:08:09,21.275
+2023,22,Abu Dhabi Grand Prix,albon,2,43,18:09:09,21.919
+2023,22,Abu Dhabi Grand Prix,sainz,2,56,18:28:24,21.564
+2024,1,Bahrain Grand Prix,hulkenberg,1,1,18:05:33,36.604
+2024,1,Bahrain Grand Prix,zhou,1,9,18:18:39,25.208
+2024,1,Bahrain Grand Prix,stroll,1,9,18:18:42,24.418
+2024,1,Bahrain Grand Prix,ocon,1,10,18:20:20,24.877
+2024,1,Bahrain Grand Prix,sargeant,1,10,18:21:19,35.729
+2024,1,Bahrain Grand Prix,russell,1,11,18:21:38,24.778
+2024,1,Bahrain Grand Prix,leclerc,1,11,18:21:41,24.069
+2024,1,Bahrain Grand Prix,kevin_magnussen,1,11,18:21:55,25.951
+2024,1,Bahrain Grand Prix,perez,1,12,18:23:16,24.516
+2024,1,Bahrain Grand Prix,piastri,1,12,18:23:24,25.45
+2024,1,Bahrain Grand Prix,hamilton,1,12,18:23:26,25.087
+2024,1,Bahrain Grand Prix,gasly,1,12,18:23:38,29.98
+2024,1,Bahrain Grand Prix,bottas,1,12,18:23:42,26.42
+2024,1,Bahrain Grand Prix,norris,1,13,18:25:00,24.205
+2024,1,Bahrain Grand Prix,ricciardo,1,13,18:25:17,24.988
+2024,1,Bahrain Grand Prix,sainz,1,14,18:26:32,24.474
+2024,1,Bahrain Grand Prix,tsunoda,1,14,18:26:47,24.724
+2024,1,Bahrain Grand Prix,alonso,1,15,18:28:24,24.786
+2024,1,Bahrain Grand Prix,albon,1,15,18:28:29,24.681
+2024,1,Bahrain Grand Prix,max_verstappen,1,17,18:31:12,25.064
+2024,1,Bahrain Grand Prix,hulkenberg,2,20,18:37:08,24.768
+2024,1,Bahrain Grand Prix,stroll,2,27,18:48:25,24.545
+2024,1,Bahrain Grand Prix,zhou,2,28,18:49:59,25.094
+2024,1,Bahrain Grand Prix,sargeant,2,28,18:51:33,25.07
+2024,1,Bahrain Grand Prix,ocon,2,30,18:53:30,25.145
+2024,1,Bahrain Grand Prix,bottas,2,30,18:53:32,74.773
+2024,1,Bahrain Grand Prix,russell,2,31,18:54:21,24.866
+2024,1,Bahrain Grand Prix,gasly,2,31,18:55:10,26.462
+2024,1,Bahrain Grand Prix,kevin_magnussen,2,32,18:56:37,24.446
+2024,1,Bahrain Grand Prix,norris,2,33,18:57:39,24.705
+2024,1,Bahrain Grand Prix,hamilton,2,33,18:57:45,24.094
+2024,1,Bahrain Grand Prix,leclerc,2,34,18:59:13,24.136
+2024,1,Bahrain Grand Prix,piastri,2,34,18:59:20,24.852
+2024,1,Bahrain Grand Prix,tsunoda,2,34,18:59:47,24.324
+2024,1,Bahrain Grand Prix,sainz,2,35,19:00:38,23.866
+2024,1,Bahrain Grand Prix,ricciardo,2,35,19:01:34,24.856
+2024,1,Bahrain Grand Prix,perez,2,36,19:02:12,24.563
+2024,1,Bahrain Grand Prix,albon,2,36,19:03:09,24.61
+2024,1,Bahrain Grand Prix,max_verstappen,2,37,19:03:29,24.209
+2024,1,Bahrain Grand Prix,alonso,2,41,19:10:58,25.109
+2024,1,Bahrain Grand Prix,sargeant,3,40,19:11:22,25.346
+2024,1,Bahrain Grand Prix,hulkenberg,3,41,19:11:29,24.387
+2024,1,Bahrain Grand Prix,gasly,3,43,19:14:55,25.24
+2024,2,Saudi Arabian Grand Prix,max_verstappen,1,7,20:15:25,20.607
+2024,2,Saudi Arabian Grand Prix,perez,1,7,20:15:30,22.196
+2024,2,Saudi Arabian Grand Prix,leclerc,1,7,20:15:31,23.419
+2024,2,Saudi Arabian Grand Prix,piastri,1,7,20:15:36,21.427
+2024,2,Saudi Arabian Grand Prix,alonso,1,7,20:15:37,22.129
+2024,2,Saudi Arabian Grand Prix,russell,1,7,20:15:42,21.013
+2024,2,Saudi Arabian Grand Prix,bearman,1,7,20:15:51,22.457
+2024,2,Saudi Arabian Grand Prix,tsunoda,1,7,20:15:51,21.694
+2024,2,Saudi Arabian Grand Prix,albon,1,7,20:15:53,21.723
+2024,2,Saudi Arabian Grand Prix,kevin_magnussen,1,7,20:15:53,21.46
+2024,2,Saudi Arabian Grand Prix,ricciardo,1,7,20:15:57,63.364
+2024,2,Saudi Arabian Grand Prix,ocon,1,7,20:15:59,22.502
+2024,2,Saudi Arabian Grand Prix,bottas,1,7,20:16:00,22.795
+2024,2,Saudi Arabian Grand Prix,sargeant,1,7,20:16:01,23.645
+2024,2,Saudi Arabian Grand Prix,hulkenberg,1,33,20:59:21,21.035
+2024,2,Saudi Arabian Grand Prix,bottas,2,35,21:02:58,23.281
+2024,2,Saudi Arabian Grand Prix,hamilton,1,36,21:03:38,20.17
+2024,2,Saudi Arabian Grand Prix,norris,1,37,21:05:08,22.211
+2024,2,Saudi Arabian Grand Prix,zhou,1,41,21:12:03,46.381
+2024,3,Australian Grand Prix,ricciardo,1,5,15:10:25,18.265
+2024,3,Australian Grand Prix,albon,1,6,15:11:45,17.755
+2024,3,Australian Grand Prix,zhou,1,6,15:11:49,19.032
+2024,3,Australian Grand Prix,hamilton,1,7,15:13:04,17.596
+2024,3,Australian Grand Prix,kevin_magnussen,1,7,15:13:08,18.301
+2024,3,Australian Grand Prix,russell,1,8,15:14:23,18.046
+2024,3,Australian Grand Prix,stroll,1,8,15:14:26,17.901
+2024,3,Australian Grand Prix,bottas,1,8,15:14:30,46.969
+2024,3,Australian Grand Prix,leclerc,1,9,15:15:42,17.409
+2024,3,Australian Grand Prix,piastri,1,9,15:15:43,17.573
+2024,3,Australian Grand Prix,tsunoda,1,9,15:15:50,18.523
+2024,3,Australian Grand Prix,ocon,1,9,15:15:55,18.287
+2024,3,Australian Grand Prix,norris,1,14,15:22:37,17.776
+2024,3,Australian Grand Prix,perez,1,14,15:22:45,18.112
+2024,3,Australian Grand Prix,sainz,1,16,15:25:14,17.599
+2024,3,Australian Grand Prix,ocon,2,16,15:25:58,30.626
+2024,3,Australian Grand Prix,alonso,1,17,15:27:06,18.16
+2024,3,Australian Grand Prix,hulkenberg,1,17,15:27:28,18.32
+2024,3,Australian Grand Prix,gasly,1,17,15:27:32,20.316
+2024,3,Australian Grand Prix,albon,2,27,15:41:35,17.745
+2024,3,Australian Grand Prix,ricciardo,2,29,15:44:29,17.751
+2024,3,Australian Grand Prix,kevin_magnussen,2,33,15:49:58,18.151
+2024,3,Australian Grand Prix,leclerc,2,34,15:50:35,17.308
+2024,3,Australian Grand Prix,perez,2,35,15:52:18,17.222
+2024,3,Australian Grand Prix,hulkenberg,2,35,15:52:40,18.145
+2024,3,Australian Grand Prix,zhou,2,35,15:52:50,36.866
+2024,3,Australian Grand Prix,tsunoda,2,36,15:53:59,17.535
+2024,3,Australian Grand Prix,bottas,2,36,15:54:30,18.938
+2024,3,Australian Grand Prix,stroll,2,37,15:55:19,17.977
+2024,3,Australian Grand Prix,piastri,2,39,15:57:32,18.533
+2024,3,Australian Grand Prix,norris,2,40,15:58:46,17.653
+2024,3,Australian Grand Prix,sainz,2,41,15:59:57,17.74
+2024,3,Australian Grand Prix,alonso,2,41,16:00:37,17.995
+2024,3,Australian Grand Prix,gasly,2,41,16:01:21,17.682
+2024,3,Australian Grand Prix,ocon,3,42,16:02:51,18.007
+2024,3,Australian Grand Prix,russell,2,45,16:06:07,17.964
+2024,4,Japanese Grand Prix,max_verstappen,1,1,14:05:50,1575.603
+2024,4,Japanese Grand Prix,perez,1,1,14:05:52,1577.661
+2024,4,Japanese Grand Prix,norris,1,1,14:05:54,1580.116
+2024,4,Japanese Grand Prix,sainz,1,1,14:05:57,1580.097
+2024,4,Japanese Grand Prix,alonso,1,1,14:06:00,1580.924
+2024,4,Japanese Grand Prix,piastri,1,1,14:06:03,1580.204
+2024,4,Japanese Grand Prix,hamilton,1,1,14:06:12,1580.696
+2024,4,Japanese Grand Prix,leclerc,1,1,14:06:13,1583.333
+2024,4,Japanese Grand Prix,russell,1,1,14:06:18,1581.238
+2024,4,Japanese Grand Prix,hulkenberg,1,1,14:06:21,1580.886
+2024,4,Japanese Grand Prix,bottas,1,1,14:06:22,1582.542
+2024,4,Japanese Grand Prix,tsunoda,1,1,14:06:25,1584.553
+2024,4,Japanese Grand Prix,ocon,1,1,14:06:28,1586.095
+2024,4,Japanese Grand Prix,gasly,1,1,14:06:30,1586.793
+2024,4,Japanese Grand Prix,stroll,1,1,14:06:35,1585.911
+2024,4,Japanese Grand Prix,kevin_magnussen,1,1,14:06:40,1584.63
+2024,4,Japanese Grand Prix,sargeant,1,1,14:06:43,1585.267
+2024,4,Japanese Grand Prix,zhou,1,1,14:06:50,1582.912
+2024,4,Japanese Grand Prix,hulkenberg,2,5,14:40:46,23.622
+2024,4,Japanese Grand Prix,bottas,2,6,14:42:21,24.824
+2024,4,Japanese Grand Prix,tsunoda,2,7,14:43:59,23.358
+2024,4,Japanese Grand Prix,zhou,2,7,14:44:07,23.91
+2024,4,Japanese Grand Prix,norris,2,11,14:50:21,23.049
+2024,4,Japanese Grand Prix,zhou,3,11,14:51:01,26.653
+2024,4,Japanese Grand Prix,piastri,2,12,14:52:06,23.42
+2024,4,Japanese Grand Prix,stroll,2,12,14:52:17,23.358
+2024,4,Japanese Grand Prix,alonso,2,13,14:53:43,22.998
+2024,4,Japanese Grand Prix,perez,2,15,14:56:51,22.99
+2024,4,Japanese Grand Prix,sainz,2,15,14:56:55,23.136
+2024,4,Japanese Grand Prix,max_verstappen,2,16,14:58:23,23.177
+2024,4,Japanese Grand Prix,gasly,2,16,14:59:18,23.844
+2024,4,Japanese Grand Prix,ocon,2,19,15:04:11,23.394
+2024,4,Japanese Grand Prix,russell,2,22,15:08:39,23.577
+2024,4,Japanese Grand Prix,kevin_magnussen,2,22,15:09:03,26.198
+2024,4,Japanese Grand Prix,bottas,3,22,15:09:04,25.946
+2024,4,Japanese Grand Prix,sargeant,2,22,15:09:04,25.53
+2024,4,Japanese Grand Prix,tsunoda,3,22,15:09:05,23.486
+2024,4,Japanese Grand Prix,stroll,3,22,15:09:06,23.238
+2024,4,Japanese Grand Prix,hamilton,2,23,15:10:21,23.333
+2024,4,Japanese Grand Prix,leclerc,2,26,15:15:01,23.285
+2024,4,Japanese Grand Prix,norris,3,26,15:15:02,23.232
+2024,4,Japanese Grand Prix,piastri,3,32,15:25:00,22.848
+2024,4,Japanese Grand Prix,gasly,3,32,15:26:03,23.102
+2024,4,Japanese Grand Prix,perez,3,33,15:26:18,22.956
+2024,4,Japanese Grand Prix,alonso,3,33,15:26:33,23.157
+2024,4,Japanese Grand Prix,hulkenberg,3,33,15:27:22,23.993
+2024,4,Japanese Grand Prix,ocon,3,33,15:27:33,24.181
+2024,4,Japanese Grand Prix,max_verstappen,3,34,15:27:43,23.234
+2024,4,Japanese Grand Prix,stroll,4,34,15:28:58,22.911
+2024,4,Japanese Grand Prix,sargeant,3,34,15:29:04,24.22
+2024,4,Japanese Grand Prix,sainz,3,36,15:31:14,23.591
+2024,4,Japanese Grand Prix,russell,3,37,15:33:07,22.991
+2024,4,Japanese Grand Prix,hamilton,3,39,15:36:25,23.956
+2024,4,Japanese Grand Prix,sargeant,4,41,15:41:24,23.287
+2024,5,Chinese Grand Prix,hulkenberg,1,8,15:17:30,23.004
+2024,5,Chinese Grand Prix,tsunoda,1,8,15:17:35,23.16
+2024,5,Chinese Grand Prix,zhou,1,8,15:17:39,23.362
+2024,5,Chinese Grand Prix,stroll,1,9,15:19:10,23.823
+2024,5,Chinese Grand Prix,bottas,1,9,15:19:12,22.949
+2024,5,Chinese Grand Prix,ocon,1,9,15:19:14,23.156
+2024,5,Chinese Grand Prix,albon,1,9,15:19:15,23.273
+2024,5,Chinese Grand Prix,hamilton,1,9,15:19:19,22.518
+2024,5,Chinese Grand Prix,alonso,1,11,15:22:28,23.049
+2024,5,Chinese Grand Prix,russell,1,11,15:22:32,22.415
+2024,5,Chinese Grand Prix,gasly,1,11,15:22:43,39.712
+2024,5,Chinese Grand Prix,sargeant,1,12,15:24:34,23.229
+2024,5,Chinese Grand Prix,max_verstappen,1,13,15:25:33,22.456
+2024,5,Chinese Grand Prix,perez,1,13,15:25:43,22.027
+2024,5,Chinese Grand Prix,ricciardo,1,14,15:27:53,22.598
+2024,5,Chinese Grand Prix,piastri,1,16,15:31:03,22.673
+2024,5,Chinese Grand Prix,sainz,1,17,15:32:49,22.629
+2024,5,Chinese Grand Prix,kevin_magnussen,1,17,15:33:13,22.974
+2024,5,Chinese Grand Prix,leclerc,1,21,15:39:34,22.36
+2024,5,Chinese Grand Prix,stroll,2,21,15:40:07,22.911
+2024,5,Chinese Grand Prix,hamilton,2,21,15:40:23,22.662
+2024,5,Chinese Grand Prix,norris,1,22,15:41:37,22.161
+2024,5,Chinese Grand Prix,max_verstappen,2,23,15:43:44,22.27
+2024,5,Chinese Grand Prix,perez,2,23,15:44:03,22.371
+2024,5,Chinese Grand Prix,alonso,2,23,15:44:21,22.687
+2024,5,Chinese Grand Prix,russell,2,23,15:44:25,22.707
+2024,5,Chinese Grand Prix,hulkenberg,2,23,15:44:41,23.336
+2024,5,Chinese Grand Prix,ocon,2,23,15:44:48,23.208
+2024,5,Chinese Grand Prix,tsunoda,2,23,15:44:54,22.387
+2024,5,Chinese Grand Prix,albon,2,23,15:44:57,23.6
+2024,5,Chinese Grand Prix,zhou,2,23,15:45:02,25.61
+2024,5,Chinese Grand Prix,gasly,2,23,15:45:12,23.987
+2024,5,Chinese Grand Prix,piastri,2,24,15:46:41,22.262
+2024,5,Chinese Grand Prix,sargeant,2,24,15:47:14,22.684
+2024,5,Chinese Grand Prix,stroll,3,26,15:51:46,93.274
+2024,5,Chinese Grand Prix,kevin_magnussen,2,27,15:54:22,25.727
+2024,5,Chinese Grand Prix,stroll,4,35,16:10:09,34.777
+2024,5,Chinese Grand Prix,gasly,3,38,16:15:11,22.836
+2024,5,Chinese Grand Prix,zhou,3,40,16:18:35,23.252
+2024,5,Chinese Grand Prix,alonso,3,43,16:23:18,23.179
+2024,6,Miami Grand Prix,albon,1,10,16:19:16,22.828
+2024,6,Miami Grand Prix,stroll,1,11,16:20:48,23.038
+2024,6,Miami Grand Prix,sargeant,1,11,16:20:52,22.611
+2024,6,Miami Grand Prix,bottas,1,11,16:20:55,23.73
+2024,6,Miami Grand Prix,hulkenberg,1,12,16:22:21,23.055
+2024,6,Miami Grand Prix,gasly,1,12,16:22:22,22.466
+2024,6,Miami Grand Prix,perez,1,17,16:29:57,21.695
+2024,6,Miami Grand Prix,leclerc,1,19,16:32:56,21.825
+2024,6,Miami Grand Prix,ocon,1,22,16:38:08,22.663
+2024,6,Miami Grand Prix,alonso,1,22,16:38:11,22.374
+2024,6,Miami Grand Prix,kevin_magnussen,1,22,16:38:18,23.265
+2024,6,Miami Grand Prix,max_verstappen,1,23,16:39:17,22.187
+2024,6,Miami Grand Prix,russell,1,24,16:41:18,22.8
+2024,6,Miami Grand Prix,hamilton,1,26,16:44:23,22.107
+2024,6,Miami Grand Prix,piastri,1,27,16:45:31,22.216
+2024,6,Miami Grand Prix,sainz,1,27,16:45:33,22.805
+2024,6,Miami Grand Prix,perez,2,28,16:47:40,22.396
+2024,6,Miami Grand Prix,tsunoda,1,28,16:47:44,22.153
+2024,6,Miami Grand Prix,zhou,1,28,16:48:01,23.017
+2024,6,Miami Grand Prix,ricciardo,1,28,16:48:05,22.54
+2024,6,Miami Grand Prix,hulkenberg,2,28,16:48:13,22.487
+2024,6,Miami Grand Prix,stroll,2,28,16:48:15,22.631
+2024,6,Miami Grand Prix,kevin_magnussen,2,28,16:48:47,29.727
+2024,6,Miami Grand Prix,norris,1,29,16:49:15,22.041
+2024,6,Miami Grand Prix,bottas,2,29,16:50:34,22.765
+2024,6,Miami Grand Prix,kevin_magnussen,3,31,16:54:36,30.732
+2024,6,Miami Grand Prix,piastri,2,40,17:08:34,30.409
+2024,6,Miami Grand Prix,albon,2,53,17:29:03,22.567
+2024,7,Emilia Romagna Grand Prix,alonso,1,7,15:13:08,31.368
+2024,7,Emilia Romagna Grand Prix,albon,1,8,15:14:25,30.05
+2024,7,Emilia Romagna Grand Prix,gasly,1,8,15:14:26,30.081
+2024,7,Emilia Romagna Grand Prix,bottas,1,8,15:14:28,30.24
+2024,7,Emilia Romagna Grand Prix,albon,2,9,15:17:08,33.179
+2024,7,Emilia Romagna Grand Prix,ricciardo,1,11,15:18:29,30.068
+2024,7,Emilia Romagna Grand Prix,tsunoda,1,12,15:19:49,29.628
+2024,7,Emilia Romagna Grand Prix,hulkenberg,1,13,15:21:11,29.749
+2024,7,Emilia Romagna Grand Prix,russell,1,21,15:31:57,29.664
+2024,7,Emilia Romagna Grand Prix,norris,1,22,15:33:08,29.956
+2024,7,Emilia Romagna Grand Prix,piastri,1,23,15:34:37,29.77
+2024,7,Emilia Romagna Grand Prix,max_verstappen,1,24,15:35:46,30.416
+2024,7,Emilia Romagna Grand Prix,albon,3,23,15:36:52,38.413
+2024,7,Emilia Romagna Grand Prix,leclerc,1,25,15:37:15,30.149
+2024,7,Emilia Romagna Grand Prix,ocon,1,25,15:37:56,30.659
+2024,7,Emilia Romagna Grand Prix,sainz,1,27,15:40:03,30.508
+2024,7,Emilia Romagna Grand Prix,hamilton,1,27,15:40:14,29.547
+2024,7,Emilia Romagna Grand Prix,albon,4,28,15:44:25,31.131
+2024,7,Emilia Romagna Grand Prix,gasly,2,30,15:45:06,30.654
+2024,7,Emilia Romagna Grand Prix,sargeant,1,31,15:46:28,31.085
+2024,7,Emilia Romagna Grand Prix,zhou,1,33,15:49:09,30.244
+2024,7,Emilia Romagna Grand Prix,perez,1,37,15:54:16,29.669
+2024,7,Emilia Romagna Grand Prix,stroll,1,37,15:54:22,29.971
+2024,7,Emilia Romagna Grand Prix,kevin_magnussen,1,37,15:54:36,31.302
+2024,7,Emilia Romagna Grand Prix,alonso,2,40,15:59:03,30.483
+2024,7,Emilia Romagna Grand Prix,russell,2,52,16:14:22,29.605
+2024,7,Emilia Romagna Grand Prix,alonso,3,59,16:25:23,29.931
+2024,8,Monaco Grand Prix,leclerc,1,1,15:04:50,2358.026
+2024,8,Monaco Grand Prix,piastri,1,1,15:04:52,2357.645
+2024,8,Monaco Grand Prix,norris,1,1,15:04:54,2365.538
+2024,8,Monaco Grand Prix,russell,1,1,15:04:56,2369.363
+2024,8,Monaco Grand Prix,max_verstappen,1,1,15:04:57,2372.67
+2024,8,Monaco Grand Prix,hamilton,1,1,15:05:00,2375.369
+2024,8,Monaco Grand Prix,tsunoda,1,1,15:05:02,2377.564
+2024,8,Monaco Grand Prix,albon,1,1,15:05:05,2381.39
+2024,8,Monaco Grand Prix,gasly,1,1,15:05:07,2381.893
+2024,8,Monaco Grand Prix,stroll,1,1,15:05:10,2383.588
+2024,8,Monaco Grand Prix,ricciardo,1,1,15:05:13,2385.823
+2024,8,Monaco Grand Prix,alonso,1,1,15:05:15,2389.467
+2024,8,Monaco Grand Prix,sargeant,1,1,15:05:16,2391.6
+2024,8,Monaco Grand Prix,bottas,1,1,15:05:19,2394.053
+2024,8,Monaco Grand Prix,sainz,1,1,15:05:27,2327.072
+2024,8,Monaco Grand Prix,zhou,1,1,15:05:31,2386.414
+2024,8,Monaco Grand Prix,bottas,2,15,16:04:57,24.239
+2024,8,Monaco Grand Prix,stroll,2,42,16:41:05,24.132
+2024,8,Monaco Grand Prix,stroll,3,48,16:49:27,28.211
+2024,8,Monaco Grand Prix,hamilton,2,51,16:52:10,24.232
+2024,8,Monaco Grand Prix,max_verstappen,2,52,16:53:26,23.813
+2024,8,Monaco Grand Prix,sargeant,2,57,17:01:43,24.384
+2024,8,Monaco Grand Prix,zhou,2,70,17:19:04,24.367
+2024,9,Canadian Grand Prix,kevin_magnussen,1,7,14:14:25,30.472
+2024,9,Canadian Grand Prix,hulkenberg,1,12,14:22:33,24.233
+2024,9,Canadian Grand Prix,zhou,1,24,14:40:42,25.598
+2024,9,Canadian Grand Prix,max_verstappen,1,25,14:40:52,24.306
+2024,9,Canadian Grand Prix,russell,1,25,14:40:52,24.044
+2024,9,Canadian Grand Prix,piastri,1,25,14:40:53,23.977
+2024,9,Canadian Grand Prix,alonso,1,25,14:41:12,25.788
+2024,9,Canadian Grand Prix,hamilton,1,25,14:41:13,23.762
+2024,9,Canadian Grand Prix,stroll,1,25,14:41:47,24.284
+2024,9,Canadian Grand Prix,albon,1,25,14:41:54,24.753
+2024,9,Canadian Grand Prix,leclerc,1,25,14:41:58,24.031
+2024,9,Canadian Grand Prix,sainz,1,25,14:42:01,27.626
+2024,9,Canadian Grand Prix,kevin_magnussen,2,25,14:42:03,26.794
+2024,9,Canadian Grand Prix,gasly,1,25,14:42:06,24.911
+2024,9,Canadian Grand Prix,perez,1,25,14:42:09,33.762
+2024,9,Canadian Grand Prix,hulkenberg,2,25,14:42:21,24.668
+2024,9,Canadian Grand Prix,norris,1,26,14:42:44,23.423
+2024,9,Canadian Grand Prix,ricciardo,1,26,14:43:37,30.298
+2024,9,Canadian Grand Prix,leclerc,2,28,14:47:31,47.186
+2024,9,Canadian Grand Prix,leclerc,3,31,14:53:31,24.629
+2024,9,Canadian Grand Prix,gasly,2,40,15:05:55,24.408
+2024,9,Canadian Grand Prix,kevin_magnussen,3,41,15:07:24,24.833
+2024,9,Canadian Grand Prix,bottas,1,42,15:08:45,24.929
+2024,9,Canadian Grand Prix,hamilton,2,43,15:09:46,24.226
+2024,9,Canadian Grand Prix,ricciardo,2,43,15:10:10,23.86
+2024,9,Canadian Grand Prix,sainz,2,43,15:10:12,24.125
+2024,9,Canadian Grand Prix,perez,2,43,15:10:12,24.423
+2024,9,Canadian Grand Prix,piastri,2,44,15:11:10,23.476
+2024,9,Canadian Grand Prix,alonso,2,44,15:11:23,24.346
+2024,9,Canadian Grand Prix,tsunoda,1,44,15:11:26,25.569
+2024,9,Canadian Grand Prix,stroll,2,44,15:11:30,25.025
+2024,9,Canadian Grand Prix,ocon,1,44,15:11:32,24.495
+2024,9,Canadian Grand Prix,albon,2,44,15:11:34,24.804
+2024,9,Canadian Grand Prix,hulkenberg,3,44,15:11:43,24.751
+2024,9,Canadian Grand Prix,zhou,2,44,15:11:53,65.564
+2024,9,Canadian Grand Prix,max_verstappen,2,45,15:12:29,24.246
+2024,9,Canadian Grand Prix,russell,2,45,15:12:31,25.431
+2024,9,Canadian Grand Prix,norris,2,47,15:15:19,23.983
+2024,9,Canadian Grand Prix,zhou,3,52,15:25:02,28.375
+2024,9,Canadian Grand Prix,russell,3,54,15:25:19,28.157
+2024,9,Canadian Grand Prix,hamilton,3,54,15:25:24,28.817
+2024,9,Canadian Grand Prix,kevin_magnussen,4,54,15:26:25,26.845
+2024,10,Spanish Grand Prix,zhou,1,9,15:15:47,22.523
+2024,10,Spanish Grand Prix,tsunoda,1,9,15:15:48,22.064
+2024,10,Spanish Grand Prix,kevin_magnussen,1,10,15:17:08,23.36
+2024,10,Spanish Grand Prix,bottas,1,11,15:18:28,22.744
+2024,10,Spanish Grand Prix,hulkenberg,1,12,15:19:44,22.722
+2024,10,Spanish Grand Prix,ocon,1,13,15:21:03,21.834
+2024,10,Spanish Grand Prix,perez,1,13,15:21:05,22.181
+2024,10,Spanish Grand Prix,gasly,1,14,15:22:19,26.097
+2024,10,Spanish Grand Prix,sargeant,1,14,15:22:45,22.401
+2024,10,Spanish Grand Prix,russell,1,15,15:23:33,25.023
+2024,10,Spanish Grand Prix,sainz,1,15,15:23:36,22.194
+2024,10,Spanish Grand Prix,hamilton,1,16,15:24:57,21.84
+2024,10,Spanish Grand Prix,ricciardo,1,16,15:25:24,22.364
+2024,10,Spanish Grand Prix,max_verstappen,1,17,15:26:11,21.544
+2024,10,Spanish Grand Prix,stroll,1,17,15:26:39,21.88
+2024,10,Spanish Grand Prix,albon,1,18,15:28:15,23.248
+2024,10,Spanish Grand Prix,alonso,1,19,15:29:25,21.957
+2024,10,Spanish Grand Prix,piastri,1,21,15:31:54,22.224
+2024,10,Spanish Grand Prix,norris,1,23,15:34:21,21.618
+2024,10,Spanish Grand Prix,leclerc,1,24,15:35:49,22.26
+2024,10,Spanish Grand Prix,tsunoda,2,27,15:40:44,22.084
+2024,10,Spanish Grand Prix,bottas,2,28,15:41:58,22.963
+2024,10,Spanish Grand Prix,kevin_magnussen,2,29,15:43:22,28.967
+2024,10,Spanish Grand Prix,perez,2,31,15:45:43,21.464
+2024,10,Spanish Grand Prix,sargeant,2,34,15:50:28,22.506
+2024,10,Spanish Grand Prix,russell,2,36,15:52:01,22.7
+2024,10,Spanish Grand Prix,sainz,2,36,15:52:05,22.249
+2024,10,Spanish Grand Prix,ocon,2,37,15:53:54,21.921
+2024,10,Spanish Grand Prix,stroll,2,37,15:54:06,23.381
+2024,10,Spanish Grand Prix,gasly,2,38,15:55:06,21.687
+2024,10,Spanish Grand Prix,hulkenberg,2,38,15:55:17,22.518
+2024,10,Spanish Grand Prix,zhou,2,41,15:59:31,24.253
+2024,10,Spanish Grand Prix,ricciardo,2,42,16:01:01,22.108
+2024,10,Spanish Grand Prix,hamilton,2,43,16:01:21,21.603
+2024,10,Spanish Grand Prix,max_verstappen,2,44,16:02:29,22.34
+2024,10,Spanish Grand Prix,albon,2,43,16:02:33,21.892
+2024,10,Spanish Grand Prix,tsunoda,3,44,16:04:06,22.564
+2024,10,Spanish Grand Prix,alonso,2,45,16:04:54,22.571
+2024,10,Spanish Grand Prix,piastri,2,46,16:05:37,22.42
+2024,10,Spanish Grand Prix,norris,2,47,16:06:31,22.631
+2024,10,Spanish Grand Prix,leclerc,2,47,16:06:44,21.624
+2024,10,Spanish Grand Prix,perez,3,49,16:09:52,21.472
+2024,11,Austrian Grand Prix,leclerc,1,1,15:04:20,31.917
+2024,11,Austrian Grand Prix,sargeant,1,1,15:04:23,31.722
+2024,11,Austrian Grand Prix,kevin_magnussen,1,10,15:15:02,21.518
+2024,11,Austrian Grand Prix,ricciardo,1,10,15:15:04,21.502
+2024,11,Austrian Grand Prix,hulkenberg,1,11,15:16:12,22.355
+2024,11,Austrian Grand Prix,alonso,1,11,15:16:18,21.483
+2024,11,Austrian Grand Prix,albon,1,12,15:17:30,21.878
+2024,11,Austrian Grand Prix,leclerc,2,16,15:22:38,21.685
+2024,11,Austrian Grand Prix,ocon,1,19,15:25:51,22.291
+2024,11,Austrian Grand Prix,bottas,1,19,15:26:01,21.918
+2024,11,Austrian Grand Prix,gasly,1,20,15:27:05,21.431
+2024,11,Austrian Grand Prix,stroll,1,20,15:27:11,21.399
+2024,11,Austrian Grand Prix,sargeant,2,20,15:27:51,22.502
+2024,11,Austrian Grand Prix,hamilton,1,21,15:28:03,21.563
+2024,11,Austrian Grand Prix,perez,1,21,15:28:10,21.291
+2024,11,Austrian Grand Prix,tsunoda,1,21,15:28:21,21.25
+2024,11,Austrian Grand Prix,russell,1,22,15:29:09,21.673
+2024,11,Austrian Grand Prix,sainz,1,22,15:29:12,21.226
+2024,11,Austrian Grand Prix,max_verstappen,1,23,15:30:10,21.899
+2024,11,Austrian Grand Prix,norris,1,23,15:30:16,21.617
+2024,11,Austrian Grand Prix,piastri,1,25,15:32:49,20.978
+2024,11,Austrian Grand Prix,zhou,1,28,15:37:09,23.198
+2024,11,Austrian Grand Prix,leclerc,3,33,15:43:03,22.243
+2024,11,Austrian Grand Prix,alonso,2,35,15:45:19,33.947
+2024,11,Austrian Grand Prix,ricciardo,2,37,15:47:39,21.093
+2024,11,Austrian Grand Prix,kevin_magnussen,2,38,15:48:49,21.832
+2024,11,Austrian Grand Prix,hulkenberg,2,39,15:49:55,21.814
+2024,11,Austrian Grand Prix,albon,2,39,15:50:11,21.692
+2024,11,Austrian Grand Prix,gasly,2,42,15:53:40,22.043
+2024,11,Austrian Grand Prix,bottas,2,42,15:53:49,21.991
+2024,11,Austrian Grand Prix,ocon,2,43,15:54:52,21.231
+2024,11,Austrian Grand Prix,stroll,2,43,15:54:58,21.302
+2024,11,Austrian Grand Prix,tsunoda,2,44,15:56:07,23.444
+2024,11,Austrian Grand Prix,russell,2,46,15:57:41,21.229
+2024,11,Austrian Grand Prix,sainz,2,47,15:58:55,21.283
+2024,11,Austrian Grand Prix,sargeant,3,49,16:03:04,22.093
+2024,11,Austrian Grand Prix,max_verstappen,2,51,16:03:13,25.841
+2024,11,Austrian Grand Prix,norris,2,51,16:03:21,21.411
+2024,11,Austrian Grand Prix,piastri,2,51,16:03:40,20.775
+2024,11,Austrian Grand Prix,perez,2,51,16:04:03,27.5
+2024,11,Austrian Grand Prix,leclerc,4,51,16:04:33,20.903
+2024,11,Austrian Grand Prix,zhou,2,51,16:05:02,21.594
+2024,11,Austrian Grand Prix,hamilton,2,53,16:06:06,27.281
+2024,11,Austrian Grand Prix,max_verstappen,3,64,16:19:06,22.729
+2024,11,Austrian Grand Prix,alonso,3,68,16:25:31,22.487
+2024,12,British Grand Prix,zhou,1,12,15:22:07,29.178
+2024,12,British Grand Prix,leclerc,1,19,15:32:51,28.481
+2024,12,British Grand Prix,perez,1,19,15:32:59,28.391
+2024,12,British Grand Prix,ocon,1,19,15:33:21,28.495
+2024,12,British Grand Prix,zhou,2,19,15:33:46,29.838
+2024,12,British Grand Prix,ocon,2,21,15:37:02,28.276
+2024,12,British Grand Prix,max_verstappen,1,26,15:43:41,28.365
+2024,12,British Grand Prix,sainz,1,26,15:43:42,29.199
+2024,12,British Grand Prix,hulkenberg,1,26,15:43:59,29.412
+2024,12,British Grand Prix,stroll,1,26,15:44:01,29.023
+2024,12,British Grand Prix,ricciardo,1,26,15:44:23,28.875
+2024,12,British Grand Prix,bottas,1,26,15:44:42,30.628
+2024,12,British Grand Prix,norris,1,27,15:45:13,28.661
+2024,12,British Grand Prix,hamilton,1,27,15:45:17,28.929
+2024,12,British Grand Prix,russell,1,27,15:45:20,32.045
+2024,12,British Grand Prix,alonso,1,27,15:45:51,29.341
+2024,12,British Grand Prix,tsunoda,1,27,15:45:52,
+2024,12,British Grand Prix,albon,1,27,15:45:53,34.742
+2024,12,British Grand Prix,ocon,3,26,15:45:57,29.289
+2024,12,British Grand Prix,kevin_magnussen,1,27,15:45:59,30.308
+2024,12,British Grand Prix,sargeant,1,27,15:46:01,32.801
+2024,12,British Grand Prix,zhou,3,26,15:46:39,29.125
+2024,12,British Grand Prix,piastri,1,28,15:47:12,29.541
+2024,12,British Grand Prix,leclerc,2,27,15:47:17,29.233
+2024,12,British Grand Prix,perez,2,28,15:49:13,32.313
+2024,12,British Grand Prix,kevin_magnussen,2,37,16:03:41,29.884
+2024,12,British Grand Prix,ricciardo,2,37,16:03:44,29.873
+2024,12,British Grand Prix,bottas,2,37,16:04:05,31.527
+2024,12,British Grand Prix,hamilton,2,38,16:04:09,30.038
+2024,12,British Grand Prix,max_verstappen,2,38,16:04:14,29.076
+2024,12,British Grand Prix,piastri,2,38,16:04:29,29.2
+2024,12,British Grand Prix,leclerc,3,37,16:04:40,29.166
+2024,12,British Grand Prix,perez,3,37,16:04:59,29.3
+2024,12,British Grand Prix,alonso,2,38,16:05:03,29.686
+2024,12,British Grand Prix,tsunoda,2,38,16:05:07,29.658
+2024,12,British Grand Prix,albon,2,38,16:05:11,29.41
+2024,12,British Grand Prix,sargeant,2,38,16:05:23,29.444
+2024,12,British Grand Prix,norris,2,39,16:05:44,30.387
+2024,12,British Grand Prix,zhou,4,37,16:06:00,33.083
+2024,12,British Grand Prix,sainz,2,39,16:06:06,29.097
+2024,12,British Grand Prix,hulkenberg,2,39,16:06:28,30.265
+2024,12,British Grand Prix,stroll,2,39,16:06:33,29.469
+2024,12,British Grand Prix,ocon,4,38,16:06:52,29.086
+2024,12,British Grand Prix,perez,4,47,16:20:38,28.871
+2024,12,British Grand Prix,sainz,3,50,16:22:59,28.706
+2024,13,Hungarian Grand Prix,hulkenberg,1,2,15:06:01,22.287
+2024,13,Hungarian Grand Prix,albon,1,6,15:11:43,22.091
+2024,13,Hungarian Grand Prix,kevin_magnussen,1,6,15:11:43,21.871
+2024,13,Hungarian Grand Prix,ocon,1,6,15:11:47,21.829
+2024,13,Hungarian Grand Prix,alonso,1,7,15:13:05,22.542
+2024,13,Hungarian Grand Prix,ricciardo,1,7,15:13:08,21.084
+2024,13,Hungarian Grand Prix,zhou,1,7,15:13:15,21.993
+2024,13,Hungarian Grand Prix,sargeant,1,8,15:14:38,21.757
+2024,13,Hungarian Grand Prix,stroll,1,14,15:23:01,23.237
+2024,13,Hungarian Grand Prix,hamilton,1,16,15:25:36,21.306
+2024,13,Hungarian Grand Prix,bottas,1,16,15:25:58,22.146
+2024,13,Hungarian Grand Prix,norris,1,17,15:26:55,21.861
+2024,13,Hungarian Grand Prix,piastri,1,18,15:28:15,21.641
+2024,13,Hungarian Grand Prix,max_verstappen,1,21,15:32:38,22.101
+2024,13,Hungarian Grand Prix,sainz,1,21,15:32:46,21.655
+2024,13,Hungarian Grand Prix,leclerc,1,23,15:35:30,21.894
+2024,13,Hungarian Grand Prix,perez,1,28,15:43:04,21.395
+2024,13,Hungarian Grand Prix,gasly,1,28,15:43:16,21.405
+2024,13,Hungarian Grand Prix,ricciardo,2,28,15:43:23,21.378
+2024,13,Hungarian Grand Prix,tsunoda,1,29,15:44:27,21.467
+2024,13,Hungarian Grand Prix,hulkenberg,2,29,15:44:45,22.472
+2024,13,Hungarian Grand Prix,albon,2,29,15:44:46,23.41
+2024,13,Hungarian Grand Prix,ocon,2,30,15:46:17,21.444
+2024,13,Hungarian Grand Prix,russell,1,33,15:50:09,21.369
+2024,13,Hungarian Grand Prix,sargeant,2,33,15:50:34,21.398
+2024,13,Hungarian Grand Prix,kevin_magnussen,2,34,15:51:57,22.531
+2024,13,Hungarian Grand Prix,zhou,2,36,15:55:03,22.183
+2024,13,Hungarian Grand Prix,alonso,2,37,15:55:57,21.8
+2024,13,Hungarian Grand Prix,hamilton,2,40,15:59:28,21.91
+2024,13,Hungarian Grand Prix,leclerc,2,40,15:59:29,21.723
+2024,13,Hungarian Grand Prix,norris,2,45,16:06:18,21.249
+2024,13,Hungarian Grand Prix,stroll,2,45,16:07:17,22.276
+2024,13,Hungarian Grand Prix,bottas,2,45,16:07:35,21.981
+2024,13,Hungarian Grand Prix,piastri,2,47,16:09:05,21.823
+2024,13,Hungarian Grand Prix,sainz,2,47,16:09:23,21.439
+2024,13,Hungarian Grand Prix,perez,2,47,16:09:46,21.056
+2024,13,Hungarian Grand Prix,max_verstappen,2,49,16:12:02,21.344
+2024,13,Hungarian Grand Prix,russell,2,53,16:18:05,21.328
+2024,13,Hungarian Grand Prix,sargeant,3,63,16:33:22,21.908
+2024,13,Hungarian Grand Prix,ocon,3,64,16:34:46,21.33
+2024,14,Belgian Grand Prix,hulkenberg,1,7,15:17:00,23.562
+2024,14,Belgian Grand Prix,albon,1,8,15:18:45,23.606
+2024,14,Belgian Grand Prix,ricciardo,1,8,15:18:49,22.643
+2024,14,Belgian Grand Prix,sargeant,1,8,15:18:55,23.338
+2024,14,Belgian Grand Prix,gasly,1,9,15:20:39,22.9
+2024,14,Belgian Grand Prix,russell,1,10,15:22:19,22.686
+2024,14,Belgian Grand Prix,max_verstappen,1,10,15:22:21,23.214
+2024,14,Belgian Grand Prix,hamilton,1,11,15:24:02,23.188
+2024,14,Belgian Grand Prix,perez,1,11,15:24:06,22.692
+2024,14,Belgian Grand Prix,piastri,1,11,15:24:08,22.623
+2024,14,Belgian Grand Prix,bottas,1,11,15:24:22,23.147
+2024,14,Belgian Grand Prix,leclerc,1,12,15:25:53,22.942
+2024,14,Belgian Grand Prix,ocon,1,12,15:26:11,23.366
+2024,14,Belgian Grand Prix,stroll,1,12,15:26:15,23.01
+2024,14,Belgian Grand Prix,alonso,1,13,15:27:58,23.075
+2024,14,Belgian Grand Prix,norris,1,15,15:31:29,22.682
+2024,14,Belgian Grand Prix,tsunoda,1,15,15:31:55,23.452
+2024,14,Belgian Grand Prix,kevin_magnussen,1,17,15:35:32,23.619
+2024,14,Belgian Grand Prix,sainz,1,20,15:40:33,23.08
+2024,14,Belgian Grand Prix,hulkenberg,2,20,15:41:12,23.268
+2024,14,Belgian Grand Prix,perez,2,21,15:42:34,22.648
+2024,14,Belgian Grand Prix,ricciardo,2,21,15:42:55,22.328
+2024,14,Belgian Grand Prix,albon,2,23,15:46:34,23.146
+2024,14,Belgian Grand Prix,sargeant,2,24,15:48:46,23.692
+2024,14,Belgian Grand Prix,leclerc,2,25,15:49:39,23.33
+2024,14,Belgian Grand Prix,hamilton,2,26,15:51:24,22.704
+2024,14,Belgian Grand Prix,max_verstappen,2,28,15:55:10,22.943
+2024,14,Belgian Grand Prix,sainz,2,28,15:55:17,23.089
+2024,14,Belgian Grand Prix,gasly,2,28,15:55:46,22.844
+2024,14,Belgian Grand Prix,norris,2,29,15:56:59,22.61
+2024,14,Belgian Grand Prix,piastri,2,30,15:58:38,24.125
+2024,14,Belgian Grand Prix,ocon,2,30,15:59:14,23.546
+2024,14,Belgian Grand Prix,bottas,2,35,16:08:31,22.949
+2024,14,Belgian Grand Prix,perez,3,42,16:20:40,22.632
+2024,15,Dutch Grand Prix,albon,1,12,15:18:56,21.258
+2024,15,Dutch Grand Prix,hulkenberg,1,14,15:21:26,21.619
+2024,15,Dutch Grand Prix,tsunoda,1,14,15:21:27,21.249
+2024,15,Dutch Grand Prix,bottas,1,15,15:22:50,21.095
+2024,15,Dutch Grand Prix,zhou,1,18,15:26:53,21.214
+2024,15,Dutch Grand Prix,sargeant,1,22,15:32:00,22.03
+2024,15,Dutch Grand Prix,hamilton,1,23,15:32:56,21.168
+2024,15,Dutch Grand Prix,leclerc,1,24,15:33:57,20.841
+2024,15,Dutch Grand Prix,russell,1,25,15:35:11,21.846
+2024,15,Dutch Grand Prix,max_verstappen,1,27,15:37:39,20.785
+2024,15,Dutch Grand Prix,norris,1,28,15:38:48,21.536
+2024,15,Dutch Grand Prix,perez,1,29,15:40:23,22.934
+2024,15,Dutch Grand Prix,ricciardo,1,29,15:40:51,20.942
+2024,15,Dutch Grand Prix,sainz,1,30,15:41:41,20.84
+2024,15,Dutch Grand Prix,stroll,1,30,15:42:05,21.385
+2024,15,Dutch Grand Prix,ocon,1,30,15:42:17,21.015
+2024,15,Dutch Grand Prix,alonso,1,31,15:43:19,21.348
+2024,15,Dutch Grand Prix,gasly,1,32,15:44:31,22.646
+2024,15,Dutch Grand Prix,tsunoda,2,32,15:44:50,20.88
+2024,15,Dutch Grand Prix,piastri,1,33,15:45:22,20.969
+2024,15,Dutch Grand Prix,kevin_magnussen,1,40,15:55:10,21.403
+2024,15,Dutch Grand Prix,bottas,2,43,15:59:12,21.273
+2024,15,Dutch Grand Prix,hamilton,2,48,16:04:40,21.026
+2024,15,Dutch Grand Prix,zhou,2,51,16:09:57,22.044
+2024,15,Dutch Grand Prix,russell,2,54,16:12:03,21.159
+2024,15,Dutch Grand Prix,albon,2,54,16:13:00,21.016
+2024,16,Italian Grand Prix,hulkenberg,1,5,15:10:58,38.875
+2024,16,Italian Grand Prix,gasly,1,10,15:18:08,24.335
+2024,16,Italian Grand Prix,russell,1,11,15:19:22,32.696
+2024,16,Italian Grand Prix,ricciardo,1,11,15:19:31,30.317
+2024,16,Italian Grand Prix,alonso,1,12,15:20:54,24.866
+2024,16,Italian Grand Prix,norris,1,14,15:23:26,24.169
+2024,16,Italian Grand Prix,kevin_magnussen,1,14,15:23:48,25.672
+2024,16,Italian Grand Prix,leclerc,1,15,15:24:52,24.551
+2024,16,Italian Grand Prix,hamilton,1,15,15:24:58,24.469
+2024,16,Italian Grand Prix,zhou,1,15,15:25:28,27.138
+2024,16,Italian Grand Prix,piastri,1,16,15:26:13,23.793
+2024,16,Italian Grand Prix,colapinto,1,16,15:26:50,25.147
+2024,16,Italian Grand Prix,albon,1,17,15:28:04,24.801
+2024,16,Italian Grand Prix,sainz,1,19,15:30:37,24.313
+2024,16,Italian Grand Prix,stroll,1,19,15:31:07,24.98
+2024,16,Italian Grand Prix,max_verstappen,1,22,15:34:56,28.198
+2024,16,Italian Grand Prix,perez,1,23,15:36:25,24.728
+2024,16,Italian Grand Prix,gasly,2,30,15:47:05,24.203
+2024,16,Italian Grand Prix,ocon,1,31,15:48:20,24.146
+2024,16,Italian Grand Prix,norris,2,32,15:48:59,24.87
+2024,16,Italian Grand Prix,hulkenberg,2,32,15:50:05,36.576
+2024,16,Italian Grand Prix,russell,2,33,15:50:51,26.297
+2024,16,Italian Grand Prix,bottas,1,33,15:51:24,24.41
+2024,16,Italian Grand Prix,perez,2,35,15:53:38,24.03
+2024,16,Italian Grand Prix,alonso,2,35,15:53:55,24.501
+2024,16,Italian Grand Prix,stroll,2,36,15:55:36,24.209
+2024,16,Italian Grand Prix,hamilton,2,37,15:56:11,24.155
+2024,16,Italian Grand Prix,piastri,2,38,15:57:15,24.67
+2024,16,Italian Grand Prix,max_verstappen,2,41,16:01:54,24.15
+2024,16,Italian Grand Prix,stroll,3,50,16:15:41,25.269
+2024,17,Azerbaijan Grand Prix,stroll,1,1,15:06:20,21.123
+2024,17,Azerbaijan Grand Prix,colapinto,1,10,15:22:39,20.596
+2024,17,Azerbaijan Grand Prix,alonso,1,11,15:24:27,20.073
+2024,17,Azerbaijan Grand Prix,bottas,1,11,15:25:01,20.045
+2024,17,Azerbaijan Grand Prix,max_verstappen,1,12,15:26:10,21.145
+2024,17,Azerbaijan Grand Prix,russell,1,12,15:26:14,19.954
+2024,17,Azerbaijan Grand Prix,hamilton,1,12,15:26:34,21.289
+2024,17,Azerbaijan Grand Prix,tsunoda,1,12,15:26:54,20.922
+2024,17,Azerbaijan Grand Prix,perez,1,13,15:27:51,20.63
+2024,17,Azerbaijan Grand Prix,bearman,1,14,15:30:09,21.276
+2024,17,Azerbaijan Grand Prix,piastri,1,15,15:31:28,20.181
+2024,17,Azerbaijan Grand Prix,hulkenberg,1,15,15:31:57,21.617
+2024,17,Azerbaijan Grand Prix,leclerc,1,16,15:33:13,20.671
+2024,17,Azerbaijan Grand Prix,sainz,1,17,15:35:11,21.483
+2024,17,Azerbaijan Grand Prix,stroll,2,22,15:45:17,20.214
+2024,17,Azerbaijan Grand Prix,albon,1,31,16:00:54,20.287
+2024,17,Azerbaijan Grand Prix,zhou,1,34,16:07:12,20.52
+2024,17,Azerbaijan Grand Prix,norris,1,37,16:11:41,19.712
+2024,17,Azerbaijan Grand Prix,max_verstappen,2,49,16:33:13,20.725
+2024,17,Azerbaijan Grand Prix,ricciardo,1,49,16:34:12,21.984
+2024,17,Azerbaijan Grand Prix,ocon,1,49,16:34:42,20.634
+2024,17,Azerbaijan Grand Prix,gasly,1,50,16:36:20,20.257
+2024,18,Singapore Grand Prix,ricciardo,1,10,20:20:46,30.316
+2024,18,Singapore Grand Prix,albon,1,11,20:22:22,29.126
+2024,18,Singapore Grand Prix,sainz,1,13,20:25:37,29.385
+2024,18,Singapore Grand Prix,hamilton,1,17,20:31:54,29.272
+2024,18,Singapore Grand Prix,alonso,1,25,20:45:21,29.251
+2024,18,Singapore Grand Prix,stroll,1,26,20:47:31,29.816
+2024,18,Singapore Grand Prix,russell,1,27,20:48:22,28.739
+2024,18,Singapore Grand Prix,perez,1,28,20:50:26,28.99
+2024,18,Singapore Grand Prix,kevin_magnussen,1,28,20:50:47,29.707
+2024,18,Singapore Grand Prix,max_verstappen,1,29,20:51:28,29.655
+2024,18,Singapore Grand Prix,hulkenberg,1,29,20:52:00,29.808
+2024,18,Singapore Grand Prix,colapinto,1,29,20:52:02,29.772
+2024,18,Singapore Grand Prix,ocon,1,29,20:52:22,29.601
+2024,18,Singapore Grand Prix,norris,1,30,20:52:44,29.091
+2024,18,Singapore Grand Prix,tsunoda,1,33,20:58:54,29.662
+2024,18,Singapore Grand Prix,bottas,1,33,20:59:22,30.423
+2024,18,Singapore Grand Prix,zhou,1,34,21:01:01,29.36
+2024,18,Singapore Grand Prix,leclerc,1,36,21:03:29,29.042
+2024,18,Singapore Grand Prix,gasly,1,37,21:06:04,31.509
+2024,18,Singapore Grand Prix,piastri,1,38,21:06:22,29.152
+2024,18,Singapore Grand Prix,ricciardo,2,46,21:20:58,29.066
+2024,18,Singapore Grand Prix,kevin_magnussen,2,49,21:26:52,31.291
+2024,18,Singapore Grand Prix,ricciardo,3,58,21:40:58,29.653
+2024,19,United States Grand Prix,albon,1,3,14:09:39,34.983
+2024,19,United States Grand Prix,zhou,1,13,14:28:22,24.433
+2024,19,United States Grand Prix,bottas,1,15,14:31:39,24.439
+2024,19,United States Grand Prix,kevin_magnussen,1,17,14:34:50,23.966
+2024,19,United States Grand Prix,gasly,1,18,14:36:29,28.228
+2024,19,United States Grand Prix,tsunoda,1,18,14:36:35,24.193
+2024,19,United States Grand Prix,sainz,1,21,14:41:13,23.963
+2024,19,United States Grand Prix,max_verstappen,1,25,14:47:52,24.228
+2024,19,United States Grand Prix,leclerc,1,26,14:49:20,23.817
+2024,19,United States Grand Prix,perez,1,26,14:49:57,23.58
+2024,19,United States Grand Prix,alonso,1,26,14:50:15,24.247
+2024,19,United States Grand Prix,hulkenberg,1,27,14:51:40,24.5
+2024,19,United States Grand Prix,stroll,1,27,14:52:06,26.399
+2024,19,United States Grand Prix,norris,1,31,14:57:52,23.731
+2024,19,United States Grand Prix,ocon,1,31,14:58:47,24.156
+2024,19,United States Grand Prix,piastri,1,32,14:59:38,24.107
+2024,19,United States Grand Prix,albon,2,33,15:02:17,24.391
+2024,19,United States Grand Prix,zhou,2,35,15:05:59,24.89
+2024,19,United States Grand Prix,lawson,1,36,15:06:52,23.839
+2024,19,United States Grand Prix,kevin_magnussen,2,38,15:10:18,24.087
+2024,19,United States Grand Prix,colapinto,1,39,15:11:56,23.971
+2024,19,United States Grand Prix,russell,1,40,15:13:16,29.327
+2024,19,United States Grand Prix,ocon,2,51,15:32:32,26.175
+2024,20,Mexico City Grand Prix,perez,1,20,14:35:55,27.73
+2024,20,Mexico City Grand Prix,max_verstappen,1,26,14:43:43,43.73
+2024,20,Mexico City Grand Prix,stroll,1,26,14:44:17,22.592
+2024,20,Mexico City Grand Prix,hamilton,1,28,14:46:42,22.538
+2024,20,Mexico City Grand Prix,gasly,1,28,14:46:56,23.204
+2024,20,Mexico City Grand Prix,hulkenberg,1,29,14:48:15,23.077
+2024,20,Mexico City Grand Prix,norris,1,30,14:49:15,22.111
+2024,20,Mexico City Grand Prix,kevin_magnussen,1,30,14:49:36,23.332
+2024,20,Mexico City Grand Prix,leclerc,1,31,14:50:30,22.86
+2024,20,Mexico City Grand Prix,russell,1,31,14:50:44,22.462
+2024,20,Mexico City Grand Prix,sainz,1,32,14:51:43,22.249
+2024,20,Mexico City Grand Prix,piastri,1,39,15:02:09,21.825
+2024,20,Mexico City Grand Prix,lawson,1,39,15:02:15,22.586
+2024,20,Mexico City Grand Prix,zhou,1,43,15:08:09,22.935
+2024,20,Mexico City Grand Prix,perez,2,43,15:08:13,22.174
+2024,20,Mexico City Grand Prix,colapinto,1,47,15:13:22,23.895
+2024,20,Mexico City Grand Prix,ocon,1,48,15:14:59,23.245
+2024,20,Mexico City Grand Prix,bottas,1,49,15:16:16,22.505
+2024,20,Mexico City Grand Prix,lawson,2,65,15:38:15,30.299
+2024,20,Mexico City Grand Prix,leclerc,2,69,15:42:04,22.69
+2024,20,Mexico City Grand Prix,perez,3,68,15:42:41,21.92
+2024,21,São Paulo Grand Prix,leclerc,1,24,13:24:06,24.573
+2024,21,São Paulo Grand Prix,hulkenberg,1,25,13:25:44,25.369
+2024,21,São Paulo Grand Prix,colapinto,1,26,13:27:23,25.287
+2024,21,São Paulo Grand Prix,piastri,1,27,13:28:37,26.05
+2024,21,São Paulo Grand Prix,alonso,1,27,13:28:41,25.107
+2024,21,São Paulo Grand Prix,bearman,1,27,13:28:52,35.755
+2024,21,São Paulo Grand Prix,hamilton,1,27,13:28:55,25.205
+2024,21,São Paulo Grand Prix,sainz,1,27,13:29:01,25.92
+2024,21,São Paulo Grand Prix,perez,1,27,13:29:04,26.692
+2024,21,São Paulo Grand Prix,zhou,1,27,13:29:32,25.248
+2024,21,São Paulo Grand Prix,russell,1,28,13:29:59,25.698
+2024,21,São Paulo Grand Prix,norris,1,28,13:30:01,24.764
+2024,21,São Paulo Grand Prix,tsunoda,1,28,13:30:16,25.431
+2024,21,São Paulo Grand Prix,lawson,1,28,13:30:35,28.167
+2024,21,São Paulo Grand Prix,hulkenberg,2,27,13:31:21,58.984
+2024,21,São Paulo Grand Prix,zhou,2,28,13:31:38,27.067
+2024,21,São Paulo Grand Prix,colapinto,2,30,13:35:02,25.239
+2024,21,São Paulo Grand Prix,hulkenberg,3,29,13:36:17,28.59
+2024,21,São Paulo Grand Prix,ocon,1,32,13:38:37,1408.695
+2024,21,São Paulo Grand Prix,max_verstappen,1,32,13:38:39,1409.303
+2024,21,São Paulo Grand Prix,zhou,3,31,13:38:42,1283.154
+2024,21,São Paulo Grand Prix,gasly,1,32,13:38:45,1407.586
+2024,21,São Paulo Grand Prix,norris,2,32,13:38:46,1415.363
+2024,21,São Paulo Grand Prix,russell,2,32,13:38:51,1415.838
+2024,21,São Paulo Grand Prix,tsunoda,2,32,13:38:53,1419.03
+2024,21,São Paulo Grand Prix,leclerc,2,32,13:38:55,1420.26
+2024,21,São Paulo Grand Prix,piastri,2,32,13:38:58,1420.27
+2024,21,São Paulo Grand Prix,alonso,2,32,13:39:00,1422.872
+2024,21,São Paulo Grand Prix,lawson,2,32,13:39:03,1422.722
+2024,21,São Paulo Grand Prix,hamilton,2,32,13:39:05,1425.703
+2024,21,São Paulo Grand Prix,bottas,1,32,13:39:10,1422.094
+2024,21,São Paulo Grand Prix,sainz,2,32,13:39:11,1424.659
+2024,21,São Paulo Grand Prix,perez,2,32,13:39:13,1425.215
+2024,21,São Paulo Grand Prix,bearman,2,32,13:39:16,1424.737
+2024,21,São Paulo Grand Prix,zhou,4,32,14:01:55,68.542
+2024,22,Las Vegas Grand Prix,alonso,1,4,22:10:35,21.407
+2024,22,Las Vegas Grand Prix,leclerc,1,9,22:18:44,21.329
+2024,22,Las Vegas Grand Prix,norris,1,9,22:18:45,21.194
+2024,22,Las Vegas Grand Prix,albon,1,9,22:18:56,22.012
+2024,22,Las Vegas Grand Prix,stroll,1,9,22:18:57,34.863
+2024,22,Las Vegas Grand Prix,sainz,1,10,22:20:21,21.048
+2024,22,Las Vegas Grand Prix,gasly,1,10,22:20:28,22.179
+2024,22,Las Vegas Grand Prix,tsunoda,1,10,22:20:29,21.168
+2024,22,Las Vegas Grand Prix,piastri,1,10,22:20:30,27.732
+2024,22,Las Vegas Grand Prix,max_verstappen,1,11,22:21:59,20.697
+2024,22,Las Vegas Grand Prix,ocon,1,11,22:22:13,15.79
+2024,22,Las Vegas Grand Prix,zhou,1,11,22:22:14,22.96
+2024,22,Las Vegas Grand Prix,lawson,1,11,22:22:17,21.049
+2024,22,Las Vegas Grand Prix,russell,1,12,22:23:29,21.072
+2024,22,Las Vegas Grand Prix,ocon,2,12,22:24:07,21.142
+2024,22,Las Vegas Grand Prix,hamilton,1,13,22:25:24,21.067
+2024,22,Las Vegas Grand Prix,hulkenberg,1,14,22:27:15,21.511
+2024,22,Las Vegas Grand Prix,colapinto,1,16,22:30:50,21.17
+2024,22,Las Vegas Grand Prix,perez,1,17,22:32:20,21.294
+2024,22,Las Vegas Grand Prix,kevin_magnussen,1,17,22:32:31,21.963
+2024,22,Las Vegas Grand Prix,bottas,1,17,22:32:34,21.623
+2024,22,Las Vegas Grand Prix,alonso,2,24,22:44:09,21.407
+2024,22,Las Vegas Grand Prix,piastri,2,25,22:45:37,21.082
+2024,22,Las Vegas Grand Prix,colapinto,2,26,22:47:34,21.221
+2024,22,Las Vegas Grand Prix,max_verstappen,2,27,22:48:30,22.254
+2024,22,Las Vegas Grand Prix,hamilton,2,27,22:48:34,21.355
+2024,22,Las Vegas Grand Prix,sainz,2,28,22:50:14,20.879
+2024,22,Las Vegas Grand Prix,stroll,2,28,22:50:55,21.588
+2024,22,Las Vegas Grand Prix,tsunoda,2,29,22:52:13,21.208
+2024,22,Las Vegas Grand Prix,norris,2,30,22:53:40,20.668
+2024,22,Las Vegas Grand Prix,leclerc,2,31,22:55:05,21.585
+2024,22,Las Vegas Grand Prix,russell,2,32,22:56:26,20.975
+2024,22,Las Vegas Grand Prix,perez,2,32,22:57:18,21.034
+2024,22,Las Vegas Grand Prix,hulkenberg,2,33,22:58:49,21.702
+2024,22,Las Vegas Grand Prix,zhou,2,34,23:00:44,21.761
+2024,22,Las Vegas Grand Prix,bottas,2,35,23:02:48,22.821
+2024,22,Las Vegas Grand Prix,lawson,2,38,23:07:28,20.642
+2024,22,Las Vegas Grand Prix,ocon,3,45,23:18:59,21.858
+2024,22,Las Vegas Grand Prix,norris,3,48,23:22:59,21.059
+2024,23,Qatar Grand Prix,stroll,1,1,19:05:45,29.783
+2024,23,Qatar Grand Prix,hulkenberg,1,1,19:06:14,32.957
+2024,23,Qatar Grand Prix,stroll,2,7,19:17:19,41.674
+2024,23,Qatar Grand Prix,russell,1,23,19:39:53,32.309
+2024,23,Qatar Grand Prix,bottas,1,24,19:41:56,29.034
+2024,23,Qatar Grand Prix,kevin_magnussen,1,27,19:46:04,28.543
+2024,23,Qatar Grand Prix,hulkenberg,2,31,19:52:08,28.343
+2024,23,Qatar Grand Prix,piastri,1,34,19:55:28,27.818
+2024,23,Qatar Grand Prix,sainz,1,34,19:55:52,36.143
+2024,23,Qatar Grand Prix,hamilton,1,34,19:56:36,37.915
+2024,23,Qatar Grand Prix,max_verstappen,1,35,19:56:43,28.303
+2024,23,Qatar Grand Prix,norris,1,35,19:56:47,28.024
+2024,23,Qatar Grand Prix,leclerc,1,35,19:57:03,28.46
+2024,23,Qatar Grand Prix,perez,1,35,19:57:29,28.088
+2024,23,Qatar Grand Prix,gasly,1,35,19:57:50,28.792
+2024,23,Qatar Grand Prix,russell,2,35,19:57:59,27.87
+2024,23,Qatar Grand Prix,alonso,1,35,19:58:01,28.628
+2024,23,Qatar Grand Prix,zhou,1,35,19:58:03,29.085
+2024,23,Qatar Grand Prix,tsunoda,1,35,19:58:23,29.024
+2024,23,Qatar Grand Prix,albon,1,35,19:58:26,29.179
+2024,23,Qatar Grand Prix,lawson,1,35,19:58:28,45.049
+2024,23,Qatar Grand Prix,max_verstappen,2,36,19:59:32,23.884
+2024,23,Qatar Grand Prix,hamilton,2,35,19:59:34,23.412
+2024,23,Qatar Grand Prix,bottas,2,35,19:59:35,28.968
+2024,23,Qatar Grand Prix,norris,2,36,19:59:37,25.592
+2024,23,Qatar Grand Prix,leclerc,2,36,19:59:40,25.675
+2024,23,Qatar Grand Prix,piastri,2,36,19:59:44,22.867
+2024,23,Qatar Grand Prix,perez,2,36,19:59:53,22.705
+2024,23,Qatar Grand Prix,gasly,2,36,20:00:12,22.717
+2024,23,Qatar Grand Prix,russell,3,36,20:00:22,22.763
+2024,23,Qatar Grand Prix,sainz,2,36,20:00:24,22.776
+2024,23,Qatar Grand Prix,alonso,2,36,20:00:27,28.592
+2024,23,Qatar Grand Prix,zhou,2,36,20:00:29,23.228
+2024,23,Qatar Grand Prix,kevin_magnussen,2,36,20:00:33,22.696
+2024,23,Qatar Grand Prix,tsunoda,2,36,20:00:47,22.714
+2024,23,Qatar Grand Prix,albon,2,36,20:00:48,22.71
+2024,23,Qatar Grand Prix,hulkenberg,3,36,20:00:50,23.81
+2024,23,Qatar Grand Prix,lawson,2,36,20:01:08,22.737
+2024,23,Qatar Grand Prix,max_verstappen,3,37,20:02:21,22.703
+2024,23,Qatar Grand Prix,hamilton,3,36,20:02:23,26.815
+2024,23,Qatar Grand Prix,norris,3,37,20:02:24,28.746
+2024,23,Qatar Grand Prix,bottas,3,36,20:02:25,28.14
+2024,23,Qatar Grand Prix,leclerc,3,37,20:02:26,28.983
+2024,23,Qatar Grand Prix,piastri,3,37,20:02:28,29.326
+2024,23,Qatar Grand Prix,perez,3,37,20:02:30,29.459
+2024,23,Qatar Grand Prix,gasly,3,37,20:02:33,30.488
+2024,23,Qatar Grand Prix,russell,4,37,20:02:34,34.037
+2024,23,Qatar Grand Prix,sainz,3,37,20:02:35,34.356
+2024,23,Qatar Grand Prix,zhou,3,37,20:02:37,34.818
+2024,23,Qatar Grand Prix,alonso,3,37,20:02:41,32.811
+2024,23,Qatar Grand Prix,kevin_magnussen,3,37,20:02:42,33.363
+2024,23,Qatar Grand Prix,tsunoda,3,37,20:02:45,35.849
+2024,23,Qatar Grand Prix,albon,3,37,20:02:46,36.548
+2024,23,Qatar Grand Prix,hulkenberg,4,37,20:02:48,37.692
+2024,23,Qatar Grand Prix,lawson,3,37,20:03:03,26.79
+2024,23,Qatar Grand Prix,tsunoda,4,40,20:09:21,29.271
+2024,23,Qatar Grand Prix,lawson,4,40,20:09:24,34.655
+2024,23,Qatar Grand Prix,norris,4,45,20:17:59,36.069
+2024,23,Qatar Grand Prix,hamilton,4,47,20:21:04,22.705
+2024,23,Qatar Grand Prix,albon,4,55,20:32:43,39.687
+2024,24,Abu Dhabi Grand Prix,colapinto,1,3,17:09:29,24.941
+2024,24,Abu Dhabi Grand Prix,piastri,1,4,17:10:26,23.582
+2024,24,Abu Dhabi Grand Prix,bottas,1,6,17:13:23,41.144
+2024,24,Abu Dhabi Grand Prix,stroll,1,11,17:20:50,23.266
+2024,24,Abu Dhabi Grand Prix,kevin_magnussen,1,12,17:22:19,26.363
+2024,24,Abu Dhabi Grand Prix,zhou,1,12,17:22:26,23.024
+2024,24,Abu Dhabi Grand Prix,albon,1,12,17:22:27,22.065
+2024,24,Abu Dhabi Grand Prix,hulkenberg,1,13,17:23:45,21.53
+2024,24,Abu Dhabi Grand Prix,alonso,1,13,17:23:49,23.326
+2024,24,Abu Dhabi Grand Prix,gasly,1,14,17:25:11,22.059
+2024,24,Abu Dhabi Grand Prix,leclerc,1,20,17:34:12,21.869
+2024,24,Abu Dhabi Grand Prix,tsunoda,1,22,17:37:40,21.869
+2024,24,Abu Dhabi Grand Prix,doohan,1,22,17:37:42,22.08
+2024,24,Abu Dhabi Grand Prix,lawson,1,23,17:39:04,23.415
+2024,24,Abu Dhabi Grand Prix,lawson,2,24,17:41:00,22.565
+2024,24,Abu Dhabi Grand Prix,sainz,1,25,17:41:22,21.28
+2024,24,Abu Dhabi Grand Prix,norris,1,26,17:42:49,21.276
+2024,24,Abu Dhabi Grand Prix,russell,1,26,17:43:11,21.656
+2024,24,Abu Dhabi Grand Prix,max_verstappen,1,29,17:47:46,32.652
+2024,24,Abu Dhabi Grand Prix,kevin_magnussen,2,29,17:48:18,21.678
+2024,24,Abu Dhabi Grand Prix,lawson,3,29,17:48:52,32.317
+2024,24,Abu Dhabi Grand Prix,kevin_magnussen,3,30,17:50:20,22.815
+2024,24,Abu Dhabi Grand Prix,piastri,2,32,17:52:42,32.774
+2024,24,Abu Dhabi Grand Prix,stroll,2,32,17:52:48,22.053
+2024,24,Abu Dhabi Grand Prix,hamilton,1,34,17:55:17,21.694
+2024,24,Abu Dhabi Grand Prix,alonso,2,37,18:00:10,22.437
+2024,24,Abu Dhabi Grand Prix,zhou,2,39,18:03:21,28.765
+2024,24,Abu Dhabi Grand Prix,kevin_magnussen,4,55,18:28:06,22.09
