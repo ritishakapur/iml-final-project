@@ -1,0 +1,4 @@
+# Not uploaded to GitHub
+cache/
+.ipynb_checkpoints/
+__pycache__/

@@ -1,0 +1,11 @@
+# Data extraction
+fastf1==3.10.0
+pandas>=3.0
+pyarrow>=26.0
+
+# Modelling and evaluation (install when you reach the modelling steps)
+numpy
+torch
+scipy
+scikit-learn
+matplotlib
