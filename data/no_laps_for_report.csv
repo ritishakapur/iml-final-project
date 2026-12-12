@@ -1,0 +1,36 @@
+Year,RaceName,driverCode,status
+2022,Saudi Arabian Grand Prix,TSU,Power Unit
+2022,Saudi Arabian Grand Prix,MSC,Withdrew
+2022,Emilia Romagna Grand Prix,SAI,Collision
+2022,British Grand Prix,RUS,Collision
+2022,British Grand Prix,ZHO,Collision
+2022,British Grand Prix,ALB,Collision
+2022,Belgian Grand Prix,HAM,Collision damage
+2022,Japanese Grand Prix,SAI,Accident
+2022,Japanese Grand Prix,ALB,Hydraulics
+2022,São Paulo Grand Prix,MAG,Collision
+2022,São Paulo Grand Prix,RIC,Collision
+2023,Australian Grand Prix,LEC,Retired
+2023,Belgian Grand Prix,PIA,Retired
+2023,Italian Grand Prix,TSU,Did not start
+2023,Singapore Grand Prix,TSU,Retired
+2023,Singapore Grand Prix,STR,Withdrew
+2023,Qatar Grand Prix,HAM,Retired
+2023,Qatar Grand Prix,SAI,Did not start
+2023,São Paulo Grand Prix,MAG,Retired
+2023,São Paulo Grand Prix,ALB,Retired
+2023,São Paulo Grand Prix,LEC,Did not start
+2024,Japanese Grand Prix,RIC,Retired
+2024,Japanese Grand Prix,ALB,Retired
+2024,Monaco Grand Prix,OCO,Retired
+2024,Monaco Grand Prix,PER,Retired
+2024,Monaco Grand Prix,HUL,Retired
+2024,Monaco Grand Prix,MAG,Retired
+2024,British Grand Prix,GAS,Did not start
+2024,Mexico City Grand Prix,ALB,Retired
+2024,Mexico City Grand Prix,TSU,Retired
+2024,São Paulo Grand Prix,ALB,Did not start
+2024,São Paulo Grand Prix,STR,Did not start
+2024,Qatar Grand Prix,COL,Retired
+2024,Qatar Grand Prix,OCO,Retired
+2024,Abu Dhabi Grand Prix,PER,Retired
