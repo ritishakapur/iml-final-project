@@ -1,0 +1,7 @@
+,Grid order,Grid order,Current order,Current order,MLP (snapshot),MLP (snapshot)
+,MAE,Spearman,MAE,Spearman,MAE,Spearman
+stage,,,,,,
+0.1,2.778,0.741,2.538,0.781,2.549,0.782
+0.25,2.778,0.741,2.641,0.775,2.344,0.809
+0.5,2.778,0.741,1.832,0.863,1.648,0.882
+0.75,2.778,0.741,1.161,0.92,1.173,0.92
